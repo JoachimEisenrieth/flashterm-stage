@@ -1,0 +1,42 @@
+[
+  {
+    "term": "Fruchtkörper",
+    "category": "preferred",
+    "count": 2,
+    "preferredDesignation": "fruiting body",
+    "preferredDesignationLanguage": "en-US",
+    "translationLanguage": "en-US",
+    "language": "de-DE",
+    "preferredTranslation": "fruiting body"
+  },
+  {
+    "term": "Myzel",
+    "category": "preferred",
+    "count": 1,
+    "preferredDesignation": "mycelium",
+    "preferredDesignationLanguage": "en-US",
+    "translationLanguage": "en-US",
+    "language": "de-DE",
+    "preferredTranslation": "mycelium"
+  },
+  {
+    "term": "Pilzgeflecht",
+    "category": "alternative",
+    "count": 1,
+    "preferredDesignation": "mycelium",
+    "preferredDesignationLanguage": "en-US",
+    "translationLanguage": "en-US",
+    "language": "de-DE",
+    "preferredTranslation": "mycelium"
+  },
+  {
+    "term": "Pilzwurzel",
+    "category": "rejected",
+    "count": 1,
+    "preferredDesignation": "mycelium",
+    "preferredDesignationLanguage": "en-US",
+    "translationLanguage": "en-US",
+    "language": "de-DE",
+    "preferredTranslation": "mycelium"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "conceptID": "100301",
+    "term": "Pilzwurzel",
+    "category": "rejected",
+    "count": 1,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Myzel"
+      }
+    ],
+    "categoryLabel": "Rejected"
+  },
+  {
+    "conceptID": "100301",
+    "term": "Pilzgeflecht",
+    "category": "alternative",
+    "count": 1,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Myzel"
+      }
+    ],
+    "categoryLabel": "Alternative"
+  },
+  {
+    "conceptID": "100303",
+    "term": "Fruchtkörper",
+    "category": "preferred",
+    "count": 2,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Fruchtkörper"
+      }
+    ],
+    "categoryLabel": "Preferred"
+  },
+  {
+    "conceptID": "100301",
+    "term": "Myzel",
+    "category": "preferred",
+    "count": 1,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Myzel"
+      }
+    ],
+    "categoryLabel": "Preferred"
+  }
+]

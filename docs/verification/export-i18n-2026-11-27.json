@@ -1,0 +1,906 @@
+{
+  "schemaVersion": 1,
+  "recorded_at_utc": "2026-11-26T23:41:40.055068+00:00",
+  "recorded_at_berlin": "2026-11-27T00:41:40.055068+01:00",
+  "repository_head_at_test": "7547abbcf2aabd1c858bc615c3da819b0b1bb61b",
+  "runtime_reference_commit": "7f0237944bd086bb99bafed193e8e3d883cdc06c",
+  "branch": "codex/result-summary-20261126",
+  "overall": "PASS_WITH_STATED_LIMITS",
+  "input": "Pilzwurzel Pilzgeflecht Myzel. Fruchtkörper Fruchtkörper.",
+  "content_languages": [
+    "de-DE",
+    "en-US"
+  ],
+  "translator_source_language": "de-DE",
+  "translator_target_language": "en-US",
+  "actual_completed_browser_downloads": 9,
+  "previous_export_audit": "docs/verification/inspector-export-2026-11-27.json",
+  "cumulative_coverage": {
+    "cases": 5,
+    "actual_completed_browser_downloads": 15,
+    "note": "The earlier evidence retains its two German Inspector cases; this extension adds English Inspector and Translation aid with German and English interfaces."
+  },
+  "method": [
+    "Used the published demo UI, interface-language selector, mode buttons and recorded exact input.",
+    "Confirmed visible mode, content languages, four entries, five unique occurrences, categories and preferred designations in each case.",
+    "Awaited a download event before clicking Excel, CSV and JSON; retained the exact completed download path returned by the browser.",
+    "Parsed each original CSV and JSON, compared every field and row order to the existing mode-specific contract, and matched displayed entries by term.",
+    "Imported and rendered each original XLSX without modification or re-export; verified original ZIP/OOXML structures separately and inspected all three rendered tables.",
+    "Copied all nine originals byte-for-byte to the existing docs/verification directory and verified hashes."
+  ],
+  "cases": [
+    {
+      "id": "inspector-en",
+      "mode": "inspector",
+      "ui_language": "en",
+      "browser_summary": "4 entries · 5 occurrences",
+      "entries": 4,
+      "row_occurrence_total": 5,
+      "csv_json_check": "PASS",
+      "headers": [
+        "Found term",
+        "Rating",
+        "Count",
+        "Match languages",
+        "Preferred designation (German)",
+        "Preferred designation (English)"
+      ],
+      "csv_rows": [
+        [
+          "Pilzwurzel",
+          "Rejected",
+          "1",
+          "German",
+          "Myzel",
+          ""
+        ],
+        [
+          "Pilzgeflecht",
+          "Alternative",
+          "1",
+          "German",
+          "Myzel",
+          ""
+        ],
+        [
+          "Fruchtkörper",
+          "Preferred",
+          "2",
+          "German",
+          "Fruchtkörper",
+          ""
+        ],
+        [
+          "Myzel",
+          "Preferred",
+          "1",
+          "German",
+          "Myzel",
+          ""
+        ]
+      ],
+      "json_rows": [
+        {
+          "conceptID": "100301",
+          "term": "Pilzwurzel",
+          "category": "rejected",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ],
+          "categoryLabel": "Rejected"
+        },
+        {
+          "conceptID": "100301",
+          "term": "Pilzgeflecht",
+          "category": "alternative",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ],
+          "categoryLabel": "Alternative"
+        },
+        {
+          "conceptID": "100303",
+          "term": "Fruchtkörper",
+          "category": "preferred",
+          "count": 2,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Fruchtkörper"
+            }
+          ],
+          "categoryLabel": "Preferred"
+        },
+        {
+          "conceptID": "100301",
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ],
+          "categoryLabel": "Preferred"
+        }
+      ],
+      "csv": {
+        "parse": "PASS",
+        "encoding": "UTF-8 with BOM",
+        "delimiter": ";",
+        "line_separator": "CRLF",
+        "quoted_fields": true
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-inspector-en.xlsx",
+          "bytes": 9896,
+          "sha256": "8f3009d7d5e3e317f92e2811acb148cf7c6e111c06fd578e8a805a28b72777ee",
+          "completed_at_utc": "2026-11-26T23:35:20.878Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "csv",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-inspector-en.csv",
+          "bytes": 326,
+          "sha256": "d6d0cde35adadc9da2b9ea71f5c0403a69a3910e193de5103fa4bc9866fac549",
+          "completed_at_utc": "2026-11-26T23:35:21.962Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "json",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-inspector-en.json",
+          "bytes": 1160,
+          "sha256": "bb456f7fa9cee938fa4bba01f3664b1c3ae2b308b8202a32ca9fe9e944beb7cf",
+          "completed_at_utc": "2026-11-26T23:35:22.249Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        }
+      ],
+      "report_case_number": 3,
+      "result": "PASS",
+      "url": "https://www.flashterm.eu/demo/?ui=en&source=de-DE&target=en-US",
+      "ui_row_order": [
+        "Pilzwurzel",
+        "Pilzgeflecht",
+        "Fruchtkörper",
+        "Myzel"
+      ],
+      "export_row_order": [
+        "Pilzwurzel",
+        "Pilzgeflecht",
+        "Fruchtkörper",
+        "Myzel"
+      ],
+      "row_data_match_ui": "PASS; compared by term, category, preferred designation and count",
+      "xlsx": {
+        "import_engine": "@oai/artifact-tool SpreadsheetFile.importXlsx + workbook.inspect/render",
+        "read_only": true,
+        "worksheet": "Terminology review",
+        "values": [
+          [
+            "Terminology review",
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Mode",
+            "Inspector",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Language pair",
+            "German (de-DE) / English (en-US)",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Created",
+            "27 Nov 2026, 00:35",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Result",
+            "4 distinct terms · 5 occurrences",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Found term",
+            "Rating",
+            "Count",
+            "Match languages",
+            "Preferred designation (German)",
+            "Preferred designation (English)"
+          ],
+          [
+            "Pilzwurzel",
+            "Rejected",
+            1,
+            "German",
+            "Myzel",
+            null
+          ],
+          [
+            "Pilzgeflecht",
+            "Alternative",
+            1,
+            "German",
+            "Myzel",
+            null
+          ],
+          [
+            "Fruchtkörper",
+            "Preferred",
+            2,
+            "German",
+            "Fruchtkörper",
+            null
+          ],
+          [
+            "Myzel",
+            "Preferred",
+            1,
+            "German",
+            "Myzel",
+            null
+          ]
+        ],
+        "zip_crc_check": "PASS",
+        "xml_decode": "UTF-8 decoded without replacement characters",
+        "dimension": "A1:F11",
+        "autofilter": "A7:F11",
+        "merges": [
+          "A1:F1"
+        ],
+        "numeric_count_cells": {
+          "C8": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          },
+          "C9": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          },
+          "C10": {
+            "type": "n",
+            "value": 2,
+            "formula": null
+          },
+          "C11": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          }
+        },
+        "document_properties": {
+          "created": "2026-11-26T23:35:20Z",
+          "creator": "flashterm",
+          "subject": "Inspector: German (de-DE) / English (en-US)",
+          "title": "Terminology review"
+        },
+        "formulas_present": false,
+        "source_unchanged": true,
+        "rendered_and_visually_inspected": true,
+        "visual_observation": "All expected headers, metadata and values are readable; no clipped text, broken characters or #### in the unmodified imported workbook rendering.",
+        "native_microsoft_excel_used": false
+      }
+    },
+    {
+      "id": "translator-de",
+      "mode": "translator",
+      "ui_language": "de",
+      "browser_summary": "4 Einträge · 5 Fundstellen",
+      "entries": 4,
+      "row_occurrence_total": 5,
+      "csv_json_check": "PASS",
+      "headers": [
+        "term",
+        "category",
+        "count",
+        "preferredDesignation",
+        "termLanguage",
+        "preferredDesignationLanguage"
+      ],
+      "csv_rows": [
+        [
+          "Fruchtkörper",
+          "preferred",
+          "2",
+          "fruiting body",
+          "de-DE",
+          "en-US"
+        ],
+        [
+          "Myzel",
+          "preferred",
+          "1",
+          "mycelium",
+          "de-DE",
+          "en-US"
+        ],
+        [
+          "Pilzgeflecht",
+          "alternative",
+          "1",
+          "mycelium",
+          "de-DE",
+          "en-US"
+        ],
+        [
+          "Pilzwurzel",
+          "rejected",
+          "1",
+          "mycelium",
+          "de-DE",
+          "en-US"
+        ]
+      ],
+      "json_rows": [
+        {
+          "term": "Fruchtkörper",
+          "category": "preferred",
+          "count": 2,
+          "preferredDesignation": "fruiting body",
+          "preferredDesignationLanguage": "en-US",
+          "translationLanguage": "en-US",
+          "language": "de-DE",
+          "preferredTranslation": "fruiting body"
+        },
+        {
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 1,
+          "preferredDesignation": "mycelium",
+          "preferredDesignationLanguage": "en-US",
+          "translationLanguage": "en-US",
+          "language": "de-DE",
+          "preferredTranslation": "mycelium"
+        },
+        {
+          "term": "Pilzgeflecht",
+          "category": "alternative",
+          "count": 1,
+          "preferredDesignation": "mycelium",
+          "preferredDesignationLanguage": "en-US",
+          "translationLanguage": "en-US",
+          "language": "de-DE",
+          "preferredTranslation": "mycelium"
+        },
+        {
+          "term": "Pilzwurzel",
+          "category": "rejected",
+          "count": 1,
+          "preferredDesignation": "mycelium",
+          "preferredDesignationLanguage": "en-US",
+          "translationLanguage": "en-US",
+          "language": "de-DE",
+          "preferredTranslation": "mycelium"
+        }
+      ],
+      "csv": {
+        "parse": "PASS",
+        "encoding": "UTF-8 with BOM",
+        "delimiter": ";",
+        "line_separator": "CRLF",
+        "quoted_fields": true
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-translator-de.xlsx",
+          "bytes": 9809,
+          "sha256": "5ca47f8fd03182e0dbb97a52834b118359dae463b939d0176f5c2571b88fdf94",
+          "completed_at_utc": "2026-11-26T23:35:56.455Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "csv",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-translator-de.csv",
+          "bytes": 331,
+          "sha256": "d3ed1e543153050551740e572f07e23e514146ab53b3c24b9422f7a443853944",
+          "completed_at_utc": "2026-11-26T23:35:56.827Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "json",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-translator-de.json",
+          "bytes": 1073,
+          "sha256": "4dc5bf3e492057f0be6862a5a96c25610310012f481c135d78cd71a245a15407",
+          "completed_at_utc": "2026-11-26T23:35:57.848Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        }
+      ],
+      "report_case_number": 4,
+      "result": "PASS",
+      "url": "https://www.flashterm.eu/demo/?ui=de&source=de-DE&target=en-US",
+      "ui_row_order": [
+        "Pilzwurzel",
+        "Pilzgeflecht",
+        "Fruchtkörper",
+        "Myzel"
+      ],
+      "export_row_order": [
+        "Fruchtkörper",
+        "Myzel",
+        "Pilzgeflecht",
+        "Pilzwurzel"
+      ],
+      "row_data_match_ui": "PASS; compared by term, category, preferred designation and count",
+      "xlsx": {
+        "import_engine": "@oai/artifact-tool SpreadsheetFile.importXlsx + workbook.inspect/render",
+        "read_only": true,
+        "worksheet": "Terminologieprüfung",
+        "values": [
+          [
+            "Terminologieprüfung",
+            null,
+            null,
+            null
+          ],
+          [
+            "Modus",
+            "Übersetzungshilfe",
+            null,
+            null
+          ],
+          [
+            "Sprachpaar",
+            "Deutsch (de-DE) → Englisch (en-US)",
+            null,
+            null
+          ],
+          [
+            "Erstellt am",
+            "27.11.2026, 00:35",
+            null,
+            null
+          ],
+          [
+            "Ergebnis",
+            "4 unterschiedliche Termini · 5 Fundstellen",
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Gefundener Terminus",
+            "Bewertung",
+            "Anzahl",
+            "Vorzugsbenennung"
+          ],
+          [
+            "Fruchtkörper",
+            "Bevorzugt",
+            2,
+            "fruiting body"
+          ],
+          [
+            "Myzel",
+            "Bevorzugt",
+            1,
+            "mycelium"
+          ],
+          [
+            "Pilzgeflecht",
+            "Alternative",
+            1,
+            "mycelium"
+          ],
+          [
+            "Pilzwurzel",
+            "Abgelehnt",
+            1,
+            "mycelium"
+          ]
+        ],
+        "zip_crc_check": "PASS",
+        "xml_decode": "UTF-8 decoded without replacement characters",
+        "dimension": "A1:D11",
+        "autofilter": "A7:D11",
+        "merges": [
+          "A1:D1"
+        ],
+        "numeric_count_cells": {
+          "C8": {
+            "type": "n",
+            "value": 2,
+            "formula": null
+          },
+          "C9": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          },
+          "C10": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          },
+          "C11": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          }
+        },
+        "document_properties": {
+          "created": "2026-11-26T23:35:56Z",
+          "creator": "flashterm",
+          "subject": "Übersetzungshilfe: Deutsch (de-DE) → Englisch (en-US)",
+          "title": "Terminologieprüfung"
+        },
+        "formulas_present": false,
+        "source_unchanged": true,
+        "rendered_and_visually_inspected": true,
+        "visual_observation": "All expected headers, metadata and values are readable; no clipped text, broken characters or #### in the unmodified imported workbook rendering.",
+        "native_microsoft_excel_used": false
+      }
+    },
+    {
+      "id": "translator-en",
+      "mode": "translator",
+      "ui_language": "en",
+      "browser_summary": "4 entries · 5 occurrences",
+      "entries": 4,
+      "row_occurrence_total": 5,
+      "csv_json_check": "PASS",
+      "headers": [
+        "term",
+        "category",
+        "count",
+        "preferredDesignation",
+        "termLanguage",
+        "preferredDesignationLanguage"
+      ],
+      "csv_rows": [
+        [
+          "Fruchtkörper",
+          "preferred",
+          "2",
+          "fruiting body",
+          "de-DE",
+          "en-US"
+        ],
+        [
+          "Myzel",
+          "preferred",
+          "1",
+          "mycelium",
+          "de-DE",
+          "en-US"
+        ],
+        [
+          "Pilzgeflecht",
+          "alternative",
+          "1",
+          "mycelium",
+          "de-DE",
+          "en-US"
+        ],
+        [
+          "Pilzwurzel",
+          "rejected",
+          "1",
+          "mycelium",
+          "de-DE",
+          "en-US"
+        ]
+      ],
+      "json_rows": [
+        {
+          "term": "Fruchtkörper",
+          "category": "preferred",
+          "count": 2,
+          "preferredDesignation": "fruiting body",
+          "preferredDesignationLanguage": "en-US",
+          "translationLanguage": "en-US",
+          "language": "de-DE",
+          "preferredTranslation": "fruiting body"
+        },
+        {
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 1,
+          "preferredDesignation": "mycelium",
+          "preferredDesignationLanguage": "en-US",
+          "translationLanguage": "en-US",
+          "language": "de-DE",
+          "preferredTranslation": "mycelium"
+        },
+        {
+          "term": "Pilzgeflecht",
+          "category": "alternative",
+          "count": 1,
+          "preferredDesignation": "mycelium",
+          "preferredDesignationLanguage": "en-US",
+          "translationLanguage": "en-US",
+          "language": "de-DE",
+          "preferredTranslation": "mycelium"
+        },
+        {
+          "term": "Pilzwurzel",
+          "category": "rejected",
+          "count": 1,
+          "preferredDesignation": "mycelium",
+          "preferredDesignationLanguage": "en-US",
+          "translationLanguage": "en-US",
+          "language": "de-DE",
+          "preferredTranslation": "mycelium"
+        }
+      ],
+      "csv": {
+        "parse": "PASS",
+        "encoding": "UTF-8 with BOM",
+        "delimiter": ";",
+        "line_separator": "CRLF",
+        "quoted_fields": true
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-translator-en.xlsx",
+          "bytes": 9762,
+          "sha256": "da4df9892ddfb854f59d95cec0ad7846cf7521415d1ffaab8b31e41e7cca3704",
+          "completed_at_utc": "2026-11-26T23:35:38.968Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "csv",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-translator-en.csv",
+          "bytes": 331,
+          "sha256": "d3ed1e543153050551740e572f07e23e514146ab53b3c24b9422f7a443853944",
+          "completed_at_utc": "2026-11-26T23:35:39.297Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "json",
+          "evidence_file": "docs/verification/export-i18n-2026-11-27-translator-en.json",
+          "bytes": 1073,
+          "sha256": "4dc5bf3e492057f0be6862a5a96c25610310012f481c135d78cd71a245a15407",
+          "completed_at_utc": "2026-11-26T23:35:40.305Z",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        }
+      ],
+      "report_case_number": 5,
+      "result": "PASS",
+      "url": "https://www.flashterm.eu/demo/?ui=en&source=de-DE&target=en-US",
+      "ui_row_order": [
+        "Pilzwurzel",
+        "Pilzgeflecht",
+        "Fruchtkörper",
+        "Myzel"
+      ],
+      "export_row_order": [
+        "Fruchtkörper",
+        "Myzel",
+        "Pilzgeflecht",
+        "Pilzwurzel"
+      ],
+      "row_data_match_ui": "PASS; compared by term, category, preferred designation and count",
+      "xlsx": {
+        "import_engine": "@oai/artifact-tool SpreadsheetFile.importXlsx + workbook.inspect/render",
+        "read_only": true,
+        "worksheet": "Terminology review",
+        "values": [
+          [
+            "Terminology review",
+            null,
+            null,
+            null
+          ],
+          [
+            "Mode",
+            "Translation aid",
+            null,
+            null
+          ],
+          [
+            "Language pair",
+            "German (de-DE) → English (en-US)",
+            null,
+            null
+          ],
+          [
+            "Created",
+            "27 Nov 2026, 00:35",
+            null,
+            null
+          ],
+          [
+            "Result",
+            "4 distinct terms · 5 occurrences",
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Found term",
+            "Rating",
+            "Count",
+            "Preferred designation"
+          ],
+          [
+            "Fruchtkörper",
+            "Preferred",
+            2,
+            "fruiting body"
+          ],
+          [
+            "Myzel",
+            "Preferred",
+            1,
+            "mycelium"
+          ],
+          [
+            "Pilzgeflecht",
+            "Alternative",
+            1,
+            "mycelium"
+          ],
+          [
+            "Pilzwurzel",
+            "Rejected",
+            1,
+            "mycelium"
+          ]
+        ],
+        "zip_crc_check": "PASS",
+        "xml_decode": "UTF-8 decoded without replacement characters",
+        "dimension": "A1:D11",
+        "autofilter": "A7:D11",
+        "merges": [
+          "A1:D1"
+        ],
+        "numeric_count_cells": {
+          "C8": {
+            "type": "n",
+            "value": 2,
+            "formula": null
+          },
+          "C9": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          },
+          "C10": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          },
+          "C11": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          }
+        },
+        "document_properties": {
+          "created": "2026-11-26T23:35:38Z",
+          "creator": "flashterm",
+          "subject": "Translation aid: German (de-DE) → English (en-US)",
+          "title": "Terminology review"
+        },
+        "formulas_present": false,
+        "source_unchanged": true,
+        "rendered_and_visually_inspected": true,
+        "visual_observation": "All expected headers, metadata and values are readable; no clipped text, broken characters or #### in the unmodified imported workbook rendering.",
+        "native_microsoft_excel_used": false
+      }
+    }
+  ],
+  "translator_de_en_byte_identity": {
+    "csv": true,
+    "json": true
+  },
+  "observations": [
+    {
+      "id": "excel_summary_wording",
+      "status": "existing_behavior_unchanged",
+      "description": "Excel continues to use unterschiedliche Termini / distinct terms; the UI uses Einträge / entries. All tested counts agree."
+    },
+    {
+      "id": "translator_export_order",
+      "status": "existing_behavior_unchanged",
+      "description": "The UI lists rejected, alternative, then preferred entries. Translation aid exports preferred, alternative, then rejected entries. Export order is consistent across XLSX, CSV and JSON; values agree by term."
+    },
+    {
+      "id": "mode_specific_export_schema",
+      "status": "existing_behavior_unchanged",
+      "description": "Inspector CSV has six localized columns, and its JSON includes conceptID, languages, preferredDesignations and a localized categoryLabel. Translation aid CSV uses fixed technical columns and its JSON uses singular target-designation/translation fields. Its CSV and JSON are byte-identical between German and English UI for the recorded input; XLSX labels are localized."
+    },
+    {
+      "id": "inspector_match_language_semantics",
+      "status": "expected_behavior",
+      "description": "All recorded input matches are German. Inspector preferred designations therefore remain German and its English designation column is empty; Translation aid supplies mycelium and fruiting body in en-US."
+    },
+    {
+      "id": "interface_language_switch",
+      "status": "observed_navigation_behavior",
+      "description": "Selecting the interface language reloads the demo in Wiki mode. The required Inspector or Translation aid mode was selected again after inspecting the new state."
+    }
+  ],
+  "scope_limits": [
+    "This extension covers exactly three recorded cases, combined with two cases in the earlier evidence. It does not approve all export variants.",
+    "Content languages were de-DE/en-US and Translation aid direction was German to English. Other language pairs and reverse direction were not tested.",
+    "Native Microsoft Excel and interactive spreadsheet filtering were not operated; XLSX rendering used Artifact Tool.",
+    "The exports contain aggregated per-entry counts, not individual offsets or text contexts. Homonyms, overlapping or language-identical matches, large and empty export cases are outside this audit.",
+    "No narrow/mobile viewport or real screenreader acceptance is asserted.",
+    "Original suggested download filenames were not exposed by the API; the committed filenames are evidence labels.",
+    "The runtime reference is the previously verified published feature commit; no new publication or fresh live-file hash comparison was performed for this read-only audit."
+  ],
+  "runtime_files_modified": false,
+  "production_files_modified": false,
+  "application_test_suite_rerun": false,
+  "new_automated_application_tests": false
+}
