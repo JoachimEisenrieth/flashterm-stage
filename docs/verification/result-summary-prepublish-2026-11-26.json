@@ -1,0 +1,107 @@
+{
+  "started_at": "2026-11-26T18:30:22.680542+00:00",
+  "completed_at": "2026-11-26T18:30:30.101351+00:00",
+  "purpose": "Independent public GET integrity check before result-summary publication. No authentication and no public mutations.",
+  "method": "GET only",
+  "baseline": "releases/demo-2026-11-26/demo/",
+  "overall": "PASS",
+  "files": [
+    {
+      "path": "flashterm.js",
+      "url": "https://www.flashterm.eu/demo/flashterm.js",
+      "requested_at": "2026-11-26T18:30:22.686666+00:00",
+      "expected_state": "unchanged-existing-file",
+      "baseline_sha256": "053d1a7cb49141d41829de190cd8c8b654b7961966dfcc11649449cbf943dd71",
+      "http_status": 200,
+      "final_url": "https://www.flashterm.eu/demo/flashterm.js",
+      "bytes": 110681,
+      "sha256": "053d1a7cb49141d41829de190cd8c8b654b7961966dfcc11649449cbf943dd71",
+      "headers": {
+        "Date": "Thu, 26 Nov 2026 18:30:28 GMT",
+        "ETag": "\"1b059-661305d24b841\"",
+        "Last-Modified": "Thu, 26 Nov 2026 16:23:29 GMT",
+        "Content-Type": "text/javascript",
+        "Content-Length": "110681",
+        "Cache-Control": "no-cache"
+      },
+      "classification": "MATCHES_BASELINE",
+      "completed_at": "2026-11-26T18:30:29.103899+00:00"
+    },
+    {
+      "path": "flashterm.css",
+      "url": "https://www.flashterm.eu/demo/flashterm.css",
+      "requested_at": "2026-11-26T18:30:22.687297+00:00",
+      "expected_state": "unchanged-existing-file",
+      "baseline_sha256": "d533df750e09187dd53b1bf13d89a404b098768cad6105c1f6657921b5bb7ea2",
+      "http_status": 200,
+      "final_url": "https://www.flashterm.eu/demo/flashterm.css",
+      "bytes": 54148,
+      "sha256": "d533df750e09187dd53b1bf13d89a404b098768cad6105c1f6657921b5bb7ea2",
+      "headers": {
+        "Date": "Thu, 26 Nov 2026 18:30:29 GMT",
+        "ETag": "\"d384-660ba96f82c8a\"",
+        "Last-Modified": "Fri, 20 Nov 2026 19:52:53 GMT",
+        "Content-Type": "text/css",
+        "Content-Length": "54148",
+        "Cache-Control": "no-cache"
+      },
+      "classification": "MATCHES_BASELINE",
+      "completed_at": "2026-11-26T18:30:30.099903+00:00"
+    },
+    {
+      "path": "json/translations.json",
+      "url": "https://www.flashterm.eu/demo/json/translations.json",
+      "requested_at": "2026-11-26T18:30:22.687829+00:00",
+      "expected_state": "unchanged-existing-file",
+      "baseline_sha256": "ea51a57063dc3c4cbd6621b8b487b89722c806215ca832aed7f8f2df3d62f7bd",
+      "http_status": 200,
+      "final_url": "https://www.flashterm.eu/demo/json/translations.json",
+      "bytes": 7286,
+      "sha256": "ea51a57063dc3c4cbd6621b8b487b89722c806215ca832aed7f8f2df3d62f7bd",
+      "headers": {
+        "Date": "Thu, 26 Nov 2026 18:30:29 GMT",
+        "ETag": "\"1c76-66130555d5c17\"",
+        "Last-Modified": "Thu, 26 Nov 2026 16:21:18 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "7286",
+        "Cache-Control": "no-cache"
+      },
+      "classification": "MATCHES_BASELINE",
+      "completed_at": "2026-11-26T18:30:29.647569+00:00"
+    },
+    {
+      "path": "demo.js",
+      "url": "https://www.flashterm.eu/demo/demo.js",
+      "requested_at": "2026-11-26T18:30:22.689487+00:00",
+      "expected_state": "unchanged-existing-file",
+      "baseline_sha256": "6c96ada400635c049a29c97fa58b634da682c29ac2b8a303fc38f8a91b2bc58b",
+      "http_status": 200,
+      "final_url": "https://www.flashterm.eu/demo/demo.js",
+      "bytes": 33544,
+      "sha256": "6c96ada400635c049a29c97fa58b634da682c29ac2b8a303fc38f8a91b2bc58b",
+      "headers": {
+        "Date": "Thu, 26 Nov 2026 18:30:29 GMT",
+        "ETag": "\"8308-661305d490942\"",
+        "Last-Modified": "Thu, 26 Nov 2026 16:23:31 GMT",
+        "Content-Type": "text/javascript",
+        "Content-Length": "33544",
+        "Cache-Control": "no-cache"
+      },
+      "classification": "MATCHES_BASELINE",
+      "completed_at": "2026-11-26T18:30:29.948829+00:00"
+    },
+    {
+      "path": "src/app/mining-result-summary.js",
+      "url": "https://www.flashterm.eu/demo/src/app/mining-result-summary.js",
+      "requested_at": "2026-11-26T18:30:22.690567+00:00",
+      "expected_state": "not-present",
+      "baseline_sha256": null,
+      "http_status": 404,
+      "final_url": "https://www.flashterm.eu/demo/src/app/mining-result-summary.js",
+      "sha256": null,
+      "classification": "EXPECTED_NOT_FOUND",
+      "error": "HTTP Error 404: Not Found",
+      "completed_at": "2026-11-26T18:30:29.957583+00:00"
+    }
+  ]
+}

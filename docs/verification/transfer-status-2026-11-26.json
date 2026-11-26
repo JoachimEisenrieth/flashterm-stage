@@ -1,0 +1,95 @@
+{
+  "recordedAtUtc": "2026-11-26T19:14:33.772912+00:00",
+  "sourceFeatureCommit": "7f0237944bd086bb99bafed193e8e3d883cdc06c",
+  "branch": "codex/result-summary-20261126",
+  "documentation": "docs/uebertragungswege.md",
+  "gitHub": {
+    "origin": "https://github.com/JoachimEisenrieth/flashterm-stage.git",
+    "pushConfirmed": false,
+    "lastPushResult": "No GitHub write authentication; push did not execute.",
+    "lastAuthenticationResult": "Not completed; device code expired.",
+    "upstreamConfigured": false
+  },
+  "mac": {
+    "historicalProjectPath": "/Users/joachimeisenrieth/Development/flashterm STAGE",
+    "historicalPathDate": "2026-11-12",
+    "currentCodeDirectoryConfirmed": false,
+    "directFilesystemAccessInThisSession": false,
+    "deliveryToMacConfirmed": false
+  },
+  "hosting": {
+    "provider": "Hetzner",
+    "service": "Webhosting S",
+    "interface": "konsoleH / WebFTP",
+    "domain": "flashterm.eu",
+    "observedDocumentRoot": "/flashterm-eu-test-20261109",
+    "observedDirectoryTreeTarget": "public_html/flashterm-eu-test-20261109/demo/",
+    "publicUrl": "https://www.flashterm.eu/demo/",
+    "controlPanelAuthenticatedAtLastAttempt": true,
+    "webFtpAuthenticatedAtLastAttempt": false,
+    "lastWebFtpError": "Anmeldung fehlgeschlagen.",
+    "resultSummaryPublicationConfirmed": false
+  },
+  "lastPublicComparison": {
+    "completedAtUtc": "2026-11-26T18:30:30.101351+00:00",
+    "outcome": "PASS: existing files match the prior release; new helper returns HTTP 404.",
+    "evidence": "docs/verification/result-summary-prepublish-2026-11-26.json"
+  },
+  "runtimeFiles": [
+    {
+      "path": "demo.js",
+      "action": "replace",
+      "beforeSha256": "6c96ada400635c049a29c97fa58b634da682c29ac2b8a303fc38f8a91b2bc58b",
+      "afterSha256": "7c1133bad740bb3c33568ccf2780a0c583bc99c0e7773bf1b202eacb6276634e",
+      "bytes": 34179,
+      "previousBytes": 33544
+    },
+    {
+      "path": "flashterm.css",
+      "action": "replace",
+      "beforeSha256": "d533df750e09187dd53b1bf13d89a404b098768cad6105c1f6657921b5bb7ea2",
+      "afterSha256": "3ae5f84dd12a1e735725e7fbb37d353a76eb1ca895a70d4a4e682771495c1352",
+      "bytes": 54518,
+      "previousBytes": 54148
+    },
+    {
+      "path": "flashterm.js",
+      "action": "replace",
+      "beforeSha256": "053d1a7cb49141d41829de190cd8c8b654b7961966dfcc11649449cbf943dd71",
+      "afterSha256": "957da93628e43382d73ee60f7844cc4ab4b98a42965fd20944df5dbc28b34aab",
+      "bytes": 110643,
+      "previousBytes": 110681
+    },
+    {
+      "path": "json/translations.json",
+      "action": "replace",
+      "beforeSha256": "ea51a57063dc3c4cbd6621b8b487b89722c806215ca832aed7f8f2df3d62f7bd",
+      "afterSha256": "fbb712adf4e9b7935e2220fc1482c43d2d56e74c4eb0fb8f968238dde5351406",
+      "bytes": 7817,
+      "previousBytes": 7286
+    },
+    {
+      "path": "src/app/mining-result-summary.js",
+      "action": "add",
+      "beforeSha256": null,
+      "afterSha256": "fedaddeaf50a49230497347bd278a514653bc3e12152522f271df1890409fb8e",
+      "bytes": 1776,
+      "previousBytes": null
+    }
+  ],
+  "uploadOrder": [
+    "src/app/mining-result-summary.js",
+    "json/translations.json",
+    "flashterm.css",
+    "flashterm.js",
+    "demo.js"
+  ],
+  "rollbackOrder": [
+    "demo.js",
+    "flashterm.js",
+    "json/translations.json",
+    "flashterm.css"
+  ],
+  "browserReviewOfNewVersion": "Still pending; internal preview was unavailable.",
+  "scope": "Status record and transfer documentation only. No new authentication, push or production change performed while preparing this document."
+}
