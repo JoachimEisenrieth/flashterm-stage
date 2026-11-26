@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-11-26T21:18:14+00:00",
+  "recordedAtMez": "2026-11-26T22:18:14+01:00",
+  "sourceFeatureCommit": "7f0237944bd086bb99bafed193e8e3d883cdc06c",
+  "branch": "codex/result-summary-20261126",
+  "status": "PASS_WITH_STATED_LIMITS",
+  "method": "Actual browser UI, rendered desktop screenshots and DOM observations reported by the executing root assistant. Recording time is not an individual test execution timestamp.",
+  "reviewCopy": {
+    "urlAtReview": "https://www.flashterm.eu/demo-pruefung-20261126/demo/",
+    "runtimeMatchedIntendedReleaseBytes": true,
+    "runtimeMatchEvidence": "docs/verification/result-summary-postpublish-2026-11-26.json#review_copy_byte_check",
+    "checks": [
+      {
+        "case": "two-entries-six-occurrences",
+        "input": "Myzel Myzel Myzel. Fruchtkörper Fruchtkörper Fruchtkörper.",
+        "uiLanguages": [
+          "de",
+          "en"
+        ],
+        "modes": [
+          "inspector",
+          "translator"
+        ],
+        "entries": 2,
+        "occurrences": 6,
+        "result": "PASS"
+      },
+      {
+        "case": "singular",
+        "uiLanguages": [
+          "de"
+        ],
+        "entries": 1,
+        "occurrences": 1,
+        "result": "PASS"
+      },
+      {
+        "case": "no-matches",
+        "uiLanguages": [
+          "de",
+          "en"
+        ],
+        "modes": [
+          "inspector",
+          "translator"
+        ],
+        "entries": 0,
+        "occurrences": 0,
+        "result": "PASS"
+      },
+      {
+        "case": "clear-input",
+        "observed": "Clearing the text removes the result overview.",
+        "result": "PASS"
+      },
+      {
+        "case": "Pilzzucht",
+        "entries": 14,
+        "occurrences": 16,
+        "result": "PASS"
+      }
+    ],
+    "actualSanitizerAndDom": {
+      "sanitizer": "Actual DOMPurify in the browser",
+      "liveRegion": {
+        "role": "status",
+        "aria-live": "polite"
+      },
+      "visibleSummary": {
+        "aria-hidden": "true"
+      },
+      "result": "PASS",
+      "limit": "DOM attributes were observed; no actual screen reader announcement was tested."
+    },
+    "agenda": {
+      "deHeading": "Ergänzt · Ergebnisübersicht",
+      "enHeading": "Added · Result summary",
+      "existingEntriesPreserved": true,
+      "result": "PASS"
+    },
+    "desktopScreenshot": {
+      "viewportWidthCssPixels": 1348,
+      "result": "PASS",
+      "observed": "Summary and surrounding desktop layout displayed correctly."
+    },
+    "privateArchival": {
+      "destination": "/private/demo-pruefung-20261126",
+      "moveObservedInWebFtp": true,
+      "absentFromPublicDomainDirectory": true,
+      "filesDeleted": false,
+      "formerPublicUrlReturns404": true,
+      "publicRemovalVerifiedAtUtc": "2026-11-26T21:17:37.781143+00:00",
+      "publicRemovalEvidence": "docs/verification/result-summary-postpublish-2026-11-26.json#temporary_preview_cleanup"
+    }
+  },
+  "liveSmoke": {
+    "result": "PASS",
+    "urls": [
+      "https://www.flashterm.eu/demo/?ui=de&source=de-DE&target=en-US",
+      "https://www.flashterm.eu/demo/?ui=en&source=de-DE&target=en-US"
+    ],
+    "checks": [
+      {
+        "case": "two-entries-six-occurrences",
+        "input": "Myzel Myzel Myzel. Fruchtkörper Fruchtkörper Fruchtkörper.",
+        "uiLanguages": [
+          "de",
+          "en"
+        ],
+        "modes": [
+          "inspector",
+          "translator"
+        ],
+        "entries": 2,
+        "occurrences": 6,
+        "result": "PASS"
+      },
+      {
+        "case": "english-target-terms",
+        "observed": "The expected English target terms for fruiting body and mycelium were displayed correctly.",
+        "result": "PASS"
+      },
+      {
+        "case": "development-agenda",
+        "deHeading": "Ergänzt · Ergebnisübersicht",
+        "enHeading": "Added · Result summary",
+        "completeNewEntriesVisible": true,
+        "existingEntriesPreserved": true,
+        "result": "PASS"
+      },
+      {
+        "case": "desktop-layout",
+        "viewportWidthCssPixels": 1348,
+        "result": "PASS"
+      }
+    ],
+    "runtimeHashEvidence": "docs/verification/result-summary-postpublish-2026-11-26.json",
+    "runtimeHashVerifiedAtUtc": "2026-11-26T21:15:28.457012+00:00"
+  },
+  "notTested": [
+    {
+      "case": "narrow-viewport",
+      "reason": "The available browser API could not set a narrow viewport.",
+      "staticCssReview": "No concrete blocker identified; this is not a responsive browser acceptance test."
+    },
+    {
+      "case": "actual-screen-reader",
+      "reason": "No screen reader was operated; only the actual browser DOM attributes and live-region text structure were inspected."
+    }
+  ],
+  "scopeLimits": [
+    "Only the cases and browser surfaces explicitly recorded above are covered.",
+    "The singular, clear-input and Pilzzucht checks do not imply unrecorded language/mode combinations.",
+    "The pre-existing Node tests used DOM stubs and a sanitizer passthrough; they remain a separate historical evidence file.",
+    "No Mac filesystem delivery, narrow-screen acceptance or actual screen reader acceptance is asserted."
+  ],
+  "historicalAutomatedTestEvidence": "docs/verification/result-summary-2026-11-26.json",
+  "runtimeFilesModifiedForThisEvidence": false,
+  "newAutomatedTestsExecutedForThisEvidence": false
+}

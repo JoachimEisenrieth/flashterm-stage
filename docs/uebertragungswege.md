@@ -1,6 +1,6 @@
 # flashterm stage: Übertragungswege und Ablage
 
-Stand: 26. November 2026. Alle Uhrzeiten in diesem Dokument sind MEZ.
+Stand: 26. November 2026, 22:18:14 Uhr. Alle Uhrzeiten in diesem Dokument sind MEZ.
 
 Diese Markdown-Datei ist die maßgebliche Arbeitsdokumentation für die Übertragung von Quellcode, Projektkopien und Veröffentlichungen. Sie wird zusammen mit dem Projekt versioniert. Eine Änderung im Chat, eine Dateiübertragung und eine Veröffentlichung sind jeweils eigene Schritte mit einem eigenen Nachweis.
 
@@ -15,7 +15,7 @@ Joachim gibt das fachliche Ziel vor. Die ausführende Assistenz übernimmt die O
 - Eine notwendige Abweichung vom bestehenden Weg sachlich begründen und mit Quelle, Ziel und Ergebnis dokumentieren. Neue dauerhafte Ablagen oder Zugriffsmodelle nicht aus einem fehlgeschlagenen Anmeldeversuch ableiten.
 - Einen vorbereiteten Zwischenstand, eine Dateiübertragung und eine öffentliche Veröffentlichung immer getrennt ausweisen. Die Dokumentation im vorhandenen Projekt und die vorhandene geteilte Dokumentdatei fortschreiben.
 
-Die weiterhin beauftragte Reihenfolge ist: GitHub-Anmeldung vorlegen, den vorbereiteten Branch übertragen und prüfen; danach den bestehenden Hetzner-Zugang herstellen, die ausstehende Browserprüfung abschließen und Funktion sowie Agenda veröffentlichen und nachprüfen. Ein aktuell fehlender Zugang bleibt ausdrücklich offen, bis er nachweislich funktioniert.
+GitHub-Anmeldung und Übertragung bis `4178e3f` sind bestätigt. Über den wieder funktionierenden Hetzner-WebFTP-Zugang wurden die fünf vorgesehenen Laufzeitdateien aktiviert; öffentliche Prüfsummen und Browserprüfung bestätigen Ergebnisübersicht und Agenda. Die vorübergehende Prüfkopie liegt außerhalb des öffentlichen Domainverzeichnisses. Die Übernahme in die bestehende Mac-Arbeitskopie bleibt offen. Die abschließenden Nachweise gehören zum folgenden Dokumentationscommit auf demselben Branch; dessen ID ist der Git-Historie zu entnehmen.
 
 ## 1. Vier Zustände klar unterscheiden
 
@@ -33,13 +33,13 @@ Ein Commit überträgt keine Dateien zu GitHub. Ein Push veröffentlicht die Dem
 | Ort | Aufgabe | Bestätigter Stand beziehungsweise Grenze |
 | --- | --- | --- |
 | Aktuelle ChatGPT-Arbeitsumgebung | Code bearbeiten, prüfen, committen und Übergaben vorbereiten. | Temporäre Linux-Umgebung unter `/workspace`; kein Ordner auf dem Mac. |
-| GitHub: [JoachimEisenrieth/flashterm-stage](https://github.com/JoachimEisenrieth/flashterm-stage) | Gemeinsame, vom einzelnen Rechner unabhängige Git-Historie. | Repository erreichbar; Übernahme der neuen Commits noch nicht bestätigt. |
+| GitHub: [JoachimEisenrieth/flashterm-stage](https://github.com/JoachimEisenrieth/flashterm-stage) | Gemeinsame, vom einzelnen Rechner unabhängige Git-Historie. | Branch `codex/result-summary-20261126` erfolgreich übertragen; entfernter Stand `4178e3f283db2e533acc6524fe0e378f1156301d` bestätigt. |
 | Mac-Projektordner | Dauerhaft verfügbare lokale Arbeitskopie zum Lesen und Weiterentwickeln. | Der Finder-Screenshot vom 26.11.2026 bestätigt `/Users/joachimeisenrieth/Development` als Basisordner; geöffnet ist darin `flashterm Homepage`. Die bestehende Stage-Ablage wird vor einer Übernahme geprüft und weiterverwendet. Historisch belegt ist `/Users/joachimeisenrieth/Development/flashterm STAGE`. |
 | Aktives `demo/` im Repository | Bearbeitbare Fassung der öffentlichen Demo. | Enthält die neue Ergebnisübersicht und die ergänzte Entwicklungsagenda. |
 | `releases/demo-2026-11-26/` | Unveränderlicher Nachweis des vorherigen öffentlichen Releases und Rückweg. | Historischer Snapshot bleibt unverändert. |
 | `/workspace/shared/` | Dateiaustausch zwischen dieser Arbeitsumgebung und dem bereitgestellten Browser. | Technischer Zwischenort für Uploads; keine Ablage auf dem Mac und kein Veröffentlichungsnachweis. |
-| Hetzner-Webhosting | Auslieferung der öffentlichen Website und Demo. | Der bestätigte aktuelle Weg führt über konsoleH und WebFTP. |
-| [Öffentliche Demo](https://www.flashterm.eu/demo/?ui=de&source=de-DE&target=en-US) | Für Besucher sichtbarer Funktionsstand. | Zuletzt am 26.11.2026 um 19:30:30 Uhr gegen den vorherigen Release geprüft. Die neue Ergebnisübersicht war dort noch nicht vorhanden. |
+| Hetzner-Webhosting | Auslieferung der öffentlichen Website und Demo. | Anmeldung und Dateiübertragung über konsoleH/WebFTP erfolgreich; fünf Dateien aktiviert, vier Vorgänger als Rückfallkopien erhalten. |
+| [Öffentliche Demo](https://www.flashterm.eu/demo/?ui=de&source=de-DE&target=en-US) | Für Besucher sichtbarer Funktionsstand. | Ergebnisübersicht und Agenda veröffentlicht. Alle fünf Datei-Hashes am 26.11.2026 um 22:15:28 Uhr bestätigt; Deutsch und Englisch in beiden Modi ergänzend im Live-Browser geprüft. |
 
 Die Server-Anwendung in der Repository-Wurzel und die aktive öffentliche Demo unter `demo/` sind unterschiedliche Fassungen. Für die öffentliche Demo werden gezielt Dateien aus `demo/` verwendet. Die Wurzeldateien werden nicht pauschal darüberkopiert.
 
@@ -48,11 +48,11 @@ Die Server-Anwendung in der Repository-Wurzel und die aktive öffentliche Demo u
 | Von → nach | Übertragungsweg | Zweck und aktueller Zustand |
 | --- | --- | --- |
 | Bearbeitete Dateien → lokale Git-Historie | Commit | Änderungen nachvollziehbar festhalten. Funktion und Agenda sind committet. |
-| Arbeitskopie → GitHub | `git push` | Branch auf GitHub sichern. Beauftragt; Schreibanmeldung noch nicht abgeschlossen. |
+| Arbeitskopie → GitHub | `git push` | Anmeldung als `JoachimEisenrieth`, Push und anschließender Commit-Vergleich erfolgreich; Upstream für den Branch eingerichtet. Bestätigter Stand: `4178e3f`. |
 | GitHub → zusätzliche Arbeitskopie | `git clone` | Nur bei tatsächlich benötigter zusätzlicher Kopie; kein Standardersatz für einen vorhandenen Projektordner. Für den neuen Stand setzt dies einen bestätigten Push voraus. |
 | GitHub → vorhandene Mac-Arbeitskopie | Fetch und bewusste Übernahme | Neue Commits holen und lokale Arbeit berücksichtigen. Der vorhandene Mac-Ordner muss vorher geprüft werden. |
 | Diese Arbeitsumgebung → Mac | Vorbereitete Git-Projektkopie als ZIP | Transportreserve des Stands `f76a07b`, bereits erstellt. Keine neue führende Ablage und kein Auftrag an Joachim, eine zusätzliche Projektstruktur einzurichten. Die tatsächliche Übernahme auf dem Mac bleibt offen. |
-| Geprüftes Demo-Paket → Hetzner | WebFTP in konsoleH | Nur die vorgesehenen Laufzeitdateien austauschen. Der letzte Öffnungsversuch der Dateiverwaltung meldete „Anmeldung fehlgeschlagen“. |
+| Geprüftes Demo-Paket → Hetzner | WebFTP in konsoleH | Erfolgreich: fünf Laufzeitdateien aktiviert und öffentlich nachgeprüft. Die vier ersetzten Vorgänger bleiben unter `*.pre-result-summary-20261126.*` erhalten. |
 | Hetzner → Browser beziehungsweise Prüfwerkzeug | Öffentliche HTTPS-Abrufe | Ausgelieferte Dateien und sichtbares Verhalten nachprüfen. Dieser Leseweg veröffentlicht selbst nichts. |
 | Gesicherter vorheriger Release → Hetzner | Gezielte Rückübertragung | Bei einem Fehler den vorherigen Funktionsstand wiederherstellen. Vier Vorgängerdateien für die aktuelle Änderung sind gesichert. |
 | BACKSTAGE/FileMaker → Stage-Datenbestand | Geprüfte Publication mit Assets | Eigener fachlicher Veröffentlichungsprozess. Gehört nicht zum aktuellen Code- und Agenda-Update. |
@@ -69,17 +69,19 @@ Für diesen Ablauf ist keine automatische Veröffentlichung von GitHub nach Hetz
 | `96fe202` | Vorherigen Evaluierungs- und Veröffentlichungsstand dokumentiert und gesichert. |
 | `3d828cf` | Sichtbare Ergebnisübersicht mit Einträgen und eindeutigen Fundstellen umgesetzt. |
 | `7f02379` | Öffentliche Entwicklungsagenda auf Deutsch und Englisch ergänzt. |
+| `4178e3f` | Bestehende Übertragungswege und Anmeldung durch den Benutzer dokumentiert; dieser Stand ist auf GitHub bestätigt. |
 
 Der Funktions- und Agenda-Stand ist `7f0237944bd086bb99bafed193e8e3d883cdc06c` auf dem Branch `codex/result-summary-20261126`. Die ergänzende Übertragungsdokumentation kann in einem späteren Commit desselben Branchs liegen; die genaue Paketversion ist deshalb immer mit `git log -1` beziehungsweise dem Paket-Prüfprotokoll festzustellen.
 
-Für die Funktionsänderung sind 260 von 260 automatisierten Tests bestanden, darunter zwölf neue gezielte Prüfungen. Die anschließende Agenda-Ergänzung wurde auf JavaScript-Syntax und die erzeugten deutschen und englischen Inhalte geprüft. Der Test mit ersetztem DOM und Sanitizer bestätigt keine reale Layout- oder Screenreader-Abnahme. Die Browser-Sichtprüfung der neuen Fassung bleibt offen.
+Für die Funktionsänderung sind 260 von 260 automatisierten Tests bestanden, darunter zwölf neue gezielte Prüfungen. Die anschließende Agenda-Ergänzung wurde auf JavaScript-Syntax und die erzeugten deutschen und englischen Inhalte geprüft. Dieser historische Testlauf verwendete einen ersetzten DOM und Sanitizer. Ergänzend sind nun die tatsächliche Browserdarstellung, DOMPurify und die erzeugten ARIA-Attribute geprüft. Die Desktop-Prüfung bei 1348 CSS-Pixeln bestand auf der passenden Prüfkopie und abschließend auf der öffentlichen Demo. Eine schmale Ansicht konnte mit der verfügbaren Browser-API nicht eingestellt werden; ein echter Screenreader wurde nicht getestet. Diese Grenzen bleiben im [Browser-Prüfnachweis](verification/result-summary-browser-2026-11-26.json) ausdrücklich erhalten.
 
 ### Zugänge und noch ausstehende Übernahmen
 
-- **GitHub:** Lesen des Repositorys war möglich. Der Push wurde mangels Schreibanmeldung nicht ausgeführt. Der anschließend begonnene Anmeldevorgang wurde nicht abgeschlossen; der Gerätecode lief ab. Für den neuen Branch ist noch kein bestätigter GitHub-Stand vorhanden.
-- **Hetzner:** Die konsoleH-Verwaltung war angemeldet. Die Anmeldung der daraus geöffneten WebFTP-Dateiverwaltung schlug fehl. Eine offene Hosting-Verwaltung allein bestätigt daher keinen funktionierenden Dateizugriff.
+- **GitHub:** Anmeldung als `JoachimEisenrieth` mit `gh api user` bestätigt. `git push --set-upstream origin codex/result-summary-20261126` war erfolgreich; der anschließende `git ls-remote`-Abgleich bestätigte exakt `4178e3f283db2e533acc6524fe0e378f1156301d` auf `refs/heads/codex/result-summary-20261126`. Der Upstream ist eingerichtet. Diese Bestätigung wurde am 26.11.2026 um 21:43:26 Uhr dokumentiert; die früheren Anmeldeprobleme sind damit erledigt. Spätere Commits werden gesondert übertragen und nachgeprüft.
+- **Hetzner:** Anmeldung und Dateioperationen in der aus konsoleH geöffneten WebFTP-Dateiverwaltung waren erfolgreich. Die frühere fehlgeschlagene Anmeldung ist erledigt. Domainzuordnung und Demo-Ziel wurden erneut im UI geprüft; die fünf vorgesehenen Dateien sind aktiviert.
 - **Mac:** Der Basisordner `/Users/joachimeisenrieth/Development` ist durch den vom Nutzer bereitgestellten Finder-Screenshot bestätigt. In dieser Sitzung besteht weiterhin kein direkter Zugriff auf das Dateisystem des Mac; dort wurde noch keine neue Stage-Kopie abgelegt.
-- **Öffentliche Demo:** Die neue Ergebnisübersicht und der neue Agenda-Eintrag sind noch nicht als veröffentlicht bestätigt. Die erfolgreiche öffentliche Vorabprüfung vom 26.11.2026 um 19:30:30 Uhr zeigte weiterhin die Vorgängerdateien; das neue Hilfsmodul war noch nicht vorhanden.
+- **Öffentliche Demo:** Ergebnisübersicht und Agenda sind veröffentlicht. Der unabhängige HTTPS-Abgleich bestätigte am 26.11.2026 um 22:15:28 Uhr alle fünf vorgesehenen Dateien bytegenau. Die abschließende Live-Prüfung bestätigte Deutsch und Englisch, Inspector und Übersetzungshilfe mit jeweils 2 Einträgen und 6 Fundstellen sowie beide Agenda-Fassungen. Die frühere Vorabprüfung um 19:30:30 Uhr bleibt als Nachweis des Vorgängerstands erhalten.
+- **Prüfkopie:** Der vorübergehend öffentliche Ordner wurde ohne Löschen nach `/private/demo-pruefung-20261126` verschoben. Das Ziel war in WebFTP sichtbar und der Ordner im öffentlichen Domainverzeichnis nicht mehr vorhanden. Ein unabhängiger Abruf der bisherigen Prüf-URL bestätigte um 22:17:37 Uhr HTTP 404 ohne Demo-Marker.
 
 Der Auftrag zum Speichern und Veröffentlichen liegt bereits vor. Fehlende technische Zugänge sind von einer fehlenden inhaltlichen Freigabe zu unterscheiden.
 
@@ -95,9 +97,9 @@ Die Transportkopie enthält keine lokale `config.js`, keine ursprüngliche Git-Z
 
 Beim Zugriff auf die vorhandene Mac-Arbeitskopie prüft die Assistenz Pfad, Repository, Branch, letzten Commit und uncommittete Änderungen. Anschließend werden die beauftragten Commits gezielt übernommen. Neue Commits holen, lokale Änderungen berücksichtigen und das Ergebnis prüfen gehören zur technischen Durchführung durch die Assistenz. Ein neuer Clone ist nur bei einem konkret festgestellten Bedarf an einer zusätzlichen Arbeitskopie vorgesehen.
 
-### GitHub-Übertragung abschließen
+### GitHub-Übertragung prüfen und fortschreiben
 
-Nach funktionierender Anmeldung und Prüfung des beabsichtigten Branchs:
+Die Übertragung bis einschließlich `4178e3f283db2e533acc6524fe0e378f1156301d` ist bestätigt. Für spätere Commits wird derselbe Ablauf nach Prüfung des beabsichtigten Branchs fortgeführt:
 
 ```sh
 git push -u origin codex/result-summary-20261126
@@ -138,13 +140,29 @@ Der neue Controller darf nicht vor seinem importierten Modul bereitgestellt werd
 
 Das vollständige Projekt, Git-Historie, ZIP-Archive, Prüfprotokolle und lokale Konfigurationsdateien werden nicht in das öffentliche Demo-Verzeichnis geladen. Das vorbereitete kleine Veröffentlichungsarchiv enthält ausschließlich diese fünf Laufzeitdateien. Sein Rückwegarchiv enthält die vier vorherigen Dateien.
 
-### Prüfung vor und nach dem Austausch
+### Beobachtetes WebFTP-Verhalten und Rückfallkopien
 
-Vor dem Austausch werden die bestehenden öffentlichen Dateien gegen die gesicherten Vorgänger abgeglichen. Ein späterer Veröffentlichungsversuch darf sich nicht allein auf den alten Abgleich von 19:30 Uhr verlassen. Zwischenzeitliche Änderungen sind zuerst zu klären.
+WebFTP überschreibt beim Upload eine gleichnamige vorhandene Datei nicht, sondern legt eine Datei mit einem Namenszusatz wie `(1)` an. Ein erfolgreicher Upload allein aktiviert deshalb noch nicht die neue Fassung. Der ausgeführte Ablauf lautet: neue Datei hochladen und zuordnen, bisherigen kanonischen Dateinamen unter `*.pre-result-summary-20261126.*` sichern, anschließend die neue Datei auf den kanonischen Namen umbenennen und öffentlich per Hash prüfen. Bereits erhaltene Rückfallkopien werden nicht überschrieben. Für die vier ersetzten Dateien wurden diese Vorgänger erhalten; das neue Hilfsmodul hatte keinen Vorgänger.
 
-Die neue Darstellung wird vor der Freigabe zur Veröffentlichung im Browser geprüft: Deutsch und Englisch, Inspector und Übersetzungshilfe, eine schmale und eine breite Ansicht, Text leeren sowie ein Lauf ohne Treffer. Die bisher blockierte interne Vorschau gilt nicht als bestandene Sichtprüfung.
+Wird dieselbe lokale Datei unmittelbar erneut ausgewählt, kann die Dateiauswahl ohne neues Upload-Ereignis bleiben. In diesem Fall WebFTP neu laden, gegebenenfalls den Willkommensdialog schließen und den üblichen Upload erneut ausführen; anschließend die tatsächlich entstandene Datei prüfen.
 
-Nach dem Austausch werden die fünf ausgelieferten Dateien per HTTPS mit ihren vorgesehenen Prüfsummen verglichen. Anschließend werden Ergebnisübersicht, Sprach- und Moduswechsel sowie der neue Agenda-Eintrag direkt in der öffentlichen Demo geprüft. Erst dann werden der Status „veröffentlicht“, Zeitpunkt und zugehöriger Commit dokumentiert.
+### Browserprüfung und vorübergehende Prüfkopie
+
+Die interne Vorschau blieb mit HTTP 401 blockiert; ein `file://`-Aufruf wurde durch die Browser-URL-Regeln abgewiesen. Über den bestehenden konsoleH/WebFTP-Weg wurde deshalb vorübergehend eine Kopie unter `public_html/flashterm-eu-test-20261109/demo-pruefung-20261126/demo/` bereitgestellt und mit den fünf vorgesehenen Dateien bestückt. Ihr geprüfter Laufzeitstand entsprach bytegenau der vorgesehenen Veröffentlichung.
+
+Auf dieser Kopie wurden Deutsch und Englisch in Inspector und Übersetzungshilfe mit 2 Einträgen und 6 Fundstellen sowie ohne Treffer mit 0/0 geprüft. Zusätzlich bestanden die deutsche Einzahl 1/1, das Leeren des Textes, das Pilzzucht-Beispiel mit 14/16 und die Prüfung beider Agenda-Fassungen. Im tatsächlichen DOM nach DOMPurify blieben der Live-Bereich mit `role="status"` und `aria-live="polite"` sowie die sichtbare Kopie mit `aria-hidden="true"` erhalten. Die breite Ansicht bei 1348 CSS-Pixeln war ordentlich dargestellt. Eine schmale Ansicht wurde nicht geprüft, weil die verfügbare Browser-API sie nicht einstellen konnte; die statische CSS-Prüfung zeigte keinen konkreten Blocker. Ein echter Screenreader-Test ist weiterhin nicht erfolgt.
+
+Nach dem Live-Austausch wurden Deutsch und Englisch sowie beide Modi erneut direkt unter `/demo/` geprüft: jeweils 2 Einträge und 6 Fundstellen, passende englische Zielbenennungen sowie vollständige neue und vorhandene Agenda-Einträge. Auch die Live-Ansicht bei 1348 CSS-Pixeln war korrekt dargestellt. Diese Desktop-Abnahme ist abgeschlossen; sie behauptet keine Prüfung aller Ansichtsgrößen oder assistiver Technik.
+
+Die Prüfkopie wurde anschließend vollständig nach `/private/demo-pruefung-20261126` verschoben. In WebFTP war sie im privaten Bereich sichtbar und im öffentlichen Domainverzeichnis nicht mehr vorhanden; es wurden keine Dateien gelöscht. Der öffentliche GET der bisherigen Prüf-URL lieferte am 26.11.2026 um 22:17:37 Uhr HTTP 404 ohne Demo-Marker.
+
+### Öffentlicher Dateiabgleich
+
+Der unmittelbar vor der Übernahme erneuerte Vorabgleich um 22:06:45 Uhr bestätigte weiterhin die vier gesicherten Vorgänger und das noch fehlende neue Hilfsmodul. Dieser Abgleich und die bytegenaue Prüfung der Browser-Prüfkopie um 22:00:13 Uhr sind im nachfolgenden Veröffentlichungsnachweis vollständig mitgeführt.
+
+Der unabhängige HTTPS-Abgleich am 26.11.2026 um 22:15:28 Uhr bestätigte alle fünf kanonischen Laufzeitdateien mit HTTP 200, erwarteter Länge und SHA-256 des Funktions- und Agenda-Stands `7f02379`. Alle 74 Prüfsummeneinträge des historischen Release-Archivs bestanden weiterhin. [Dateiabgleich und Entfernung der öffentlichen Prüfkopie](verification/result-summary-postpublish-2026-11-26.json) sowie [Browserprüfung](verification/result-summary-browser-2026-11-26.json) belegen gemeinsam die abgeschlossene Veröffentlichung.
+
+Bei einer späteren Veröffentlichung werden der dann vorhandene öffentliche Stand und das neue Paket erneut verglichen. Ein früherer Abgleich ersetzt diese Prüfung nicht.
 
 ### Rückweg
 
@@ -155,7 +173,7 @@ Falls die veröffentlichte Ergänzung einen Fehler zeigt, werden die vier Vorgä
 3. bisherige `json/translations.json`;
 4. bisherige `flashterm.css`.
 
-Für das neue Hilfsmodul gibt es keinen Vorgänger. Nach Wiederherstellung des alten Controllers wird es nicht mehr importiert und kann zunächst unbenutzt liegenbleiben. Historische Release-Snapshots und bereits vorhandene Rückfallkopien werden erhalten.
+Für das neue Hilfsmodul gibt es keinen Vorgänger. Nach Wiederherstellung des alten Controllers wird es nicht mehr importiert und kann zunächst unbenutzt liegenbleiben. Historische Release-Snapshots und bereits vorhandene Rückfallkopien werden erhalten. Für die Rückübertragung können die geprüften Dateien des Rückwegarchivs verwendet werden; wegen der WebFTP-Namenskollisionen werden sie ebenso bewusst auf die kanonischen Namen aktiviert. Der dann aktuelle Stand und die erhaltenen Vorgänger bleiben gesichert. Anschließend folgen erneut öffentlicher Hashvergleich und Browserprüfung.
 
 ## 7. Terminologiedaten getrennt übertragen
 
@@ -176,7 +194,9 @@ Nach einer bestätigten Ablage auf dem Mac werden der tatsächlich verwendete Pr
 Die folgenden Belege liegen mit im versionierten Projekt:
 
 - [Aktueller Übertragungsstatus und fünf Dateiprüfsummen](verification/transfer-status-2026-11-26.json).
-- [Öffentlicher Vorabgleich vom 26. November](verification/result-summary-prepublish-2026-11-26.json).
+- [Öffentlicher Vorabgleich des Vorgängerstands](verification/result-summary-prepublish-2026-11-26.json).
+- [Erfolgreicher Live-Dateiabgleich, historisches Archiv und Entfernung der öffentlichen Prüfkopie](verification/result-summary-postpublish-2026-11-26.json).
+- [Browserprüfung mit ausdrücklich benannten Grenzen](verification/result-summary-browser-2026-11-26.json).
 - [Prüfnachweis der Ergebnisübersicht](verification/result-summary-2026-11-26.json).
 - [Beschreibung der Ergebnisübersicht und Agenda](result-summary-2026-11-26.md).
 - [Entwicklung der aktiven Demo](demo-development.md).

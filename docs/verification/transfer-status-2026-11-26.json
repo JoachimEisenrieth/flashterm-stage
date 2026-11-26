@@ -1,14 +1,20 @@
 {
-  "recordedAtUtc": "2026-11-26T19:14:33.772912+00:00",
+  "recordedAtUtc": "2026-11-26T21:18:14+00:00",
   "sourceFeatureCommit": "7f0237944bd086bb99bafed193e8e3d883cdc06c",
   "branch": "codex/result-summary-20261126",
   "documentation": "docs/uebertragungswege.md",
   "gitHub": {
     "origin": "https://github.com/JoachimEisenrieth/flashterm-stage.git",
-    "pushConfirmed": false,
-    "lastPushResult": "No GitHub write authentication; push did not execute.",
-    "lastAuthenticationResult": "Not completed; device code expired.",
-    "upstreamConfigured": false
+    "pushConfirmed": true,
+    "lastPushResult": "git push --set-upstream origin codex/result-summary-20261126 succeeded; subsequent git ls-remote returned the exact intended commit.",
+    "lastAuthenticationResult": "Authenticated; gh api user confirmed JoachimEisenrieth.",
+    "authenticatedAccount": "JoachimEisenrieth",
+    "upstreamConfigured": true,
+    "upstream": "origin/codex/result-summary-20261126",
+    "verifiedRemoteRef": "refs/heads/codex/result-summary-20261126",
+    "verifiedRemoteCommit": "4178e3f283db2e533acc6524fe0e378f1156301d",
+    "confirmationRecordedAtUtc": "2026-11-26T20:43:26+00:00",
+    "confirmationRecordedAtMez": "2026-11-26T21:43:26+01:00"
   },
   "mac": {
     "historicalProjectPath": "/Users/joachimeisenrieth/Development/flashterm STAGE",
@@ -33,14 +39,40 @@
     "observedDirectoryTreeTarget": "public_html/flashterm-eu-test-20261109/demo/",
     "publicUrl": "https://www.flashterm.eu/demo/",
     "controlPanelAuthenticatedAtLastAttempt": true,
-    "webFtpAuthenticatedAtLastAttempt": false,
-    "lastWebFtpError": "Anmeldung fehlgeschlagen.",
-    "resultSummaryPublicationConfirmed": false
+    "webFtpAuthenticatedAtLastAttempt": true,
+    "lastWebFtpError": null,
+    "resultSummaryPublicationConfirmed": true,
+    "priorWebFtpFailureResolved": true,
+    "liveFilesActivated": true,
+    "liveFilesActivatedCount": 5,
+    "predecessorFilesPreserved": 4,
+    "predecessorBackupNamePattern": "*.pre-result-summary-20261126.*",
+    "predecessorPreservationEvidence": "Observed in WebFTP by the executing assistant; remote backup hashes were not independently checked.",
+    "uploadNameCollisionBehavior": "Existing canonical files are not overwritten: WebFTP creates a name with a (1) suffix. Preserve the previous canonical file, then rename the verified new upload to the canonical name. Never overwrite retained backups.",
+    "publicHashVerification": "PASS: all five canonical runtime files match the intended bytes and SHA-256 values.",
+    "publicHashVerificationCompletedAtUtc": "2026-11-26T21:15:28.457012+00:00",
+    "publicHashEvidence": "docs/verification/result-summary-postpublish-2026-11-26.json",
+    "liveBrowserSmoke": "PASS: DE and EN, Inspector and Translation aid, 2 entries / 6 occurrences, target terms, agenda and desktop layout.",
+    "browserEvidence": "docs/verification/result-summary-browser-2026-11-26.json",
+    "temporaryReviewCopy": {
+      "reason": "Internal preview returned HTTP 401; file URL was rejected by browser URL policy. The established konsoleH/WebFTP route was used for a temporary browser-review copy.",
+      "formerPublicDirectory": "/public_html/flashterm-eu-test-20261109/demo-pruefung-20261126",
+      "formerPublicUrl": "https://www.flashterm.eu/demo-pruefung-20261126/demo/?ui=de&source=de-DE&target=en-US",
+      "reviewedRuntimeMatchedReleaseBytes": true,
+      "archiveMoveConfirmed": true,
+      "privateDestination": "/private/demo-pruefung-20261126",
+      "archiveMoveEvidence": "Root WebFTP observation: destination visible in /private/, folder absent from the public domain root; no files deleted.",
+      "filesDeleted": false,
+      "formerPublicUrlHttpStatus": 404,
+      "demoPageMarkersFound": [],
+      "publicRemovalVerifiedAtUtc": "2026-11-26T21:17:37.781143+00:00",
+      "publicRemovalEvidence": "docs/verification/result-summary-postpublish-2026-11-26.json#temporary_preview_cleanup"
+    }
   },
   "lastPublicComparison": {
-    "completedAtUtc": "2026-11-26T18:30:30.101351+00:00",
-    "outcome": "PASS: existing files match the prior release; new helper returns HTTP 404.",
-    "evidence": "docs/verification/result-summary-prepublish-2026-11-26.json"
+    "completedAtUtc": "2026-11-26T21:15:28.457012+00:00",
+    "outcome": "PASS: all five published runtime files return HTTP 200 and match intended bytes and SHA-256 values.",
+    "evidence": "docs/verification/result-summary-postpublish-2026-11-26.json"
   },
   "runtimeFiles": [
     {
@@ -97,12 +129,19 @@
     "json/translations.json",
     "flashterm.css"
   ],
-  "browserReviewOfNewVersion": "Still pending; internal preview was unavailable.",
-  "scope": "Status record and transfer documentation only. No new authentication, push or production change performed while preparing this document.",
+  "browserReviewOfNewVersion": "PASS for the recorded desktop review-copy checks and final live smoke in DE/EN and both modes. Narrow viewport and actual screen reader were not tested.",
+  "scope": "GitHub commit 4178e3f is confirmed. Hetzner publication of the five runtime files and agenda, public hashes, desktop browser acceptance and removal of the temporary public preview are confirmed. No Mac transfer is confirmed.",
   "workflowInstruction": {
     "owner": "Assistant handles organization, documentation and technical execution.",
     "authentication": "Present only the required sign-in to the user, then continue the already authorized task.",
     "routeContinuity": "Reuse documented existing paths and transfer routes; do not create a new structure because access failed.",
     "documentIdentity": "Update the existing canonical Markdown document and its existing shared file."
-  }
+  },
+  "recordedAtMez": "2026-11-26T22:18:14+01:00",
+  "priorPublicComparison": {
+    "completedAtUtc": "2026-11-26T18:30:30.101351+00:00",
+    "outcome": "PASS: existing files match the prior release; new helper returns HTTP 404.",
+    "evidence": "docs/verification/result-summary-prepublish-2026-11-26.json"
+  },
+  "browserReviewEvidence": "docs/verification/result-summary-browser-2026-11-26.json"
 }
