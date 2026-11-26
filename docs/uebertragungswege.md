@@ -4,6 +4,19 @@ Stand: 26. November 2026. Alle Uhrzeiten in diesem Dokument sind MEZ.
 
 Diese Markdown-Datei ist die maßgebliche Arbeitsdokumentation für die Übertragung von Quellcode, Projektkopien und Veröffentlichungen. Sie wird zusammen mit dem Projekt versioniert. Eine Änderung im Chat, eine Dateiübertragung und eine Veröffentlichung sind jeweils eigene Schritte mit einem eigenen Nachweis.
 
+## Verbindlicher Arbeitsablauf für die Assistenz
+
+Joachim gibt das fachliche Ziel vor. Die ausführende Assistenz übernimmt die Organisation, die technische Durchführung und die Pflege dieser Dokumentation. Dieses Dokument dient der Wiederaufnahme bestehender Abläufe; es ist keine Einrichtungs- oder Übertragungsliste für Joachim.
+
+- Vor einer Übertragung zuerst `AGENTS.md`, diese Dokumentation und den vorhandenen Status lesen. Bereits bekannte Pfade, Repositorys und bestätigte Übertragungswege wiederverwenden.
+- Eine vorübergehende Zugangssperre ist ein offener Zugang, kein Anlass, eine neue Ordnerstruktur, zusätzliche Entwicklungsumgebung oder einen neuen Standardweg einzuführen.
+- Falls eine Anmeldung notwendig ist, Joachim genau diese Anmeldung im vorgesehenen Zugang vorlegen. Nach seiner Anmeldung den bereits beauftragten Ablauf eigenständig fortsetzen. Keine Kennwörter oder Anmeldecodes im Chat abfragen.
+- Joachims Mitwirkung auf den tatsächlich nötigen Anmelde- oder Freigabeschritt begrenzen. Keine vorbereitenden Strukturaufgaben oder wiederholten inhaltlichen Bestätigungen verlangen, wenn Ziel und Auftrag bereits feststehen.
+- Eine notwendige Abweichung vom bestehenden Weg sachlich begründen und mit Quelle, Ziel und Ergebnis dokumentieren. Neue dauerhafte Ablagen oder Zugriffsmodelle nicht aus einem fehlgeschlagenen Anmeldeversuch ableiten.
+- Einen vorbereiteten Zwischenstand, eine Dateiübertragung und eine öffentliche Veröffentlichung immer getrennt ausweisen. Die Dokumentation im vorhandenen Projekt und die vorhandene geteilte Dokumentdatei fortschreiben.
+
+Die weiterhin beauftragte Reihenfolge ist: GitHub-Anmeldung vorlegen, den vorbereiteten Branch übertragen und prüfen; danach den bestehenden Hetzner-Zugang herstellen, die ausstehende Browserprüfung abschließen und Funktion sowie Agenda veröffentlichen und nachprüfen. Ein aktuell fehlender Zugang bleibt ausdrücklich offen, bis er nachweislich funktioniert.
+
 ## 1. Vier Zustände klar unterscheiden
 
 | Aussage | Was sie tatsächlich bestätigt | Was dafür als Nachweis dient |
@@ -21,7 +34,7 @@ Ein Commit überträgt keine Dateien zu GitHub. Ein Push veröffentlicht die Dem
 | --- | --- | --- |
 | Aktuelle ChatGPT-Arbeitsumgebung | Code bearbeiten, prüfen, committen und Übergaben vorbereiten. | Temporäre Linux-Umgebung unter `/workspace`; kein Ordner auf dem Mac. |
 | GitHub: [JoachimEisenrieth/flashterm-stage](https://github.com/JoachimEisenrieth/flashterm-stage) | Gemeinsame, vom einzelnen Rechner unabhängige Git-Historie. | Repository erreichbar; Übernahme der neuen Commits noch nicht bestätigt. |
-| Mac-Projektordner | Dauerhaft verfügbare lokale Arbeitskopie zum Lesen und Weiterentwickeln. | Der Finder-Screenshot vom 26.11.2026 bestätigt `/Users/joachimeisenrieth/Development` als Basisordner; geöffnet ist darin `flashterm Homepage`. Eine neue Stage-Kopie soll als eigener Ordner daneben liegen. Historisch belegt ist außerdem `/Users/joachimeisenrieth/Development/flashterm STAGE`. |
+| Mac-Projektordner | Dauerhaft verfügbare lokale Arbeitskopie zum Lesen und Weiterentwickeln. | Der Finder-Screenshot vom 26.11.2026 bestätigt `/Users/joachimeisenrieth/Development` als Basisordner; geöffnet ist darin `flashterm Homepage`. Die bestehende Stage-Ablage wird vor einer Übernahme geprüft und weiterverwendet. Historisch belegt ist `/Users/joachimeisenrieth/Development/flashterm STAGE`. |
 | Aktives `demo/` im Repository | Bearbeitbare Fassung der öffentlichen Demo. | Enthält die neue Ergebnisübersicht und die ergänzte Entwicklungsagenda. |
 | `releases/demo-2026-11-26/` | Unveränderlicher Nachweis des vorherigen öffentlichen Releases und Rückweg. | Historischer Snapshot bleibt unverändert. |
 | `/workspace/shared/` | Dateiaustausch zwischen dieser Arbeitsumgebung und dem bereitgestellten Browser. | Technischer Zwischenort für Uploads; keine Ablage auf dem Mac und kein Veröffentlichungsnachweis. |
@@ -36,16 +49,16 @@ Die Server-Anwendung in der Repository-Wurzel und die aktive öffentliche Demo u
 | --- | --- | --- |
 | Bearbeitete Dateien → lokale Git-Historie | Commit | Änderungen nachvollziehbar festhalten. Funktion und Agenda sind committet. |
 | Arbeitskopie → GitHub | `git push` | Branch auf GitHub sichern. Beauftragt; Schreibanmeldung noch nicht abgeschlossen. |
-| GitHub → neuer Mac-Projektordner | `git clone` | Neue Arbeitskopie anlegen. Für diesen neuen Stand erst nach bestätigtem Push verwenden. |
+| GitHub → zusätzliche Arbeitskopie | `git clone` | Nur bei tatsächlich benötigter zusätzlicher Kopie; kein Standardersatz für einen vorhandenen Projektordner. Für den neuen Stand setzt dies einen bestätigten Push voraus. |
 | GitHub → vorhandene Mac-Arbeitskopie | Fetch und bewusste Übernahme | Neue Commits holen und lokale Arbeit berücksichtigen. Der vorhandene Mac-Ordner muss vorher geprüft werden. |
-| Diese Arbeitsumgebung → Code-Ordner auf dem Mac | Vollständige Git-Projektkopie als ZIP | Aktueller Übergabeweg ohne GitHub-Abhängigkeit. ZIP herunterladen und in einen neuen Ordner entpacken; tatsächliche Ablage auf dem Mac ist noch zu bestätigen. |
+| Diese Arbeitsumgebung → Mac | Vorbereitete Git-Projektkopie als ZIP | Transportreserve des Stands `f76a07b`, bereits erstellt. Keine neue führende Ablage und kein Auftrag an Joachim, eine zusätzliche Projektstruktur einzurichten. Die tatsächliche Übernahme auf dem Mac bleibt offen. |
 | Geprüftes Demo-Paket → Hetzner | WebFTP in konsoleH | Nur die vorgesehenen Laufzeitdateien austauschen. Der letzte Öffnungsversuch der Dateiverwaltung meldete „Anmeldung fehlgeschlagen“. |
 | Hetzner → Browser beziehungsweise Prüfwerkzeug | Öffentliche HTTPS-Abrufe | Ausgelieferte Dateien und sichtbares Verhalten nachprüfen. Dieser Leseweg veröffentlicht selbst nichts. |
 | Gesicherter vorheriger Release → Hetzner | Gezielte Rückübertragung | Bei einem Fehler den vorherigen Funktionsstand wiederherstellen. Vier Vorgängerdateien für die aktuelle Änderung sind gesichert. |
 | BACKSTAGE/FileMaker → Stage-Datenbestand | Geprüfte Publication mit Assets | Eigener fachlicher Veröffentlichungsprozess. Gehört nicht zum aktuellen Code- und Agenda-Update. |
 | Ein Rechner → anderer Rechner über `/Volumes/TRANSFER` | Transportkopie | Historisch vorgesehener Austauschweg. Hier nicht verfügbar; die Partition ist laut Projektregel kein dauerhaftes Backup. |
 
-Für diesen Ablauf ist keine automatische Veröffentlichung von GitHub nach Hetzner nachgewiesen. SFTP, SSH oder ein automatisierter Veröffentlichungsprozess wären zusätzliche Wege, die erst eingerichtet und geprüft werden müssten.
+Für diesen Ablauf ist keine automatische Veröffentlichung von GitHub nach Hetzner nachgewiesen. Der bestehende Veröffentlichungsweg bleibt konsoleH/WebFTP. Ein fehlgeschlagener Zugang führt nicht automatisch zu einer neuen Übertragungstechnik.
 
 ## 4. Aktueller Entwicklungs- und Zugangsstand
 
@@ -70,42 +83,17 @@ Für die Funktionsänderung sind 260 von 260 automatisierten Tests bestanden, da
 
 Der Auftrag zum Speichern und Veröffentlichen liegt bereits vor. Fehlende technische Zugänge sind von einer fehlenden inhaltlichen Freigabe zu unterscheiden.
 
-## 5. Projektkopie im Code-Ordner
+## 5. Bestehende Mac-Ablage und vorbereitete Transportkopie
 
-### Jetzt möglicher Weg: vollständige ZIP-Kopie
+Der bestätigte Basisordner ist `/Users/joachimeisenrieth/Development`. Im Finder-Screenshot ist darin `flashterm Homepage` geöffnet. Als vorhandener Stage-Projektpfad ist `/Users/joachimeisenrieth/Development/flashterm STAGE` historisch dokumentiert; seine heutige Identität und sein Git-Stand müssen beim tatsächlichen Zugriff geprüft werden. Das Homepage-Projekt ist kein Ziel für die Stage-Dateien.
 
-Für die Übergabe wird eine eigenständige Git-Arbeitskopie des dokumentierten Branchs erstellt. Sie enthält die getrackten Projektdateien, diese Dokumentation und die vollständige Git-Historie dieses Branchs. Ihre Git-Objekte sind unabhängig von der temporären Quellumgebung.
+Der Wunsch nach einer Version im Code-Ordner bleibt bestehen. Die Assistenz prüft zuerst die vorhandene Stage-Arbeitskopie und übernimmt den beauftragten Stand dort nachvollziehbar. Ohne Dateizugriff wird die Übernahme als offen dokumentiert. Daraus entsteht keine neue Einrichtungsaufgabe für Joachim.
 
-Die Zielkopie erhält einen eindeutigen Ordnernamen nach dem Schema `flashterm-stage-20261126-<Paketcommit>`. Der bestätigte übergeordnete Ordner ist `/Users/joachimeisenrieth/Development`. Die Stage-Kopie liegt damit neben `flashterm Homepage`, nicht innerhalb dieses Homepage-Projekts. So lässt sie sich neben einer vorhandenen Installation ablegen, ohne deren Dateien zu überschreiben.
+Die bereits vorbereitete ZIP `flashterm-stage-Codekopie-2026-11-26-f76a07b.zip` enthält eine unabhängig geprüfte Git-Arbeitskopie mit Quellen und erreichbarer Branch-Historie. Sie bleibt eine Transportreserve dieses datierten Stands. Ihr enthaltener Ordnername ist eine Paketkennzeichnung und legt keinen neuen dauerhaften Projektordner fest. Die hier fortgeschriebene Dokumentation ersetzt die ältere Dokumentfassung innerhalb dieser unveränderten ZIP.
 
-1. Die bereitgestellte ZIP herunterladen.
-2. Die ZIP entpacken und den enthaltenen Projektordner nach `/Users/joachimeisenrieth/Development` auf dem Mac legen.
-3. Den neuen Projektordner öffnen. Der Einstieg steht in `README.md`, die Übertragungsdokumentation in `docs/uebertragungswege.md`.
-4. Bei der technischen Übernahme Commit-ID, Branch und Arbeitsbaum prüfen. Erst die Prüfung dieses tatsächlichen Zielordners bestätigt die Ablage auf dem Mac.
+Die Transportkopie enthält keine lokale `config.js`, keine ursprüngliche Git-Zugangskonfiguration und keine ignorierten Arbeitsdateien. Ihr `origin` verweist auf die bekannte GitHub-Adresse; dies bestätigt weder eine Anmeldung noch eine Synchronisation.
 
-Im Projektordner helfen diese lesenden Befehle bei der Zuordnung:
-
-```sh
-git branch --show-current
-git log -1 --oneline
-git status --short
-git remote get-url origin
-```
-
-Die Kopie enthält keine lokale `config.js`, keine ursprüngliche Git-Zugangskonfiguration und keine ignorierten Arbeitsdateien. Der Remote `origin` verweist auf die bekannte GitHub-Adresse; daraus folgt noch keine Anmeldung oder Synchronisation. Es wird kein vermeintlich bestätigter GitHub-Upstream aus der temporären Quelle übernommen.
-
-Die statische Demo unter `demo/` enthält ihren öffentlichen Datenbestand. Eine neue Kunden- oder FileMaker-Serverinstallation lässt sich aus der Projektkopie allein nicht ableiten; deren lokale Konfiguration bleibt ein separater Vorgang.
-
-### Dauerhafter Standard nach erfolgreicher GitHub-Übernahme
-
-GitHub dient als Austauschpunkt zwischen den Arbeitskopien. Ein neuer Checkout kann nach bestätigtem Push mit dem ausdrücklich gewählten Branch angelegt werden:
-
-```sh
-git clone --branch codex/result-summary-20261126 --single-branch \
-  https://github.com/JoachimEisenrieth/flashterm-stage.git flashterm-stage
-```
-
-Der Befehl gehört in den gewünschten übergeordneten Code-Ordner und setzt voraus, dass der neue Zielordner frei ist. Bei einem vorhandenen Projekt werden zunächst Branch und uncommittete Änderungen geprüft. Neue Commits werden mit Fetch geholt und anschließend gezielt übernommen. Ein vorhandener Arbeitsstand wird nicht durch blindes Entpacken oder erzwungenes Zurücksetzen ersetzt.
+Beim Zugriff auf die vorhandene Mac-Arbeitskopie prüft die Assistenz Pfad, Repository, Branch, letzten Commit und uncommittete Änderungen. Anschließend werden die beauftragten Commits gezielt übernommen. Neue Commits holen, lokale Änderungen berücksichtigen und das Ergebnis prüfen gehören zur technischen Durchführung durch die Assistenz. Ein neuer Clone ist nur bei einem konkret festgestellten Bedarf an einer zusätzlichen Arbeitskopie vorgesehen.
 
 ### GitHub-Übertragung abschließen
 
@@ -183,7 +171,7 @@ Siehe [Datenveröffentlichung aus BACKSTAGE](backstage-publication.md), [Publica
 
 Für jede abgeschlossene Übergabe werden Quelle, Ziel, vollständige Commit-ID beziehungsweise Datenversion, Zeitpunkt, Prüfergebnis und Rückweg festgehalten. Offene oder fehlgeschlagene Übertragungen bleiben ausdrücklich als solche markiert.
 
-Nach einer bestätigten Ablage auf dem Mac werden der vollständige neue Projektpfad und die dort geprüfte Commit-ID ergänzt. Nach einem bestätigten Push wird die entfernte Commit-ID ergänzt. Nach erfolgreicher Veröffentlichung werden Webstand und Agenda gemeinsam als erledigt dokumentiert.
+Nach einer bestätigten Ablage auf dem Mac werden der tatsächlich verwendete Projektpfad und die dort geprüfte Commit-ID ergänzt. Nach einem bestätigten Push wird die entfernte Commit-ID ergänzt. Nach erfolgreicher Veröffentlichung werden Webstand und Agenda gemeinsam als erledigt dokumentiert.
 
 Die folgenden Belege liegen mit im versionierten Projekt:
 

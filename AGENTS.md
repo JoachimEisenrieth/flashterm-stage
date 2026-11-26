@@ -1,5 +1,12 @@
 # Arbeitsregeln für flashterm STAGE
 
+## Übertragungswege und Wiederaufnahme
+
+- Vor Übertragungen und Veröffentlichungen `docs/uebertragungswege.md` und die dort verlinkten Statusnachweise lesen; bestehende Pfade und bestätigte Abläufe wiederverwenden.
+- Organisation, Dokumentationspflege und technische Durchführung übernimmt die Assistenz. Dem Benutzer keine neue Ordner- oder Umgebungsstruktur als Routineaufgabe zurückgeben.
+- Eine Zugangssperre begründet keinen neuen Standardweg. Ist eine Anmeldung erforderlich, dem Benutzer genau diese Anmeldung vorlegen und nach seiner Anmeldung den bereits autorisierten Auftrag fortsetzen.
+- Notwendige Abweichungen begründen und in der bestehenden Dokumentation nachführen. Vorbereitete Pakete, lokale Commits, GitHub-Übernahme, Mac-Ablage und Veröffentlichung getrennt nachweisen.
+
 ## FileMaker-Dateien und Arbeitsablauf
 
 - `flashterm-dev` ist die lokale Offline-Datei für Entwicklung und Tests von Skripten, Datenmodell, Layouts und Importverfahren. Fehler- und Rücknahmetests finden dort statt.

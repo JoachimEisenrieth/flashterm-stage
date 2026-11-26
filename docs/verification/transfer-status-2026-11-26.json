@@ -19,7 +19,10 @@
     "codeParentDirectory": "/Users/joachimeisenrieth/Development",
     "codeParentDirectoryEvidence": "Finder screenshot supplied by the user on 2026-11-26",
     "visibleProjectInScreenshot": "/Users/joachimeisenrieth/Development/flashterm Homepage",
-    "intendedStageDirectoryPattern": "/Users/joachimeisenrieth/Development/flashterm-stage-20261126-<package-commit>"
+    "preferredTransferApproach": "Inspect and reuse the existing Stage project; no new permanent directory selected.",
+    "preparedTransportSnapshot": "flashterm-stage-Codekopie-2026-11-26-f76a07b.zip",
+    "preparedSnapshotIsCanonicalWorkingDirectory": false,
+    "updateExistingLocalCopyRequested": true
   },
   "hosting": {
     "provider": "Hetzner",
@@ -95,5 +98,11 @@
     "flashterm.css"
   ],
   "browserReviewOfNewVersion": "Still pending; internal preview was unavailable.",
-  "scope": "Status record and transfer documentation only. No new authentication, push or production change performed while preparing this document."
+  "scope": "Status record and transfer documentation only. No new authentication, push or production change performed while preparing this document.",
+  "workflowInstruction": {
+    "owner": "Assistant handles organization, documentation and technical execution.",
+    "authentication": "Present only the required sign-in to the user, then continue the already authorized task.",
+    "routeContinuity": "Reuse documented existing paths and transfer routes; do not create a new structure because access failed.",
+    "documentIdentity": "Update the existing canonical Markdown document and its existing shared file."
+  }
 }
