@@ -38,12 +38,14 @@ Die gesamte Stage-Testsuite wurde anschließend um **19:08 Uhr MEZ** ausgeführt
 
 ## Umfang und Arbeitsort
 
-Die neue aktive Arbeitskopie liegt unter `demo/`. Gegenüber der bestätigten öffentlichen Fassung sind genau vier Laufzeitdateien neu oder geändert:
+Die neue aktive Arbeitskopie liegt unter `demo/`. Die Funktionsänderung umfasst gegenüber der bestätigten öffentlichen Fassung vier Laufzeitdateien:
 
 1. `src/app/mining-result-summary.js` - neue gemeinsame Zählung und Formulierung;
 2. `json/translations.json` - deutsche und englische Texte;
 3. `flashterm.css` - Darstellung der sichtbaren Zusammenfassung;
 4. `flashterm.js` - Anbindung an die bestehenden Ergebnisansichten.
+
+Auf ausdrücklichen Wunsch wird die öffentlich sichtbare Entwicklungsagenda mitgeführt. Dafür ergänzt `demo.js` in beiden Oberflächensprachen den Eintrag „Ergänzt · Ergebnisübersicht“ beziehungsweise „Added · Result summary“. Die vorhandenen offenen Grenzen der Erkennung bleiben benannt. Damit umfasst die vorbereitete Veröffentlichung **fünf Laufzeitdateien**; der Agenda-Eintrag wird nach dem neuen Controller bereitgestellt. Der oben verlinkte Prüfnachweis dokumentiert den zuvor geprüften Funktionsstand ohne diese zusätzliche Textänderung.
 
 Die fachlich entsprechende Änderung ist auch in der älteren Server-Grundlage in der Repository-Wurzel enthalten. Publication, Bilder, Bewertungsregeln, Datenzugriff und historische Release-Dateien bleiben gleich.
 
@@ -51,4 +53,4 @@ Die fachlich entsprechende Änderung ist auch in der älteren Server-Grundlage i
 
 Die Node-Prüfung ersetzt den DOM und reicht die Sanitizer-Ausgabe für den Controller-Test durch. Sie bestätigt deshalb nicht das tatsächliche Layout, DOMPurify-Verhalten oder reale Screenreader-Ansagen. Der bereitgestellte Browser konnte die interne Vorschau nicht erreichen; es wurde keine erfolgreiche Browserabnahme behauptet.
 
-Vor einer Veröffentlichung sind die sichtbare Zusammenfassung auf breiten und schmalen Ansichten, beide Oberflächensprachen, ein Moduswechsel und das Leeren des Textes im Browser zu prüfen. Danach werden ausschließlich die vier geänderten Laufzeitdateien gegen den dann aktuellen Webstand abgeglichen. Das neue Modul kommt zuerst, der darauf zugreifende Controller zuletzt. Der heutige öffentliche Stand kann aus `releases/demo-2026-11-26/demo/` wiederhergestellt werden. Im Rahmen dieser Ergänzung erfolgten weder eine Veröffentlichung noch ein Push zu GitHub.
+Vor einer Veröffentlichung sind die sichtbare Zusammenfassung auf breiten und schmalen Ansichten, beide Oberflächensprachen, ein Moduswechsel und das Leeren des Textes im Browser zu prüfen. Danach werden ausschließlich die fünf geänderten Laufzeitdateien gegen den dann aktuellen Webstand abgeglichen. Das neue Modul kommt zuerst, der darauf zugreifende Controller nach Übersetzungen und CSS; die aktualisierte Agenda in `demo.js` folgt abschließend. Der heutige öffentliche Stand kann aus `releases/demo-2026-11-26/demo/` wiederhergestellt werden. Veröffentlichung und Push zu GitHub sind inzwischen beauftragt, aber noch nicht abgeschlossen.

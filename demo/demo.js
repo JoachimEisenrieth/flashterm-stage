@@ -50,6 +50,7 @@ if (developmentChanges) {
         date: 'Funktionsstand: 26.11.2026',
         hint: 'Wenn möglich, nennen Sie die Funktion, die gewählten Sprachen und ein kurzes Beispiel. Auch ein einzelner Hinweis ist willkommen.',
         changes: [
+            ['Ergänzt · Ergebnisübersicht', 'Inspector und Übersetzungshilfe unterscheiden jetzt Einträge und Fundstellen, etwa „2 Einträge · 6 Fundstellen“. Beziehen sich mehrere Einträge auf dieselbe Textstelle, wird sie in der Gesamtzahl nur einmal gezählt und ein erklärender Hinweis angezeigt.'],
             ['Ergänzt · Wortformen', 'Ausgewählte deutsche Plural- und Genitivformen werden erkannt, etwa „Kräuterseitlinge“ und „Königsausternpilzes“. In den Fundstellen bleibt die ursprüngliche Schreibweise sichtbar.'],
             ['Verbessert · Suche und Ansichten', 'Genaue Treffer und Treffer am Anfang einer Benennung werden in der Suche bevorzugt. Zusammengehörige Treffer bleiben beieinander. Ein verzögert geladener Begriff überschreibt keinen späteren Moduswechsel.'],
             ['Klargestellt · Übersetzungshilfe', 'Die Übersetzungshilfe zeigt zu erkannten Fachbenennungen die bevorzugten Benennungen der Zielsprache. Sie übersetzt keine vollständigen Texte.'],
@@ -65,6 +66,7 @@ if (developmentChanges) {
         date: 'Function update: 26 November 2026',
         hint: 'If possible, mention the function, the selected languages and a short example. A single observation is welcome too.',
         changes: [
+            ['Added · Result summary', 'Inspector and Translation aid now distinguish between result entries and occurrences, for example “2 entries · 6 occurrences”. If several entries refer to the same text position, the overall occurrence count includes that position once and an explanatory note is shown.'],
             ['Added · Word forms', 'Selected German plural and genitive forms are recognised, such as “Kräuterseitlinge” and “Königsausternpilzes”. Occurrence excerpts preserve the original spelling.'],
             ['Improved · Search and views', 'Exact matches and matches at the beginning of a designation take priority in search. Related matches stay together. A delayed term detail response no longer overrides a later mode change.'],
             ['Clarified · Translation aid', 'The translation aid shows preferred target-language terms for the technical terms it detects. It does not translate complete texts.'],
