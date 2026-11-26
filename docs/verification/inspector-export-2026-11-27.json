@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "recorded_at_utc": "2026-11-26T23:15:44.951602+00:00",
+  "recorded_at_berlin": "2026-11-27T00:15:44.951602+01:00",
+  "repository_head_at_test": "31beacbd3e6d23727abde156b2be5ad2177344dc",
+  "runtime_source_commit": "7f0237944bd086bb99bafed193e8e3d883cdc06c",
+  "branch": "codex/result-summary-20261126",
+  "url": "https://www.flashterm.eu/demo/?ui=de&source=de-DE&target=en-US",
+  "mode": "inspector",
+  "ui_language": "de",
+  "content_languages": [
+    "de-DE",
+    "en-US"
+  ],
+  "overall": "PASS_WITH_STATED_LIMITS",
+  "actual_completed_browser_downloads": 6,
+  "method": [
+    "Entered each exact input in the published demo through the browser UI and selected Analyze.",
+    "Observed the result summary, displayed rows, categories and per-row occurrence counts.",
+    "For each case, awaited a download event before clicking Excel, CSV and JSON; used each exact completed download path returned by the browser.",
+    "Parsed the original CSV/JSON files and compared all fields with the expected public-data values and observed UI.",
+    "Imported and rendered both original XLSX files without editing or re-export; separately inspected original ZIP/XML structures.",
+    "Preserved byte-identical copies of all six downloads beside this evidence file."
+  ],
+  "cases": [
+    {
+      "id": "baseline",
+      "input": "Myzel Myzel Myzel. Fruchtkörper Fruchtkörper Fruchtkörper.",
+      "browser_summary": "2 Einträge · 6 Fundstellen",
+      "result": "PASS",
+      "entries": 2,
+      "row_occurrence_total": 6,
+      "headers": [
+        "Gefundener Terminus",
+        "Bewertung",
+        "Anzahl",
+        "Treffersprachen",
+        "Vorzugsbenennung (Deutsch)",
+        "Vorzugsbenennung (Englisch)"
+      ],
+      "csv_rows": [
+        [
+          "Fruchtkörper",
+          "Bevorzugt",
+          "3",
+          "Deutsch",
+          "Fruchtkörper",
+          ""
+        ],
+        [
+          "Myzel",
+          "Bevorzugt",
+          "3",
+          "Deutsch",
+          "Myzel",
+          ""
+        ]
+      ],
+      "json_rows": [
+        {
+          "conceptID": "100303",
+          "term": "Fruchtkörper",
+          "category": "preferred",
+          "count": 3,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Fruchtkörper"
+            }
+          ],
+          "categoryLabel": "Bevorzugt"
+        },
+        {
+          "conceptID": "100301",
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 3,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ],
+          "categoryLabel": "Bevorzugt"
+        }
+      ],
+      "csv": {
+        "parse": "PASS",
+        "encoding": "UTF-8 with BOM",
+        "delimiter": ";",
+        "line_separator": "CRLF",
+        "quoted_fields": true
+      },
+      "xlsx": {
+        "import_engine": "@oai/artifact-tool SpreadsheetFile.importXlsx + workbook.inspect/render",
+        "read_only": true,
+        "worksheet": "Terminologieprüfung",
+        "values": [
+          [
+            "Terminologieprüfung",
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Modus",
+            "Inspector",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Sprachpaar",
+            "Deutsch (de-DE) / Englisch (en-US)",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Erstellt am",
+            "27.11.2026, 00:08",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Ergebnis",
+            "2 unterschiedliche Termini · 6 Fundstellen",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Gefundener Terminus",
+            "Bewertung",
+            "Anzahl",
+            "Treffersprachen",
+            "Vorzugsbenennung (Deutsch)",
+            "Vorzugsbenennung (Englisch)"
+          ],
+          [
+            "Fruchtkörper",
+            "Bevorzugt",
+            3,
+            "Deutsch",
+            "Fruchtkörper",
+            null
+          ],
+          [
+            "Myzel",
+            "Bevorzugt",
+            3,
+            "Deutsch",
+            "Myzel",
+            null
+          ]
+        ],
+        "zip_crc_check": "PASS",
+        "xml_decode": "UTF-8 decoded without replacement characters",
+        "dimension": "A1:F9",
+        "autofilter": "A7:F9",
+        "merges": [
+          "A1:F1"
+        ],
+        "numeric_count_cells": {
+          "C8": {
+            "type": "n",
+            "value": 3,
+            "formula": null
+          },
+          "C9": {
+            "type": "n",
+            "value": 3,
+            "formula": null
+          }
+        },
+        "document_properties": {
+          "created": "2026-11-26T23:08:18Z",
+          "creator": "flashterm",
+          "subject": "Inspector: Deutsch (de-DE) / Englisch (en-US)",
+          "title": "Terminologieprüfung"
+        },
+        "source_unchanged": true,
+        "rendered_and_visually_inspected": true,
+        "visual_observation": "All expected headers and values readable; no clipped text or #### in imported workbook rendering.",
+        "native_microsoft_excel_used": false
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "evidence_file": "docs/verification/inspector-export-2026-11-27-baseline.xlsx",
+          "bytes": 9745,
+          "sha256": "b765db49285b65b4ba876e8c3a0aa64e21ae5cc432cd981c94981ff6219030a6",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "csv",
+          "evidence_file": "docs/verification/inspector-export-2026-11-27-baseline.csv",
+          "bytes": 230,
+          "sha256": "d68c19332e1702e62cbfe2c677b9c5780b51dc77c5e3af25f92c0fb9062050b2",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "json",
+          "evidence_file": "docs/verification/inspector-export-2026-11-27-baseline.json",
+          "bytes": 582,
+          "sha256": "e7e1f0753d402b8ee76bab84638e0c9ecdfad986997df2c68105b9fdc273986d",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        }
+      ]
+    },
+    {
+      "id": "bewertungen",
+      "input": "Pilzwurzel Pilzgeflecht Myzel.",
+      "browser_summary": "3 Einträge · 3 Fundstellen",
+      "result": "PASS",
+      "entries": 3,
+      "row_occurrence_total": 3,
+      "headers": [
+        "Gefundener Terminus",
+        "Bewertung",
+        "Anzahl",
+        "Treffersprachen",
+        "Vorzugsbenennung (Deutsch)",
+        "Vorzugsbenennung (Englisch)"
+      ],
+      "csv_rows": [
+        [
+          "Pilzwurzel",
+          "Abgelehnt",
+          "1",
+          "Deutsch",
+          "Myzel",
+          ""
+        ],
+        [
+          "Pilzgeflecht",
+          "Alternative",
+          "1",
+          "Deutsch",
+          "Myzel",
+          ""
+        ],
+        [
+          "Myzel",
+          "Bevorzugt",
+          "1",
+          "Deutsch",
+          "Myzel",
+          ""
+        ]
+      ],
+      "json_rows": [
+        {
+          "conceptID": "100301",
+          "term": "Pilzwurzel",
+          "category": "rejected",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ],
+          "categoryLabel": "Abgelehnt"
+        },
+        {
+          "conceptID": "100301",
+          "term": "Pilzgeflecht",
+          "category": "alternative",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ],
+          "categoryLabel": "Alternative"
+        },
+        {
+          "conceptID": "100301",
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ],
+          "categoryLabel": "Bevorzugt"
+        }
+      ],
+      "csv": {
+        "parse": "PASS",
+        "encoding": "UTF-8 with BOM",
+        "delimiter": ";",
+        "line_separator": "CRLF",
+        "quoted_fields": true
+      },
+      "xlsx": {
+        "import_engine": "@oai/artifact-tool SpreadsheetFile.importXlsx + workbook.inspect/render",
+        "read_only": true,
+        "worksheet": "Terminologieprüfung",
+        "values": [
+          [
+            "Terminologieprüfung",
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Modus",
+            "Inspector",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Sprachpaar",
+            "Deutsch (de-DE) / Englisch (en-US)",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Erstellt am",
+            "27.11.2026, 00:10",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Ergebnis",
+            "3 unterschiedliche Termini · 3 Fundstellen",
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Gefundener Terminus",
+            "Bewertung",
+            "Anzahl",
+            "Treffersprachen",
+            "Vorzugsbenennung (Deutsch)",
+            "Vorzugsbenennung (Englisch)"
+          ],
+          [
+            "Pilzwurzel",
+            "Abgelehnt",
+            1,
+            "Deutsch",
+            "Myzel",
+            null
+          ],
+          [
+            "Pilzgeflecht",
+            "Alternative",
+            1,
+            "Deutsch",
+            "Myzel",
+            null
+          ],
+          [
+            "Myzel",
+            "Bevorzugt",
+            1,
+            "Deutsch",
+            "Myzel",
+            null
+          ]
+        ],
+        "zip_crc_check": "PASS",
+        "xml_decode": "UTF-8 decoded without replacement characters",
+        "dimension": "A1:F10",
+        "autofilter": "A7:F10",
+        "merges": [
+          "A1:F1"
+        ],
+        "numeric_count_cells": {
+          "C8": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          },
+          "C9": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          },
+          "C10": {
+            "type": "n",
+            "value": 1,
+            "formula": null
+          }
+        },
+        "document_properties": {
+          "created": "2026-11-26T23:10:55Z",
+          "creator": "flashterm",
+          "subject": "Inspector: Deutsch (de-DE) / Englisch (en-US)",
+          "title": "Terminologieprüfung"
+        },
+        "source_unchanged": true,
+        "rendered_and_visually_inspected": true,
+        "visual_observation": "All expected headers and values readable; no clipped text or #### in imported workbook rendering.",
+        "native_microsoft_excel_used": false
+      },
+      "files": [
+        {
+          "format": "xlsx",
+          "evidence_file": "docs/verification/inspector-export-2026-11-27-bewertungen.xlsx",
+          "bytes": 9849,
+          "sha256": "013a25cf106e412a2610d90cf370fd0def1efcb3162b4fad5de2f35e9a38cafa",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "csv",
+          "evidence_file": "docs/verification/inspector-export-2026-11-27-bewertungen.csv",
+          "bytes": 274,
+          "sha256": "12416b949946ad1b8dbb6313ea0406513238bca168050d7cce84c2fee6e43881",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        },
+        {
+          "format": "json",
+          "evidence_file": "docs/verification/inspector-export-2026-11-27-bewertungen.json",
+          "bytes": 863,
+          "sha256": "225cd35b96a4bb14e97c3563faa07b8bda2abe985354ff835f94800a8cc0726f",
+          "actual_browser_download": true,
+          "copied_without_modification": true,
+          "evidence_filename_assigned_for_traceability": true
+        }
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "excel_summary_wording",
+      "severity": "editorial_followup",
+      "status": "existing_behavior_unchanged",
+      "description": "The Excel metadata still says unterschiedliche Termini; the browser summary says Einträge. Counts in both tested cases agree. This wording was not changed during the download audit."
+    },
+    {
+      "id": "inspector_language_semantics",
+      "severity": "expected_behavior",
+      "description": "These inputs contain German matches only. The grouped Inspector exports preferred designations for actual match languages; the English preferred-designation column is intentionally empty. Translation aid has a different contract."
+    },
+    {
+      "id": "occurrence_count_scope",
+      "severity": "expected_behavior",
+      "description": "Exports carry aggregated per-entry counts. They do not export individual text offsets or contexts. The sum of row counts can exceed unique global positions for homonyms; these two cases do not exercise that ambiguity."
+    }
+  ],
+  "scope_limits": [
+    "Only the two recorded German Inspector cases were tested, using content languages de-DE and en-US.",
+    "English UI and Translation aid exports were not downloaded in this test.",
+    "Microsoft Excel and other native spreadsheet applications were not operated; rendering used Artifact Tool. Interactive Excel filtering was not tested.",
+    "Original suggested download filenames were not exposed by the download API. Evidence filenames are assigned labels, not a claim about browser-suggested filenames.",
+    "No mobile/narrow-viewport, real screenreader, large-data, empty-export or homonym-export acceptance is asserted."
+  ],
+  "runtime_files_modified": false,
+  "production_files_modified": false,
+  "application_test_suite_rerun": false,
+  "historical_automated_test_evidence": "docs/verification/result-summary-2026-11-26.json",
+  "historical_in_memory_export_evidence": "releases/demo-2026-11-26/evidence/integration-results.json"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "conceptID": "100303",
+    "term": "Fruchtkörper",
+    "category": "preferred",
+    "count": 3,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Fruchtkörper"
+      }
+    ],
+    "categoryLabel": "Bevorzugt"
+  },
+  {
+    "conceptID": "100301",
+    "term": "Myzel",
+    "category": "preferred",
+    "count": 3,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Myzel"
+      }
+    ],
+    "categoryLabel": "Bevorzugt"
+  }
+]

@@ -1,6 +1,6 @@
 # flashterm stage: Übertragungswege und Ablage
 
-Stand: 26. November 2026, 22:18:14 Uhr. Alle Uhrzeiten in diesem Dokument sind MEZ.
+Stand: 27. November 2026, nach der praktischen Inspector-Exportprüfung. Alle Uhrzeiten in diesem Dokument sind MEZ.
 
 Diese Markdown-Datei ist die maßgebliche Arbeitsdokumentation für die Übertragung von Quellcode, Projektkopien und Veröffentlichungen. Sie wird zusammen mit dem Projekt versioniert. Eine Änderung im Chat, eine Dateiübertragung und eine Veröffentlichung sind jeweils eigene Schritte mit einem eigenen Nachweis.
 
@@ -15,7 +15,7 @@ Joachim gibt das fachliche Ziel vor. Die ausführende Assistenz übernimmt die O
 - Eine notwendige Abweichung vom bestehenden Weg sachlich begründen und mit Quelle, Ziel und Ergebnis dokumentieren. Neue dauerhafte Ablagen oder Zugriffsmodelle nicht aus einem fehlgeschlagenen Anmeldeversuch ableiten.
 - Einen vorbereiteten Zwischenstand, eine Dateiübertragung und eine öffentliche Veröffentlichung immer getrennt ausweisen. Die Dokumentation im vorhandenen Projekt und die vorhandene geteilte Dokumentdatei fortschreiben.
 
-GitHub-Anmeldung und Übertragung bis `4178e3f` sind bestätigt. Über den wieder funktionierenden Hetzner-WebFTP-Zugang wurden die fünf vorgesehenen Laufzeitdateien aktiviert; öffentliche Prüfsummen und Browserprüfung bestätigen Ergebnisübersicht und Agenda. Die vorübergehende Prüfkopie liegt außerhalb des öffentlichen Domainverzeichnisses. Die Übernahme in die bestehende Mac-Arbeitskopie bleibt offen. Die abschließenden Nachweise gehören zum folgenden Dokumentationscommit auf demselben Branch; dessen ID ist der Git-Historie zu entnehmen.
+GitHub-Anmeldung und Übertragung des Funktions- und Agenda-Stands sind bestätigt. Über den wieder funktionierenden Hetzner-WebFTP-Zugang wurden die fünf vorgesehenen Laufzeitdateien aktiviert; öffentliche Prüfsummen und Browserprüfung bestätigen Ergebnisübersicht und Agenda. Die vorübergehende Prüfkopie liegt außerhalb des öffentlichen Domainverzeichnisses. Am 27. November folgte die erfolgreiche begrenzte Prüfung tatsächlicher Inspector-Exporte. Die Übernahme in die bestehende Mac-Arbeitskopie bleibt offen. Die Nachweise werden auf demselben Branch fortgeschrieben; die jeweilige Commit-ID ist der Git-Historie zu entnehmen.
 
 ## 1. Vier Zustände klar unterscheiden
 
@@ -33,7 +33,7 @@ Ein Commit überträgt keine Dateien zu GitHub. Ein Push veröffentlicht die Dem
 | Ort | Aufgabe | Bestätigter Stand beziehungsweise Grenze |
 | --- | --- | --- |
 | Aktuelle ChatGPT-Arbeitsumgebung | Code bearbeiten, prüfen, committen und Übergaben vorbereiten. | Temporäre Linux-Umgebung unter `/workspace`; kein Ordner auf dem Mac. |
-| GitHub: [JoachimEisenrieth/flashterm-stage](https://github.com/JoachimEisenrieth/flashterm-stage) | Gemeinsame, vom einzelnen Rechner unabhängige Git-Historie. | Branch `codex/result-summary-20261126` erfolgreich übertragen; entfernter Stand `4178e3f283db2e533acc6524fe0e378f1156301d` bestätigt. |
+| GitHub: [JoachimEisenrieth/flashterm-stage](https://github.com/JoachimEisenrieth/flashterm-stage) | Gemeinsame, vom einzelnen Rechner unabhängige Git-Historie. | Branch `codex/result-summary-20261126` erfolgreich übertragen; nachfolgende Dokumentationsstände werden auf demselben Branch fortgeschrieben und nach jedem Push abgeglichen. |
 | Mac-Projektordner | Dauerhaft verfügbare lokale Arbeitskopie zum Lesen und Weiterentwickeln. | Der Finder-Screenshot vom 26.11.2026 bestätigt `/Users/joachimeisenrieth/Development` als Basisordner; geöffnet ist darin `flashterm Homepage`. Die bestehende Stage-Ablage wird vor einer Übernahme geprüft und weiterverwendet. Historisch belegt ist `/Users/joachimeisenrieth/Development/flashterm STAGE`. |
 | Aktives `demo/` im Repository | Bearbeitbare Fassung der öffentlichen Demo. | Enthält die neue Ergebnisübersicht und die ergänzte Entwicklungsagenda. |
 | `releases/demo-2026-11-26/` | Unveränderlicher Nachweis des vorherigen öffentlichen Releases und Rückweg. | Historischer Snapshot bleibt unverändert. |
@@ -48,12 +48,13 @@ Die Server-Anwendung in der Repository-Wurzel und die aktive öffentliche Demo u
 | Von → nach | Übertragungsweg | Zweck und aktueller Zustand |
 | --- | --- | --- |
 | Bearbeitete Dateien → lokale Git-Historie | Commit | Änderungen nachvollziehbar festhalten. Funktion und Agenda sind committet. |
-| Arbeitskopie → GitHub | `git push` | Anmeldung als `JoachimEisenrieth`, Push und anschließender Commit-Vergleich erfolgreich; Upstream für den Branch eingerichtet. Bestätigter Stand: `4178e3f`. |
+| Arbeitskopie → GitHub | `git push` | Anmeldung als `JoachimEisenrieth`, Push und anschließender Commit-Vergleich erfolgreich; Upstream für den Branch eingerichtet. Funktion, Agenda und nachfolgende Dokumentation liegen auf demselben Branch. |
 | GitHub → zusätzliche Arbeitskopie | `git clone` | Nur bei tatsächlich benötigter zusätzlicher Kopie; kein Standardersatz für einen vorhandenen Projektordner. Für den neuen Stand setzt dies einen bestätigten Push voraus. |
 | GitHub → vorhandene Mac-Arbeitskopie | Fetch und bewusste Übernahme | Neue Commits holen und lokale Arbeit berücksichtigen. Der vorhandene Mac-Ordner muss vorher geprüft werden. |
 | Diese Arbeitsumgebung → Mac | Vorbereitete Git-Projektkopie als ZIP | Transportreserve des Stands `f76a07b`, bereits erstellt. Keine neue führende Ablage und kein Auftrag an Joachim, eine zusätzliche Projektstruktur einzurichten. Die tatsächliche Übernahme auf dem Mac bleibt offen. |
 | Geprüftes Demo-Paket → Hetzner | WebFTP in konsoleH | Erfolgreich: fünf Laufzeitdateien aktiviert und öffentlich nachgeprüft. Die vier ersetzten Vorgänger bleiben unter `*.pre-result-summary-20261126.*` erhalten. |
 | Hetzner → Browser beziehungsweise Prüfwerkzeug | Öffentliche HTTPS-Abrufe | Ausgelieferte Dateien und sichtbares Verhalten nachprüfen. Dieser Leseweg veröffentlicht selbst nichts. |
+| Inspector → Exportprüfdateien | Excel-, CSV- und JSON-Schaltflächen im Browser | Am 27.11.2026 sechs tatsächliche Downloads in zwei deutschen Inspector-Fällen geprüft. Den vom Browser gemeldeten vollständigen Downloadpfad verwenden; Belegkopien werden bytegleich mit Prüfsummen im vorhandenen `docs/verification/` gesichert. |
 | Gesicherter vorheriger Release → Hetzner | Gezielte Rückübertragung | Bei einem Fehler den vorherigen Funktionsstand wiederherstellen. Vier Vorgängerdateien für die aktuelle Änderung sind gesichert. |
 | BACKSTAGE/FileMaker → Stage-Datenbestand | Geprüfte Publication mit Assets | Eigener fachlicher Veröffentlichungsprozess. Gehört nicht zum aktuellen Code- und Agenda-Update. |
 | Ein Rechner → anderer Rechner über `/Volumes/TRANSFER` | Transportkopie | Historisch vorgesehener Austauschweg. Hier nicht verfügbar; die Partition ist laut Projektregel kein dauerhaftes Backup. |
@@ -70,10 +71,14 @@ Für diesen Ablauf ist keine automatische Veröffentlichung von GitHub nach Hetz
 | `3d828cf` | Sichtbare Ergebnisübersicht mit Einträgen und eindeutigen Fundstellen umgesetzt. |
 | `7f02379` | Öffentliche Entwicklungsagenda auf Deutsch und Englisch ergänzt. |
 | `4178e3f` | Bestehende Übertragungswege und Anmeldung durch den Benutzer dokumentiert; dieser Stand ist auf GitHub bestätigt. |
+| `8cf457a` | Veröffentlichung, Browserprüfung und Rückweg dokumentiert; bei der Wiederaufnahme am 27. November erneut auf GitHub bestätigt. |
+| `31beacb` | Roadmap nach der bestätigten Wiederaufnahme fortgeschrieben und zu GitHub übertragen. |
 
 Der Funktions- und Agenda-Stand ist `7f0237944bd086bb99bafed193e8e3d883cdc06c` auf dem Branch `codex/result-summary-20261126`. Die ergänzende Übertragungsdokumentation kann in einem späteren Commit desselben Branchs liegen; die genaue Paketversion ist deshalb immer mit `git log -1` beziehungsweise dem Paket-Prüfprotokoll festzustellen.
 
 Für die Funktionsänderung sind 260 von 260 automatisierten Tests bestanden, darunter zwölf neue gezielte Prüfungen. Die anschließende Agenda-Ergänzung wurde auf JavaScript-Syntax und die erzeugten deutschen und englischen Inhalte geprüft. Dieser historische Testlauf verwendete einen ersetzten DOM und Sanitizer. Ergänzend sind nun die tatsächliche Browserdarstellung, DOMPurify und die erzeugten ARIA-Attribute geprüft. Die Desktop-Prüfung bei 1348 CSS-Pixeln bestand auf der passenden Prüfkopie und abschließend auf der öffentlichen Demo. Eine schmale Ansicht konnte mit der verfügbaren Browser-API nicht eingestellt werden; ein echter Screenreader wurde nicht getestet. Diese Grenzen bleiben im [Browser-Prüfnachweis](verification/result-summary-browser-2026-11-26.json) ausdrücklich erhalten.
+
+Am 27. November wurden die tatsächlichen Excel-, CSV- und JSON-Downloads für zwei deutsche Inspector-Beispiele geprüft. Alle sechs Dateien enthalten die erwarteten Einträge, Bewertungen und Fundstellenzahlen. Die Excel-Originale wurden unverändert importiert und gerendert; Microsoft Excel selbst wurde nicht bedient. Die erhaltenen Belegdateien, die abweichende ältere Excel-Beschriftung und die genaue Abdeckung stehen im [Exportprüfbericht](inspector-export-2026-11-27.md). Die englische Oberfläche und die Übersetzungshilfe sind durch diese Exportprüfung nicht abgedeckt.
 
 ### Zugänge und noch ausstehende Übernahmen
 
@@ -197,6 +202,7 @@ Die folgenden Belege liegen mit im versionierten Projekt:
 - [Öffentlicher Vorabgleich des Vorgängerstands](verification/result-summary-prepublish-2026-11-26.json).
 - [Erfolgreicher Live-Dateiabgleich, historisches Archiv und Entfernung der öffentlichen Prüfkopie](verification/result-summary-postpublish-2026-11-26.json).
 - [Browserprüfung mit ausdrücklich benannten Grenzen](verification/result-summary-browser-2026-11-26.json).
+- [Praktische Inspector-Exportprüfung vom 27. November](inspector-export-2026-11-27.md) und [maschinenlesbarer Nachweis mit sechs unveränderten Belegdateien](verification/inspector-export-2026-11-27.json).
 - [Prüfnachweis der Ergebnisübersicht](verification/result-summary-2026-11-26.json).
 - [Beschreibung der Ergebnisübersicht und Agenda](result-summary-2026-11-26.md).
 - [Entwicklung der aktiven Demo](demo-development.md).

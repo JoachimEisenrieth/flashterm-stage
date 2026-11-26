@@ -1,0 +1,50 @@
+[
+  {
+    "conceptID": "100301",
+    "term": "Pilzwurzel",
+    "category": "rejected",
+    "count": 1,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Myzel"
+      }
+    ],
+    "categoryLabel": "Abgelehnt"
+  },
+  {
+    "conceptID": "100301",
+    "term": "Pilzgeflecht",
+    "category": "alternative",
+    "count": 1,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Myzel"
+      }
+    ],
+    "categoryLabel": "Alternative"
+  },
+  {
+    "conceptID": "100301",
+    "term": "Myzel",
+    "category": "preferred",
+    "count": 1,
+    "languages": [
+      "de-DE"
+    ],
+    "preferredDesignations": [
+      {
+        "language": "de-DE",
+        "term": "Myzel"
+      }
+    ],
+    "categoryLabel": "Bevorzugt"
+  }
+]

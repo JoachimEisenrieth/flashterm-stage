@@ -6,6 +6,7 @@ flashterm stage ist die lesende Webanwendung für veröffentlichte Terminologie.
 
 - Übertragung und Ablage: [Arbeitsumgebung, GitHub, Mac-Codeordner und Hetzner](docs/uebertragungswege.md)
 - Aktuelle Weiterentwicklung: [Ergebnisübersicht mit Einträgen und Fundstellen](docs/result-summary-2026-11-26.md), [aktive Demo-Arbeitskopie](docs/demo-development.md)
+- Praktische Exportprüfung, 27. November 2026: [Inspector-Downloads in Excel, CSV und JSON](docs/inspector-export-2026-11-27.md)
 - Öffentliche Demo, Stand 26. November 2026: [Entwicklungs- und Veröffentlichungsstand](docs/stage-status-2026-11-26.md), [vollständiger Release-Snapshot mit Prüfnachweisen](releases/demo-2026-11-26/README.md)
 - Austausch der bestehenden Kunden-STAGE: [Ablauf und Rückweg](docs/ionos-customer-replacement-plan-2026-09-24.md), [Fragebogen und Erfassungsscript](docs/customer-installation-questionnaire.md)
 - Bisheriger IONOS-Prüfstand und BACKSTAGE-Abhängigkeiten: [`docs/customer-installation-2026-10.md`](docs/customer-installation-2026-10.md)
