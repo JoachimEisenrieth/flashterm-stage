@@ -21,7 +21,7 @@ Ein Commit überträgt keine Dateien zu GitHub. Ein Push veröffentlicht die Dem
 | --- | --- | --- |
 | Aktuelle ChatGPT-Arbeitsumgebung | Code bearbeiten, prüfen, committen und Übergaben vorbereiten. | Temporäre Linux-Umgebung unter `/workspace`; kein Ordner auf dem Mac. |
 | GitHub: [JoachimEisenrieth/flashterm-stage](https://github.com/JoachimEisenrieth/flashterm-stage) | Gemeinsame, vom einzelnen Rechner unabhängige Git-Historie. | Repository erreichbar; Übernahme der neuen Commits noch nicht bestätigt. |
-| Mac-Projektordner | Dauerhaft verfügbare lokale Arbeitskopie zum Lesen und Weiterentwickeln. | Historisch belegt ist `/Users/joachimeisenrieth/Development/flashterm STAGE`. Der aktuell gewünschte Code-Ordner und dessen Inhalt sind hier nicht unmittelbar geprüft. |
+| Mac-Projektordner | Dauerhaft verfügbare lokale Arbeitskopie zum Lesen und Weiterentwickeln. | Der Finder-Screenshot vom 26.11.2026 bestätigt `/Users/joachimeisenrieth/Development` als Basisordner; geöffnet ist darin `flashterm Homepage`. Eine neue Stage-Kopie soll als eigener Ordner daneben liegen. Historisch belegt ist außerdem `/Users/joachimeisenrieth/Development/flashterm STAGE`. |
 | Aktives `demo/` im Repository | Bearbeitbare Fassung der öffentlichen Demo. | Enthält die neue Ergebnisübersicht und die ergänzte Entwicklungsagenda. |
 | `releases/demo-2026-11-26/` | Unveränderlicher Nachweis des vorherigen öffentlichen Releases und Rückweg. | Historischer Snapshot bleibt unverändert. |
 | `/workspace/shared/` | Dateiaustausch zwischen dieser Arbeitsumgebung und dem bereitgestellten Browser. | Technischer Zwischenort für Uploads; keine Ablage auf dem Mac und kein Veröffentlichungsnachweis. |
@@ -65,7 +65,7 @@ Für die Funktionsänderung sind 260 von 260 automatisierten Tests bestanden, da
 
 - **GitHub:** Lesen des Repositorys war möglich. Der Push wurde mangels Schreibanmeldung nicht ausgeführt. Der anschließend begonnene Anmeldevorgang wurde nicht abgeschlossen; der Gerätecode lief ab. Für den neuen Branch ist noch kein bestätigter GitHub-Stand vorhanden.
 - **Hetzner:** Die konsoleH-Verwaltung war angemeldet. Die Anmeldung der daraus geöffneten WebFTP-Dateiverwaltung schlug fehl. Eine offene Hosting-Verwaltung allein bestätigt daher keinen funktionierenden Dateizugriff.
-- **Mac:** In dieser Sitzung besteht kein direkter Zugriff auf das Dateisystem des Mac. Weder der bestehende Development-Ordner noch der gewünschte Code-Ordner wurden verändert.
+- **Mac:** Der Basisordner `/Users/joachimeisenrieth/Development` ist durch den vom Nutzer bereitgestellten Finder-Screenshot bestätigt. In dieser Sitzung besteht weiterhin kein direkter Zugriff auf das Dateisystem des Mac; dort wurde noch keine neue Stage-Kopie abgelegt.
 - **Öffentliche Demo:** Die neue Ergebnisübersicht und der neue Agenda-Eintrag sind noch nicht als veröffentlicht bestätigt. Die erfolgreiche öffentliche Vorabprüfung vom 26.11.2026 um 19:30:30 Uhr zeigte weiterhin die Vorgängerdateien; das neue Hilfsmodul war noch nicht vorhanden.
 
 Der Auftrag zum Speichern und Veröffentlichen liegt bereits vor. Fehlende technische Zugänge sind von einer fehlenden inhaltlichen Freigabe zu unterscheiden.
@@ -76,10 +76,10 @@ Der Auftrag zum Speichern und Veröffentlichen liegt bereits vor. Fehlende techn
 
 Für die Übergabe wird eine eigenständige Git-Arbeitskopie des dokumentierten Branchs erstellt. Sie enthält die getrackten Projektdateien, diese Dokumentation und die vollständige Git-Historie dieses Branchs. Ihre Git-Objekte sind unabhängig von der temporären Quellumgebung.
 
-Die Zielkopie erhält einen eindeutigen Ordnernamen nach dem Schema `flashterm-stage-20261126-<Paketcommit>`. So lässt sie sich neben einer vorhandenen Installation ablegen, ohne deren Dateien zu überschreiben.
+Die Zielkopie erhält einen eindeutigen Ordnernamen nach dem Schema `flashterm-stage-20261126-<Paketcommit>`. Der bestätigte übergeordnete Ordner ist `/Users/joachimeisenrieth/Development`. Die Stage-Kopie liegt damit neben `flashterm Homepage`, nicht innerhalb dieses Homepage-Projekts. So lässt sie sich neben einer vorhandenen Installation ablegen, ohne deren Dateien zu überschreiben.
 
 1. Die bereitgestellte ZIP herunterladen.
-2. Die ZIP entpacken und den enthaltenen Projektordner in den gewünschten Code-Ordner auf dem Mac legen.
+2. Die ZIP entpacken und den enthaltenen Projektordner nach `/Users/joachimeisenrieth/Development` auf dem Mac legen.
 3. Den neuen Projektordner öffnen. Der Einstieg steht in `README.md`, die Übertragungsdokumentation in `docs/uebertragungswege.md`.
 4. Bei der technischen Übernahme Commit-ID, Branch und Arbeitsbaum prüfen. Erst die Prüfung dieses tatsächlichen Zielordners bestätigt die Ablage auf dem Mac.
 
@@ -183,7 +183,7 @@ Siehe [Datenveröffentlichung aus BACKSTAGE](backstage-publication.md), [Publica
 
 Für jede abgeschlossene Übergabe werden Quelle, Ziel, vollständige Commit-ID beziehungsweise Datenversion, Zeitpunkt, Prüfergebnis und Rückweg festgehalten. Offene oder fehlgeschlagene Übertragungen bleiben ausdrücklich als solche markiert.
 
-Nach einer bestätigten Ablage auf dem Mac wird der tatsächliche Code-Pfad hier ergänzt. Nach einem bestätigten Push wird die entfernte Commit-ID ergänzt. Nach erfolgreicher Veröffentlichung werden Webstand und Agenda gemeinsam als erledigt dokumentiert.
+Nach einer bestätigten Ablage auf dem Mac werden der vollständige neue Projektpfad und die dort geprüfte Commit-ID ergänzt. Nach einem bestätigten Push wird die entfernte Commit-ID ergänzt. Nach erfolgreicher Veröffentlichung werden Webstand und Agenda gemeinsam als erledigt dokumentiert.
 
 Die folgenden Belege liegen mit im versionierten Projekt:
 
@@ -194,4 +194,4 @@ Die folgenden Belege liegen mit im versionierten Projekt:
 - [Entwicklung der aktiven Demo](demo-development.md).
 - [Historischer Release und Rückweg](../releases/demo-2026-11-26/README.md), einschließlich [erfolgreicher damaliger Veröffentlichungsprüfung](../releases/demo-2026-11-26/evidence/postpublish.json).
 
-Historisch bekannte Mac-Pfade und die beobachteten Zugangsfehler sind als solche gekennzeichnet. Zugangsdaten und abgelaufene Anmeldecodes werden nicht in diese Dokumentation übernommen.
+Der aktuelle Mac-Basisordner ist durch den vom Nutzer am 26.11.2026 bereitgestellten Finder-Screenshot belegt. Historisch bekannte weitere Mac-Pfade und die beobachteten Zugangsfehler sind als solche gekennzeichnet. Zugangsdaten und abgelaufene Anmeldecodes werden nicht in diese Dokumentation übernommen.

@@ -13,9 +13,13 @@
   "mac": {
     "historicalProjectPath": "/Users/joachimeisenrieth/Development/flashterm STAGE",
     "historicalPathDate": "2026-11-12",
-    "currentCodeDirectoryConfirmed": false,
+    "currentCodeDirectoryConfirmed": true,
     "directFilesystemAccessInThisSession": false,
-    "deliveryToMacConfirmed": false
+    "deliveryToMacConfirmed": false,
+    "codeParentDirectory": "/Users/joachimeisenrieth/Development",
+    "codeParentDirectoryEvidence": "Finder screenshot supplied by the user on 2026-11-26",
+    "visibleProjectInScreenshot": "/Users/joachimeisenrieth/Development/flashterm Homepage",
+    "intendedStageDirectoryPattern": "/Users/joachimeisenrieth/Development/flashterm-stage-20261126-<package-commit>"
   },
   "hosting": {
     "provider": "Hetzner",
