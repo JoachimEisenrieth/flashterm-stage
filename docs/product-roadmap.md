@@ -2,9 +2,9 @@
 
 Stand: 30. August 2026
 
-Aktualisierung zur öffentlichen Demo vom 26. November 2026: Der aktuelle Funktions-, Prüf- und Veröffentlichungsstand steht in [stage-status-2026-11-26.md](stage-status-2026-11-26.md). Dort ist auch der nächste kleine fachliche Vorschlag eingeordnet. Die folgende Grundplanung enthält ältere Server- und Pilotaufgaben; sie ist kein Nachweis des heutigen Demo-Stands.
+Aktualisierung zur öffentlichen Demo vom 26. November 2026: Der aktuelle Funktions-, Prüf- und Veröffentlichungsstand steht in [stage-status-2026-11-26.md](stage-status-2026-11-26.md). Dort sind auch die zugehörigen Prüfgrenzen eingeordnet. Die folgende Grundplanung enthält ältere Server- und Pilotaufgaben; sie ist kein Nachweis des heutigen Demo-Stands.
 
-Fortsetzung am 26. November: [Die Ergebnisübersicht wurde umgesetzt und intern geprüft](result-summary-2026-11-26.md); Browser-Sichtprüfung und Veröffentlichung stehen für diese Ergänzung noch aus.
+Fortschreibung am 27. November: [Die Ergebnisübersicht und die Entwicklungsagenda wurden am Vorabend veröffentlicht](result-summary-2026-11-26.md). Die Desktop-Prüfung in beiden Oberflächensprachen und Arbeitsmodi ist abgeschlossen; eine schmale Ansicht und tatsächliche Screenreader-Ansagen bleiben ungeprüft. Bei der Wiederaufnahme um 00:03 Uhr MEZ wurden der GitHub-Abschlussstand `8cf457a849964c891868c1ce46bd4b248c4c9d53` und alle fünf veröffentlichten Laufzeitdateien erneut bestätigt. Der nächste begrenzte Prüfschritt aus NOW-1 ist der tatsächliche Download von Excel-, CSV- und JSON-Exporten mit einem bekannten Inspector-Beispiel sowie die Kontrolle der exportierten Einträge und Fundstellen. Dieser Exporttest ist noch nicht durchgeführt.
 
 ## Zweck
 
