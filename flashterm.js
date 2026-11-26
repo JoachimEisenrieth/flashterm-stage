@@ -12,6 +12,7 @@ import { createConceptViewModel } from './src/app/concept-view-model.js';
 import { serializeCsv } from './src/app/csv-export.js';
 import { createInternationalPreferredTerms } from './src/app/international-preferred-terms.js';
 import { rankTermSuggestions } from './src/app/search-ranking.js';
+import { createMiningResultSummary } from './src/app/mining-result-summary.js';
 import { createTermContexts, extractTermsFromText } from './src/app/term-mining.js';
 import { parseLanguageCache, serializeLanguageCache } from './src/app/language-cache.js';
 import { getSourceLanguage, loadLanguagePair } from './src/app/source-language.js';
@@ -1940,26 +1941,24 @@ function displayMinedTerms(foundTerms) {
         return;
     }
 
-    const hasFoundTerms = ['rejected', 'alternative', 'preferred']
-        .some(category => Object.keys(foundTerms?.[category] || {}).length > 0);
+    const summary = createMiningResultSummary(foundTerms, translations?.[guiLanguage]);
+    const hasFoundTerms = summary.entryCount > 0;
+    const summaryContent = `<div class="mining-result-summary" aria-hidden="true">
+        <p class="mining-result-counts">${summary.text}</p>
+        ${summary.note ? `<p class="mining-result-note">${summary.note}</p>` : ''}
+    </div>`;
 
     if (miningStatus) {
-        miningStatus.textContent = '';
+        miningStatus.textContent = summary.note ? `${summary.text}. ${summary.note}` : summary.text;
     }
 
     if (!hasFoundTerms) {
         const noTermsMessage = translations?.[guiLanguage]?.no_terms_found || 'No registered terms were detected in the text.';
-        miningDiv.innerHTML = `<p class="empty-state" role="status">${noTermsMessage}</p>`;
+        miningDiv.innerHTML = `${summaryContent}<p class="empty-state" role="status">${noTermsMessage}</p>`;
         return;
     }
 
     const isTranslatorMode = document.getElementById("translator").classList.contains("active");
-    const foundTermCount = ['rejected', 'alternative', 'preferred']
-        .reduce((count, category) => count + Object.keys(foundTerms[category]).length, 0);
-    if (miningStatus) {
-        miningStatus.textContent = (translations?.[guiLanguage]?.terms_found || '{count} registered terms found.')
-            .replace('{count}', foundTermCount);
-    }
     const sourceLanguageName = languageNames[sourceLanguage.substring(0, 2)] || sourceLanguage;
     const targetLanguageName = languageNames[targetLanguage.substring(0, 2)] || targetLanguage;
     const foundTermLabel = translations?.[guiLanguage]?.found_term || 'Found term';
@@ -2055,11 +2054,12 @@ function displayMinedTerms(foundTerms) {
     const legendContent = `
             <div class="term-legend" aria-label="${legend.label}">${legend.items}</div>`;
     let tableContent = `
+            ${summaryContent}
             <div class="term-toolbar">${legendContent}</div>
             <table class="term-table">
                 <thead>
                     <tr>
-                        <th style="width: 50%;">Gefundene Termini (Anzahl)</th>
+                        <th style="width: 50%;">${translations?.[guiLanguage]?.found_terms_heading || 'Found terms'}</th>
                         <th style="width: 50%;">Bevorzugte Termini</th>
                     </tr>
                     <tr>

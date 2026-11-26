@@ -1,0 +1,125 @@
+{
+  "verifiedAt": "2026-11-26T18:09:56.921809+00:00",
+  "status": "implemented-and-tested-locally",
+  "published": false,
+  "baseCommit": "96fe202c148dee188a29c8e7b099a2e090da1bec",
+  "branch": "codex/result-summary-20261126",
+  "stageTests": {
+    "startedAt": "2026-11-26T18:08:56.322034+00:00",
+    "completedAt": "2026-11-26T18:08:57.479040+00:00",
+    "nodeVersion": "v24.22.3",
+    "command": "node --test --test-reporter=tap tests/unit/*.test.js",
+    "exitCode": 0,
+    "testFiles": 41,
+    "tests": 260,
+    "pass": 260,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "duration_ms": 1055.490924,
+    "logSha256": "5f1d4589abbe113f0a44b0597e2061849849435ee35f30e2ad2c68146fb35457"
+  },
+  "focusedTests": {
+    "passed": 12,
+    "file": "tests/unit/mining-result-summary.test.js",
+    "scope": "Actual demo modules, publication and controller functions; DOM stubbed; sanitizer passthrough."
+  },
+  "caseResults": [
+    {
+      "case": "evaluation-1",
+      "modes": [
+        "inspector",
+        "translator"
+      ],
+      "entries": 2,
+      "occurrences": 6
+    },
+    {
+      "case": "evaluation-2",
+      "modes": [
+        "inspector",
+        "translator"
+      ],
+      "entries": 2,
+      "occurrences": 3
+    },
+    {
+      "case": "mixed-de-en",
+      "modes": [
+        "inspector"
+      ],
+      "entries": 6,
+      "occurrences": 7
+    },
+    {
+      "case": "mixed-de-en",
+      "modes": [
+        "translator"
+      ],
+      "entries": 4,
+      "occurrences": 5
+    },
+    {
+      "case": "homonym-single-position",
+      "entries": 2,
+      "occurrences": 1
+    },
+    {
+      "case": "no-matches",
+      "entries": 0,
+      "occurrences": 0
+    }
+  ],
+  "summarySemantics": {
+    "entries": "Displayed result rows after existing Inspector grouping.",
+    "occurrences": "Unique start/end text positions across all displayed rows.",
+    "sharedPositions": "Explained in German and English; per-row counts and exports remain unchanged."
+  },
+  "releaseIntegrity": {
+    "archivedHashesVerified": 74,
+    "changedRuntimeFiles": [
+      {
+        "path": "flashterm.css",
+        "beforeSha256": "d533df750e09187dd53b1bf13d89a404b098768cad6105c1f6657921b5bb7ea2",
+        "afterSha256": "3ae5f84dd12a1e735725e7fbb37d353a76eb1ca895a70d4a4e682771495c1352",
+        "bytes": 54518
+      },
+      {
+        "path": "flashterm.js",
+        "beforeSha256": "053d1a7cb49141d41829de190cd8c8b654b7961966dfcc11649449cbf943dd71",
+        "afterSha256": "957da93628e43382d73ee60f7844cc4ab4b98a42965fd20944df5dbc28b34aab",
+        "bytes": 110643
+      },
+      {
+        "path": "json/translations.json",
+        "beforeSha256": "ea51a57063dc3c4cbd6621b8b487b89722c806215ca832aed7f8f2df3d62f7bd",
+        "afterSha256": "fbb712adf4e9b7935e2220fc1482c43d2d56e74c4eb0fb8f968238dde5351406",
+        "bytes": 7817
+      },
+      {
+        "path": "src/app/mining-result-summary.js",
+        "beforeSha256": null,
+        "afterSha256": "fedaddeaf50a49230497347bd278a514653bc3e12152522f271df1890409fb8e",
+        "bytes": 1776
+      }
+    ],
+    "dataAndImagesUnchanged": true
+  },
+  "syntax": "PASS",
+  "translationJson": "PASS",
+  "browserReview": {
+    "status": "blocked",
+    "observed": "The browser could not reach the internal preview; localhost returned HTTP 401 with Missing or invalid bearer token.",
+    "limits": [
+      "No new browser layout acceptance for this change.",
+      "No real screenreader or browser-download acceptance."
+    ]
+  },
+  "deploymentOrder": [
+    "src/app/mining-result-summary.js",
+    "json/translations.json",
+    "flashterm.css",
+    "flashterm.js"
+  ]
+}

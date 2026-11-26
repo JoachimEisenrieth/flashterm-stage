@@ -2285,3 +2285,8 @@ a:active {
 @media (max-width: 768px) {
     .concept-header.has-image #image-container { grid-column: 1; grid-row: 3; }
 }
+
+/* A visible summary mirrors the existing live-region announcement. */
+.mining-result-summary { margin: 0 0 16px; overflow-wrap: anywhere; }
+.mining-result-counts { margin: 0; color: var(--text-color); font-size: 1rem; font-weight: 600; line-height: 1.5; }
+.mining-result-note { margin: 5px 0 0; color: var(--text-muted-color); font-size: 0.875rem; line-height: 1.5; }

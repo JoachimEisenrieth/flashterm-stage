@@ -1,5 +1,7 @@
 # flashterm Stage – Entwicklungsstand am 26. November 2026
 
+**Fortsetzung am selben Tag:** Die unten noch als nächster Vorschlag beschriebene Ergebnisübersicht wurde inzwischen in der aktiven Arbeitskopie umgesetzt und intern geprüft. Sie ist noch nicht veröffentlicht. Der ergänzende Stand und die offene Browser-Sichtprüfung sind in [result-summary-2026-11-26.md](result-summary-2026-11-26.md) dokumentiert.
+
 ## Veröffentlicht
 
 Die öffentliche [Demo](https://www.flashterm.eu/demo/?ui=de&source=de-DE&target=en-US) enthält die heutige Auswertung der fachlichen Rückmeldungen: ausgewählte deutsche Wortformen, bessere Trefferreihenfolge, abgesicherte Navigation, die Bezeichnung „Übersetzungshilfe“ und den Bereich zur offenen Entwicklung mit Rückmeldungslink.

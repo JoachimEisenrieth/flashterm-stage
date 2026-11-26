@@ -4,6 +4,8 @@ Stand: 30. August 2026
 
 Aktualisierung zur öffentlichen Demo vom 26. November 2026: Der aktuelle Funktions-, Prüf- und Veröffentlichungsstand steht in [stage-status-2026-11-26.md](stage-status-2026-11-26.md). Dort ist auch der nächste kleine fachliche Vorschlag eingeordnet. Die folgende Grundplanung enthält ältere Server- und Pilotaufgaben; sie ist kein Nachweis des heutigen Demo-Stands.
 
+Fortsetzung am 26. November: [Die Ergebnisübersicht wurde umgesetzt und intern geprüft](result-summary-2026-11-26.md); Browser-Sichtprüfung und Veröffentlichung stehen für diese Ergänzung noch aus.
+
 ## Zweck
 
 Diese Roadmap übersetzt die Produktstrategie von flashterm stage in überprüfbare Arbeitspakete. Sie basiert auf dem aktuell vorhandenen Produkt und unterscheidet bewusst zwischen Produktfestigung, Quellenunabhängigkeit und späterer Verbreitung.
