@@ -19,6 +19,11 @@ function normalizeTextWithOffsets(value) {
     for (const character of value) {
         const normalizedCharacter = normalizeForMatching(character);
         normalizedText += normalizedCharacter;
+        // A decomposed accent belongs to the preceding original character even
+        // though matching deliberately ignores it. Keep it inside the highlight.
+        if (normalizedCharacter === '' && endOffsets.length > 0) {
+            endOffsets[endOffsets.length - 1] = originalOffset + character.length;
+        }
         for (let index = 0; index < normalizedCharacter.length; index += 1) {
             startOffsets.push(originalOffset);
             endOffsets.push(originalOffset + character.length);
@@ -38,6 +43,64 @@ function createTermPattern(term) {
         `(?<![${WORD_CHARACTER}])${escapeRegularExpression(term)}(?![${WORD_CHARACTER}])`,
         'giu'
     );
+}
+
+function createGermanInflections(term) {
+    // The publication has no grammatical metadata. Limit inference to a few
+    // additive noun endings, with a capitalized, non-code final noun. Earlier
+    // words are unchanged: this is not full morphology or adjective agreement.
+    if (/[\p{N}_]/u.test(term)) return [];
+    const finalNoun = term.match(/(?:^|[\s-])([A-ZÄÖÜ][a-zäöüß]{3,})$/u)?.[1];
+    if (!finalNoun) return [];
+
+    let endings = [];
+    if (/ling$/u.test(finalNoun)) {
+        endings = ['e', 'en', 's', 'es'];
+    } else if (/z$/u.test(finalNoun)) {
+        endings = ['e', 'en', 'es'];
+    } else if (/e$/u.test(finalNoun)) {
+        endings = ['n'];
+    } else if (/(?:ung|heit|keit|schaft|ion|tät)$/u.test(finalNoun)) {
+        endings = ['en'];
+    } else if (/[bcdfghjklmnpqrstvwxyzß](?:er|el)$/u.test(finalNoun)) {
+        endings = ['n', 's'];
+    }
+
+    return endings.map(ending => term + ending);
+}
+
+function createTermForms(termGroups, language) {
+    const forms = new Map(termGroups.map(group => [
+        group.normalizedTerm.toLocaleLowerCase(),
+        { normalizedForm: group.normalizedTerm, group }
+    ]));
+    if (typeof language !== 'string' || language.split(/[-_]/u)[0].toLowerCase() !== 'de') {
+        return [...forms.values()];
+    }
+
+    const inferredForms = new Map();
+    termGroups.forEach(group => {
+        group.records.forEach(record => {
+            createGermanInflections(record.originalTerm).forEach(form => {
+                const normalizedForm = normalizeForMatching(form);
+                const key = normalizedForm.toLocaleLowerCase();
+                // An explicitly registered form has its own meaning and rating.
+                if (forms.has(key)) return;
+                const inferred = inferredForms.get(key) ?? { normalizedForm, groups: new Set() };
+                inferred.groups.add(group);
+                inferredForms.set(key, inferred);
+            });
+        });
+    });
+
+    inferredForms.forEach(({ normalizedForm, groups }, key) => {
+        // Different base designations can generate the same spelling. Without
+        // grammar/context we cannot select one or count the same span twice.
+        if (groups.size === 1) {
+            forms.set(key, { normalizedForm, group: [...groups][0] });
+        }
+    });
+    return [...forms.values()];
 }
 
 function createTermGroups(termList, onInvalidWeighting) {
@@ -102,18 +165,20 @@ function selectLongestOccurrences(occurrences) {
     return selected;
 }
 
-export function extractTermsFromText(text, termList, { onInvalidWeighting = () => {} } = {}) {
+export function extractTermsFromText(text, termList, options = {}) {
     const foundTerms = { preferred: {}, alternative: {}, rejected: {} };
     if (typeof text !== 'string' || !Array.isArray(termList) || text.trim() === '') {
         return foundTerms;
     }
 
+    const onInvalidWeighting = typeof options?.onInvalidWeighting === 'function'
+        ? options.onInvalidWeighting : () => {};
     const { normalizedText, startOffsets, endOffsets } = normalizeTextWithOffsets(text);
     const termGroups = createTermGroups(termList, onInvalidWeighting);
     const occurrences = [];
 
-    termGroups.forEach(group => {
-        const pattern = createTermPattern(group.normalizedTerm);
+    createTermForms(termGroups, options?.language).forEach(({ normalizedForm, group }) => {
+        const pattern = createTermPattern(normalizedForm);
         let match;
 
         while ((match = pattern.exec(normalizedText)) !== null) {

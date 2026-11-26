@@ -11,6 +11,7 @@ import { getConceptSectionAvailability } from './src/app/concept-section-availab
 import { createConceptViewModel } from './src/app/concept-view-model.js';
 import { serializeCsv } from './src/app/csv-export.js';
 import { createInternationalPreferredTerms } from './src/app/international-preferred-terms.js';
+import { rankTermSuggestions } from './src/app/search-ranking.js';
 import { createTermContexts, extractTermsFromText } from './src/app/term-mining.js';
 import { parseLanguageCache, serializeLanguageCache } from './src/app/language-cache.js';
 import { getSourceLanguage, loadLanguagePair } from './src/app/source-language.js';
@@ -91,6 +92,7 @@ const initializationGuard = createInitializationGuard();
 
 let selectedTerm = '';
 let selectedConceptID = '';
+let wikiDisplayRequest = 0;
 
 let selectedSuggestionIndex = -1;
 
@@ -627,6 +629,9 @@ async function switchMode(mode) {
         return;
     }
 
+    // An accepted mode change invalidates any still-pending detail view.
+    wikiDisplayRequest += 1;
+
     // Alle Buttons auf passiv schalten
     [wiki, inspector, translator].forEach(modeButton => {
         modeButton.classList.remove("active");
@@ -714,7 +719,7 @@ async function switchLanguages(newSourceLanguage, newTargetLanguage, mode = getC
         if (!render) return;
         showSuggestions(sourceTermList, searchField.value.trim());
         if (sourceChanged && savedText && getCurrentMode() === 'wiki') {
-            foundTerms = extractTermsFromText(savedText.trim(), sourceTermList);
+            foundTerms = extractTermsFromText(savedText, sourceTermList, { language: sourceLanguage });
         }
         if (getCurrentMode() === 'wiki' && selectedConceptID) {
             const preferred = sourceTermList.find(term => String(term.conceptID) === String(selectedConceptID)
@@ -957,11 +962,8 @@ function showSuggestions(sourceTermList, query) {
         return;
     }
 
-    const normalizedQuery = query.normalize('NFD').replace(/[̀-ͯ]/g, '');
     try {
-        const regex = new RegExp(searchMode === 'contains' ? sanitizeRegexString(normalizedQuery) : `^${sanitizeRegexString(normalizedQuery)}`, 'i');
-
-        const matchedTerms = sourceTermList.filter(term => regex.test(term.term.normalize('NFD').replace(/[̀-ͯ]/g, '')));
+        const matchedTerms = rankTermSuggestions(sourceTermList, query, { mode: searchMode });
 
         if (matchedTerms.length === 0) {
             if (!hasMoved) {
@@ -1254,6 +1256,7 @@ function updateTexts(language) {
         { selector: '#inspector-start-heading', key: 'inspector_start_heading' },
         { selector: '#inspector-start-intro', key: 'inspector_start_intro' },
         { selector: '#inspector-start-hint', key: 'inspector_start_hint' },
+        { selector: '#translator .label-small', key: 'translator_label' },
         { selector: '#translator-start-heading', key: 'translator_start_heading' },
         { selector: '#translator-start-intro', key: 'translator_start_intro' },
         { selector: '#translator-start-hint', key: 'translator_start_hint' },
@@ -1314,9 +1317,11 @@ async function showWiki(term, conceptID, sourceLanguage, targetLanguage) {
         return;  // Funktion wird abgebrochen, wenn kein conceptID vorhanden ist
     }
 
+    const request = ++wikiDisplayRequest;
     try {
         // Begriffsdetails abrufen
         const concept = await terminologyRepository.getConcept(conceptID);
+        if (request !== wikiDisplayRequest) return;
 
         if (!concept) {
             console.error('Keine Begriffsdetails verfügbar.');
@@ -1903,7 +1908,8 @@ function termMining() {
 
     // Wähle die Termliste
     const termList = sourceTermList;
-    foundTerms = extractTermsFromText(savedText.trim(), termList, {
+    foundTerms = extractTermsFromText(savedText, termList, {
+        language: sourceLanguage,
         onInvalidWeighting() {
             handleError('Unknown weighting', new Error('Unknown weighting value'));
         }
@@ -2159,7 +2165,9 @@ function exportTermsToExcel() {
     const preferredLanguageName = cachedLanguageOptions?.find(language => language.code === preferredDesignationLanguage)?.name
         || preferredDesignationLanguage;
     const reportTitle = translations?.[guiLanguage]?.export_report_title || 'Terminology review';
-    const modeLabel = isTranslatorMode ? 'Translator' : 'Inspector';
+    const modeLabel = isTranslatorMode
+        ? translations?.[guiLanguage]?.translator_label || 'Translation aid'
+        : 'Inspector';
     const termCount = rows.length;
     const occurrenceCount = rows.reduce((total, row) => total + row.count, 0);
     const createdAt = new Intl.DateTimeFormat(guiLanguage, {

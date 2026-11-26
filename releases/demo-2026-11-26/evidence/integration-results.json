@@ -1,0 +1,1098 @@
+{
+  "verifiedAt": "2026-11-26T15:32:52.394Z",
+  "nodeVersion": "v24.22.3",
+  "outcome": "PASS",
+  "passed": 17,
+  "total": 17,
+  "candidateRoot": "/workspace/scratch/8742fb87ea3f/work/flashterm-stage/outputs/evaluation-20261126/demo",
+  "referenceRoot": "/workspace/scratch/8742fb87ea3f/work/flashterm-stage/outputs/evaluation-20261126/reference-demo",
+  "publication": {
+    "id": "BACKSTAGE-8d6a1176-bfe1-462d-a889-b72babb12758",
+    "tenantId": "TEST-TENANT",
+    "termbaseId": "FMS0-DEV",
+    "revision": "8d6a1176-bfe1-462d-a889-b72babb12758",
+    "publishedAt": "2026-11-20T22:03:16.265Z",
+    "name": "flashterm Demo",
+    "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/publication.json",
+    "sha256": "a9b4b40591ccc244a07c5c973d2bb5f8e3282764fa930a6c5336563607adfb07"
+  },
+  "fixtures": {
+    "firstText": "Der Kräuterseitling, auch bekannt als Königsausternpilz, ist ein beliebter Speisepilz, der sich durch seinen festen, weißen Stiel und seinen braunen Hut auszeichnet. Die Kräuterseitlinge besitzen ein mildes, leicht nussiges Aroma und eine fleischige Konsistenz. Aufgrund ihrer vielseitigen Verwendungsmöglichkeiten eignen sich Kräuterseitlinge hervorragend zum Braten, Grillen oder Schmoren. Besonders geschätzt wird der Kräuterseitling als schmackhafte Alternative zu Fleisch. Auch die Zubereitung des Königsausternpilzes ist unkompliziert und macht ihn zu einer beliebten Zutat in zahlreichen Gerichten.",
+    "secondText": "Die Kräuterseitlinge besitzen ein mildes, leicht nussiges Aroma und eine fleischige Konsistenz. Aufgrund ihrer vielseitigen Verwendungsmöglichkeiten eignen sich Kräuterseitlinge hervorragend zum Braten, Grillen oder Schmoren. Auch die Zubereitung des Königsausternpilzes ist unkompliziert und macht ihn zu einer beliebten Zutat in zahlreichen Gerichten.",
+    "french": "pleurote du panicaut brun; PLEUROTE DU PANICAUT BRUN.",
+    "mixed": "Kräuterseitlinge; king oyster mushroom; Spore, spore; Pleurotus eryngii; Pilzsamen; fungal seed."
+  },
+  "testedApplicationFunctions": [
+    "checksBothLanguages",
+    "getMiningSource",
+    "mineTextInLanguages",
+    "termMining",
+    "retrievePreferredTerm",
+    "exportPreferredTerm",
+    "createTermExportData",
+    "languageName",
+    "getInspectorExportTable",
+    "exportTerms",
+    "exportTermsToCsv",
+    "exportTermsToExcel"
+  ],
+  "changedFiles": [
+    {
+      "path": "demo.css",
+      "relation": "changed",
+      "candidateSha256": "5b512efd25ee38a5a79856aeadd5073ce28a90d299e4cc6e888767c56401f021",
+      "referenceSha256": "47af578e9b48ae59123c470c72f63e830ad17219fc209fc7a8ceb0871d525b2c"
+    },
+    {
+      "path": "demo.js",
+      "relation": "changed",
+      "candidateSha256": "ad11315bd8333fb3de47e1cae662b1c8d7f0bbefe23fceedf4121a97f90d4957",
+      "referenceSha256": "ff3ab456d1cc2a3bb314172e14dcfdca88afdc374d9f8c9916c3d24e81ada2ed"
+    },
+    {
+      "path": "flashterm.js",
+      "relation": "changed",
+      "candidateSha256": "053d1a7cb49141d41829de190cd8c8b654b7961966dfcc11649449cbf943dd71",
+      "referenceSha256": "5ff4a1155112277fc3d9b72bd2b1c93f308ef151faabf10aa289a52954734851"
+    },
+    {
+      "path": "index.html",
+      "relation": "changed",
+      "candidateSha256": "c12850ecfc3b156e899414188829f5d985e80c091affeb48c3cc2bbc548c68d1",
+      "referenceSha256": "5ead22b90e2fd9ec77e0f268a76b4b653a4335eb3de730f4211e913ab549c465"
+    },
+    {
+      "path": "json/translations.json",
+      "relation": "changed",
+      "candidateSha256": "ea51a57063dc3c4cbd6621b8b487b89722c806215ca832aed7f8f2df3d62f7bd",
+      "referenceSha256": "32e3114b8e2f7c06e339cc64e1803ca1a9d1fdaf0b39d221d944f8718e75e09f"
+    },
+    {
+      "path": "src/app/search-ranking.js",
+      "relation": "added",
+      "candidateSha256": "cfcba3f033b0b837cf9bf2714024353d0c53e0799c9dfba1b8272e8f5947a809",
+      "referenceSha256": null
+    },
+    {
+      "path": "src/app/term-mining.js",
+      "relation": "changed",
+      "candidateSha256": "7919f611a2f7b58dd5c9d94f492f2ac0e92043f52982973e7b46d300fffc4568",
+      "referenceSha256": "86d66d1ed5d91cc41d9ddc204aa84f4d520a0a9c6076b14d53fdba081324a041"
+    }
+  ],
+  "testedSourceHashes": {
+    "demo-settings.js": "3d2b5920dd0507ca1585938f4b0f7c9a06a131e5d25d27c5f1f05f900aded45b",
+    "flashterm.js": "053d1a7cb49141d41829de190cd8c8b654b7961966dfcc11649449cbf943dd71",
+    "src/app/inspector-export.js": "a034159ffee98bbf2646d2f409e8557c37adde4d7eb06edce57d94dda249861f",
+    "src/app/search-ranking.js": "cfcba3f033b0b837cf9bf2714024353d0c53e0799c9dfba1b8272e8f5947a809",
+    "src/app/term-mining.js": "7919f611a2f7b58dd5c9d94f492f2ac0e92043f52982973e7b46d300fffc4568"
+  },
+  "checks": [
+    {
+      "name": "Publication und Referenzintegrität",
+      "passed": true,
+      "details": {
+        "concepts": 61,
+        "termRecords": 343,
+        "languages": [
+          "de-DE",
+          "en-US",
+          "es-ES",
+          "fr-FR",
+          "it-IT",
+          "la",
+          "zh-CN"
+        ],
+        "imageCount": 24,
+        "referenceAssetsUnchanged": 60
+      }
+    },
+    {
+      "name": "Statische Imports einschließlich search-ranking.js",
+      "passed": true,
+      "details": {
+        "moduleCount": 24,
+        "importCount": 28,
+        "edges": [
+          {
+            "from": "flashterm.js",
+            "specifier": "./demo-settings.js",
+            "to": "demo-settings.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/sanitize-html.js",
+            "to": "src/app/sanitize-html.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/bootstrap-state.js",
+            "to": "src/app/bootstrap-state.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/concept-section-availability.js",
+            "to": "src/app/concept-section-availability.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/image-caption.js",
+            "to": "src/app/image-caption.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/concept-view-model.js",
+            "to": "src/app/concept-view-model.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/csv-export.js",
+            "to": "src/app/csv-export.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/international-preferred-terms.js",
+            "to": "src/app/international-preferred-terms.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/search-ranking.js",
+            "to": "src/app/search-ranking.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/inspector-export.js",
+            "to": "src/app/inspector-export.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/term-mining.js",
+            "to": "src/app/term-mining.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/language-cache.js",
+            "to": "src/app/language-cache.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/source-language.js",
+            "to": "src/app/source-language.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/terminology-repository.js",
+            "to": "src/app/terminology-repository.js"
+          },
+          {
+            "from": "flashterm.js",
+            "specifier": "./src/app/terminology-source.js",
+            "to": "src/app/terminology-source.js"
+          },
+          {
+            "from": "demo.js",
+            "specifier": "./demo-settings.js",
+            "to": "demo-settings.js"
+          },
+          {
+            "from": "demo.js",
+            "specifier": "./src/app/image-caption.js",
+            "to": "src/app/image-caption.js"
+          },
+          {
+            "from": "demo.js",
+            "specifier": "./demo-source-labels.js",
+            "to": "demo-source-labels.js"
+          },
+          {
+            "from": "src/app/sanitize-html.js",
+            "specifier": "../../demo-settings.js",
+            "to": "demo-settings.js"
+          },
+          {
+            "from": "src/app/inspector-export.js",
+            "specifier": "./term-mining.js",
+            "to": "src/app/term-mining.js"
+          },
+          {
+            "from": "src/app/terminology-repository.js",
+            "specifier": "../../demo-settings.js",
+            "to": "demo-settings.js"
+          },
+          {
+            "from": "src/app/terminology-repository.js",
+            "specifier": "../repositories/filemaker-terminology-repository.js",
+            "to": "src/repositories/filemaker-terminology-repository.js"
+          },
+          {
+            "from": "src/app/terminology-repository.js",
+            "specifier": "../repositories/stage-terminology-repository.js",
+            "to": "src/repositories/stage-terminology-repository.js"
+          },
+          {
+            "from": "src/app/terminology-repository.js",
+            "specifier": "../repositories/published-terminology-repository.js",
+            "to": "src/repositories/published-terminology-repository.js"
+          },
+          {
+            "from": "src/app/terminology-repository.js",
+            "specifier": "./terminology-source.js",
+            "to": "src/app/terminology-source.js"
+          },
+          {
+            "from": "src/app/terminology-source.js",
+            "specifier": "./image-path.js",
+            "to": "src/app/image-path.js"
+          },
+          {
+            "from": "src/repositories/filemaker-terminology-repository.js",
+            "specifier": "../domain/terminology.js",
+            "to": "src/domain/terminology.js"
+          },
+          {
+            "from": "src/repositories/published-terminology-repository.js",
+            "specifier": "../domain/terminology-publication.js",
+            "to": "src/domain/terminology-publication.js"
+          }
+        ],
+        "htmlScripts": [
+          "./vendor/xlsx.full.min.js",
+          "./vendor/markdown-it.min.js",
+          "./vendor/purify.min.js",
+          "./demo.js",
+          "./flashterm.js"
+        ]
+      }
+    },
+    {
+      "name": "Evaluationstexte entsprechen den vorhandenen Unit-Tests",
+      "passed": true,
+      "details": {
+        "source": "Embedded exact copies; repository unit test unavailable."
+      }
+    },
+    {
+      "name": "firstText: tatsächliche Publication, Inspector und Übersetzungshilfe",
+      "passed": true,
+      "details": {
+        "text": "firstText",
+        "candidateOccurrences": 6,
+        "referenceOccurrences": 3,
+        "designationCount": 2,
+        "modes": {
+          "inspector": [
+            {
+              "term": "Königsausternpilz",
+              "conceptID": "100001",
+              "category": "alternative",
+              "count": 2,
+              "languages": [
+                "de-DE"
+              ],
+              "occurrences": [
+                "Königsausternpilz",
+                "Königsausternpilzes"
+              ],
+              "offsets": [
+                {
+                  "start": 38,
+                  "end": 55
+                },
+                {
+                  "start": 503,
+                  "end": 522
+                }
+              ]
+            },
+            {
+              "term": "Kräuterseitling",
+              "conceptID": "100001",
+              "category": "preferred",
+              "count": 4,
+              "languages": [
+                "de-DE"
+              ],
+              "occurrences": [
+                "Kräuterseitling",
+                "Kräuterseitlinge",
+                "Kräuterseitlinge",
+                "Kräuterseitling"
+              ],
+              "offsets": [
+                {
+                  "start": 4,
+                  "end": 19
+                },
+                {
+                  "start": 170,
+                  "end": 186
+                },
+                {
+                  "start": 327,
+                  "end": 343
+                },
+                {
+                  "start": 421,
+                  "end": 436
+                }
+              ]
+            }
+          ],
+          "translator": [
+            {
+              "term": "Königsausternpilz",
+              "conceptID": "100001",
+              "category": "alternative",
+              "count": 2,
+              "languages": [
+                "de-DE"
+              ],
+              "occurrences": [
+                "Königsausternpilz",
+                "Königsausternpilzes"
+              ],
+              "offsets": [
+                {
+                  "start": 38,
+                  "end": 55
+                },
+                {
+                  "start": 503,
+                  "end": 522
+                }
+              ]
+            },
+            {
+              "term": "Kräuterseitling",
+              "conceptID": "100001",
+              "category": "preferred",
+              "count": 4,
+              "languages": [
+                "de-DE"
+              ],
+              "occurrences": [
+                "Kräuterseitling",
+                "Kräuterseitlinge",
+                "Kräuterseitlinge",
+                "Kräuterseitling"
+              ],
+              "offsets": [
+                {
+                  "start": 4,
+                  "end": 19
+                },
+                {
+                  "start": 170,
+                  "end": 186
+                },
+                {
+                  "start": 327,
+                  "end": 343
+                },
+                {
+                  "start": 421,
+                  "end": 436
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "secondText: tatsächliche Publication, Inspector und Übersetzungshilfe",
+      "passed": true,
+      "details": {
+        "text": "secondText",
+        "candidateOccurrences": 3,
+        "referenceOccurrences": 0,
+        "designationCount": 2,
+        "modes": {
+          "inspector": [
+            {
+              "term": "Königsausternpilz",
+              "conceptID": "100001",
+              "category": "alternative",
+              "count": 1,
+              "languages": [
+                "de-DE"
+              ],
+              "occurrences": [
+                "Königsausternpilzes"
+              ],
+              "offsets": [
+                {
+                  "start": 251,
+                  "end": 270
+                }
+              ]
+            },
+            {
+              "term": "Kräuterseitling",
+              "conceptID": "100001",
+              "category": "preferred",
+              "count": 2,
+              "languages": [
+                "de-DE"
+              ],
+              "occurrences": [
+                "Kräuterseitlinge",
+                "Kräuterseitlinge"
+              ],
+              "offsets": [
+                {
+                  "start": 4,
+                  "end": 20
+                },
+                {
+                  "start": 161,
+                  "end": 177
+                }
+              ]
+            }
+          ],
+          "translator": [
+            {
+              "term": "Königsausternpilz",
+              "conceptID": "100001",
+              "category": "alternative",
+              "count": 1,
+              "languages": [
+                "de-DE"
+              ],
+              "occurrences": [
+                "Königsausternpilzes"
+              ],
+              "offsets": [
+                {
+                  "start": 251,
+                  "end": 270
+                }
+              ]
+            },
+            {
+              "term": "Kräuterseitling",
+              "conceptID": "100001",
+              "category": "preferred",
+              "count": 2,
+              "languages": [
+                "de-DE"
+              ],
+              "occurrences": [
+                "Kräuterseitlinge",
+                "Kräuterseitlinge"
+              ],
+              "offsets": [
+                {
+                  "start": 4,
+                  "end": 20
+                },
+                {
+                  "start": 161,
+                  "end": 177
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Französisch: Klein-/Großschreibung und ausgewählte Sprachen",
+      "passed": true,
+      "details": {
+        "candidateOccurrences": 2,
+        "referenceOccurrences": 2,
+        "sourceFrench": "2 Treffer",
+        "inspectorFrenchAsSecondLanguage": "2 Treffer",
+        "translationAidWithGermanSource": "0 Treffer: Französisch ist nur Zielsprache"
+      }
+    },
+    {
+      "name": "Inspector: beide Sprachen, gleiche Benennungen und alle Status",
+      "passed": true,
+      "details": {
+        "rawLanguageOccurrences": 10,
+        "groupedOccurrences": 7,
+        "designationRows": 6,
+        "rows": [
+          {
+            "term": "Pilzsamen",
+            "conceptID": "100305",
+            "category": "rejected",
+            "count": 1,
+            "languages": [
+              "de-DE"
+            ],
+            "occurrences": [
+              "Pilzsamen"
+            ],
+            "offsets": [
+              {
+                "start": 73,
+                "end": 82
+              }
+            ]
+          },
+          {
+            "term": "fungal seed",
+            "conceptID": "100305",
+            "category": "rejected",
+            "count": 1,
+            "languages": [
+              "en-US"
+            ],
+            "occurrences": [
+              "fungal seed"
+            ],
+            "offsets": [
+              {
+                "start": 84,
+                "end": 95
+              }
+            ]
+          },
+          {
+            "term": "Pleurotus eryngii",
+            "conceptID": "100001",
+            "category": "alternative",
+            "count": 1,
+            "languages": [
+              "de-DE",
+              "en-US"
+            ],
+            "occurrences": [
+              "Pleurotus eryngii"
+            ],
+            "offsets": [
+              {
+                "start": 54,
+                "end": 71
+              }
+            ]
+          },
+          {
+            "term": "Spore",
+            "conceptID": "100305",
+            "category": "alternative",
+            "count": 2,
+            "languages": [
+              "de-DE",
+              "en-US"
+            ],
+            "occurrences": [
+              "Spore",
+              "spore"
+            ],
+            "offsets": [
+              {
+                "start": 40,
+                "end": 45
+              },
+              {
+                "start": 47,
+                "end": 52
+              }
+            ]
+          },
+          {
+            "term": "Kräuterseitling",
+            "conceptID": "100001",
+            "category": "preferred",
+            "count": 1,
+            "languages": [
+              "de-DE"
+            ],
+            "occurrences": [
+              "Kräuterseitlinge"
+            ],
+            "offsets": [
+              {
+                "start": 0,
+                "end": 16
+              }
+            ]
+          },
+          {
+            "term": "king oyster mushroom",
+            "conceptID": "100001",
+            "category": "preferred",
+            "count": 1,
+            "languages": [
+              "en-US"
+            ],
+            "occurrences": [
+              "king oyster mushroom"
+            ],
+            "offsets": [
+              {
+                "start": 18,
+                "end": 38
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Übersetzungshilfe: nur Ausgangssprache, Zielterme aus Publication",
+      "passed": true,
+      "details": {
+        "occurrences": 5,
+        "designationRows": 4,
+        "rows": [
+          {
+            "term": "Kräuterseitling",
+            "category": "preferred",
+            "count": 1,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          },
+          {
+            "term": "Pleurotus eryngii",
+            "category": "alternative",
+            "count": 1,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          },
+          {
+            "term": "Spore",
+            "category": "alternative",
+            "count": 2,
+            "preferredDesignation": "fungal spore",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "fungal spore",
+            "translationLanguage": "en-US"
+          },
+          {
+            "term": "Pilzsamen",
+            "category": "rejected",
+            "count": 1,
+            "preferredDesignation": "fungal spore",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "fungal spore",
+            "translationLanguage": "en-US"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Exportgleichheit: Text 1 / Inspector",
+      "passed": true,
+      "details": {
+        "mode": "inspector",
+        "source": "de-DE",
+        "target": "en-US",
+        "designationRows": 2,
+        "occurrences": 6,
+        "formats": [
+          "JSON",
+          "CSV",
+          "Excel"
+        ],
+        "rows": [
+          {
+            "conceptID": "100001",
+            "term": "Königsausternpilz",
+            "category": "alternative",
+            "count": 2,
+            "languages": [
+              "de-DE"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "de-DE",
+                "term": "Kräuterseitling"
+              }
+            ]
+          },
+          {
+            "conceptID": "100001",
+            "term": "Kräuterseitling",
+            "category": "preferred",
+            "count": 4,
+            "languages": [
+              "de-DE"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "de-DE",
+                "term": "Kräuterseitling"
+              }
+            ]
+          }
+        ],
+        "scope": "Actual application export functions; original CSV/XLSX libraries; downloads captured in memory. Counts, status and language-paired preferred designations verified. Individual text offsets are not part of the existing export format."
+      }
+    },
+    {
+      "name": "Exportgleichheit: Text 2 / Inspector",
+      "passed": true,
+      "details": {
+        "mode": "inspector",
+        "source": "de-DE",
+        "target": "en-US",
+        "designationRows": 2,
+        "occurrences": 3,
+        "formats": [
+          "JSON",
+          "CSV",
+          "Excel"
+        ],
+        "rows": [
+          {
+            "conceptID": "100001",
+            "term": "Königsausternpilz",
+            "category": "alternative",
+            "count": 1,
+            "languages": [
+              "de-DE"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "de-DE",
+                "term": "Kräuterseitling"
+              }
+            ]
+          },
+          {
+            "conceptID": "100001",
+            "term": "Kräuterseitling",
+            "category": "preferred",
+            "count": 2,
+            "languages": [
+              "de-DE"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "de-DE",
+                "term": "Kräuterseitling"
+              }
+            ]
+          }
+        ],
+        "scope": "Actual application export functions; original CSV/XLSX libraries; downloads captured in memory. Counts, status and language-paired preferred designations verified. Individual text offsets are not part of the existing export format."
+      }
+    },
+    {
+      "name": "Exportgleichheit: Text 1 / Übersetzungshilfe",
+      "passed": true,
+      "details": {
+        "mode": "translator",
+        "source": "de-DE",
+        "target": "en-US",
+        "designationRows": 2,
+        "occurrences": 6,
+        "formats": [
+          "JSON",
+          "CSV",
+          "Excel"
+        ],
+        "rows": [
+          {
+            "term": "Kräuterseitling",
+            "category": "preferred",
+            "count": 4,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          },
+          {
+            "term": "Königsausternpilz",
+            "category": "alternative",
+            "count": 2,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          }
+        ],
+        "scope": "Actual application export functions; original CSV/XLSX libraries; downloads captured in memory. Counts, status and language-paired preferred designations verified. Individual text offsets are not part of the existing export format."
+      }
+    },
+    {
+      "name": "Exportgleichheit: Text 2 / Übersetzungshilfe",
+      "passed": true,
+      "details": {
+        "mode": "translator",
+        "source": "de-DE",
+        "target": "en-US",
+        "designationRows": 2,
+        "occurrences": 3,
+        "formats": [
+          "JSON",
+          "CSV",
+          "Excel"
+        ],
+        "rows": [
+          {
+            "term": "Kräuterseitling",
+            "category": "preferred",
+            "count": 2,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          },
+          {
+            "term": "Königsausternpilz",
+            "category": "alternative",
+            "count": 1,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          }
+        ],
+        "scope": "Actual application export functions; original CSV/XLSX libraries; downloads captured in memory. Counts, status and language-paired preferred designations verified. Individual text offsets are not part of the existing export format."
+      }
+    },
+    {
+      "name": "Exportgleichheit: Gemischt / Inspector",
+      "passed": true,
+      "details": {
+        "mode": "inspector",
+        "source": "de-DE",
+        "target": "en-US",
+        "designationRows": 6,
+        "occurrences": 7,
+        "formats": [
+          "JSON",
+          "CSV",
+          "Excel"
+        ],
+        "rows": [
+          {
+            "conceptID": "100305",
+            "term": "Pilzsamen",
+            "category": "rejected",
+            "count": 1,
+            "languages": [
+              "de-DE"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "de-DE",
+                "term": "Pilzspore"
+              }
+            ]
+          },
+          {
+            "conceptID": "100305",
+            "term": "fungal seed",
+            "category": "rejected",
+            "count": 1,
+            "languages": [
+              "en-US"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "en-US",
+                "term": "fungal spore"
+              }
+            ]
+          },
+          {
+            "conceptID": "100001",
+            "term": "Pleurotus eryngii",
+            "category": "alternative",
+            "count": 1,
+            "languages": [
+              "de-DE",
+              "en-US"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "de-DE",
+                "term": "Kräuterseitling"
+              },
+              {
+                "language": "en-US",
+                "term": "king oyster mushroom"
+              }
+            ]
+          },
+          {
+            "conceptID": "100305",
+            "term": "Spore",
+            "category": "alternative",
+            "count": 2,
+            "languages": [
+              "de-DE",
+              "en-US"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "de-DE",
+                "term": "Pilzspore"
+              },
+              {
+                "language": "en-US",
+                "term": "fungal spore"
+              }
+            ]
+          },
+          {
+            "conceptID": "100001",
+            "term": "Kräuterseitling",
+            "category": "preferred",
+            "count": 1,
+            "languages": [
+              "de-DE"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "de-DE",
+                "term": "Kräuterseitling"
+              }
+            ]
+          },
+          {
+            "conceptID": "100001",
+            "term": "king oyster mushroom",
+            "category": "preferred",
+            "count": 1,
+            "languages": [
+              "en-US"
+            ],
+            "preferredDesignations": [
+              {
+                "language": "en-US",
+                "term": "king oyster mushroom"
+              }
+            ]
+          }
+        ],
+        "scope": "Actual application export functions; original CSV/XLSX libraries; downloads captured in memory. Counts, status and language-paired preferred designations verified. Individual text offsets are not part of the existing export format."
+      }
+    },
+    {
+      "name": "Exportgleichheit: Gemischt / Übersetzungshilfe",
+      "passed": true,
+      "details": {
+        "mode": "translator",
+        "source": "de-DE",
+        "target": "en-US",
+        "designationRows": 4,
+        "occurrences": 5,
+        "formats": [
+          "JSON",
+          "CSV",
+          "Excel"
+        ],
+        "rows": [
+          {
+            "term": "Kräuterseitling",
+            "category": "preferred",
+            "count": 1,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          },
+          {
+            "term": "Pleurotus eryngii",
+            "category": "alternative",
+            "count": 1,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          },
+          {
+            "term": "Spore",
+            "category": "alternative",
+            "count": 2,
+            "preferredDesignation": "fungal spore",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "fungal spore",
+            "translationLanguage": "en-US"
+          },
+          {
+            "term": "Pilzsamen",
+            "category": "rejected",
+            "count": 1,
+            "preferredDesignation": "fungal spore",
+            "termLanguage": "de-DE",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "fungal spore",
+            "translationLanguage": "en-US"
+          }
+        ],
+        "scope": "Actual application export functions; original CSV/XLSX libraries; downloads captured in memory. Counts, status and language-paired preferred designations verified. Individual text offsets are not part of the existing export format."
+      }
+    },
+    {
+      "name": "Exportgleichheit: Französisch / Übersetzungshilfe",
+      "passed": true,
+      "details": {
+        "mode": "translator",
+        "source": "fr-FR",
+        "target": "en-US",
+        "designationRows": 1,
+        "occurrences": 2,
+        "formats": [
+          "JSON",
+          "CSV",
+          "Excel"
+        ],
+        "rows": [
+          {
+            "term": "Pleurote du Panicaut Brun",
+            "category": "preferred",
+            "count": 2,
+            "preferredDesignation": "king oyster mushroom",
+            "termLanguage": "fr-FR",
+            "preferredDesignationLanguage": "en-US",
+            "preferredTranslation": "king oyster mushroom",
+            "translationLanguage": "en-US"
+          }
+        ],
+        "scope": "Actual application export functions; original CSV/XLSX libraries; downloads captured in memory. Counts, status and language-paired preferred designations verified. Individual text offsets are not part of the existing export format."
+      }
+    },
+    {
+      "name": "Verbindung zu Anzeige/Fundstellen und Suche",
+      "passed": true,
+      "details": {
+        "displayUsesSharedGrouping": true,
+        "contextsUseOriginalOffsets": true,
+        "searchFirstResult": {
+          "term": "Kräuterseitling",
+          "conceptID": "100001"
+        },
+        "scope": "Display wiring inspected in actual source; DOM rendering and clicks are outside this Node verification."
+      }
+    },
+    {
+      "name": "Kandidat und Referenz durch Prüfung unverändert",
+      "passed": true,
+      "details": {
+        "candidateFilesUnchanged": 61,
+        "referenceFilesUnchanged": 66
+      }
+    }
+  ],
+  "limitations": [
+    "No browser, DOM layout, clipboard, navigation or real browser-download test.",
+    "Existing exports contain aggregate occurrence counts, not text coordinates or complete text contexts.",
+    "The inactive dynamic FileMaker import is not requested; the public snapshot has no need for filemaker-api.js.",
+    "The existing limited German noun rules are not a complete morphology engine."
+  ]
+}

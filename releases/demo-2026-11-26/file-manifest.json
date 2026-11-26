@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "release": "demo-2026-11-26",
+  "origin": "https://www.flashterm.eu/demo/",
+  "archivedAt": "2026-11-26T17:26:45.617780+00:00",
+  "publicationVerifiedAt": "2026-11-26T16:25:57.151178+00:00",
+  "fileCount": 61,
+  "totalBytes": 7745035,
+  "publicData": {
+    "concepts": 61,
+    "termRecords": 343,
+    "languages": 7,
+    "images": 24,
+    "publishedAt": "2026-11-20T22:03:16.265Z"
+  },
+  "files": [
+    {
+      "path": "demo-settings.js",
+      "bytes": 593,
+      "sha256": "3d2b5920dd0507ca1585938f4b0f7c9a06a131e5d25d27c5f1f05f900aded45b",
+      "included": true
+    },
+    {
+      "path": "demo-source-labels.js",
+      "bytes": 12660,
+      "sha256": "0db3e2f7c30362918d9c3fc25f192c451051d87de32e1c91c1795eb13e42d4e5",
+      "included": true
+    },
+    {
+      "path": "demo.css",
+      "bytes": 27003,
+      "sha256": "5b512efd25ee38a5a79856aeadd5073ce28a90d299e4cc6e888767c56401f021",
+      "included": true
+    },
+    {
+      "path": "demo.js",
+      "bytes": 33544,
+      "sha256": "6c96ada400635c049a29c97fa58b634da682c29ac2b8a303fc38f8a91b2bc58b",
+      "included": true
+    },
+    {
+      "path": "flashterm-dark.ico",
+      "bytes": 9099,
+      "sha256": "a47567cb831d7233e38e8eccecb06c3c174241126ff0e9e38206d2f18e7b6aa9",
+      "included": true
+    },
+    {
+      "path": "flashterm-light.ico",
+      "bytes": 11470,
+      "sha256": "ec0815b75b4e60360ec6606c272f02f11a7a1c24f267c13dfe260c5e44660298",
+      "included": true
+    },
+    {
+      "path": "flashterm.css",
+      "bytes": 54148,
+      "sha256": "d533df750e09187dd53b1bf13d89a404b098768cad6105c1f6657921b5bb7ea2",
+      "included": true
+    },
+    {
+      "path": "flashterm.js",
+      "bytes": 110681,
+      "sha256": "053d1a7cb49141d41829de190cd8c8b654b7961966dfcc11649449cbf943dd71",
+      "included": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 18855,
+      "sha256": "c12850ecfc3b156e899414188829f5d985e80c091affeb48c3cc2bbc548c68d1",
+      "included": true
+    },
+    {
+      "path": "json/translations.json",
+      "bytes": 7286,
+      "sha256": "ea51a57063dc3c4cbd6621b8b487b89722c806215ca832aed7f8f2df3d62f7bd",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100001.png",
+      "bytes": 91953,
+      "sha256": "b64dcc2710d6e2cde71c436f1ed7bda231ab7bdcb07d166fb42b5d74cfafb8f4",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100004.png",
+      "bytes": 98603,
+      "sha256": "79660876accda1937685ede2910847f6f81b0a83ba298bd38b69f2e050259354",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100006.png",
+      "bytes": 100683,
+      "sha256": "8a56a051010e8aa916938ea6d5777b0fbc6a1c23f4f0aeea78af0ec6a723f78d",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100017.png",
+      "bytes": 97031,
+      "sha256": "a7fb243f110ea929005ef4ce64fcc705ed1f2b02e8111d249f284b9a88000cab",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100018.png",
+      "bytes": 95255,
+      "sha256": "b5a98625ae789bcee5677fc702addafe753b98739ba95800bc3fe8ca7c3a7582",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100033.png",
+      "bytes": 99629,
+      "sha256": "df864131ed8ac272ce2b56b569168c4f1f51e9f21cfc3451ae8b95fcad04d19a",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100042.png",
+      "bytes": 102643,
+      "sha256": "c46d154a5809065190f9ae6c3dbdf410f8a9a7836e6629b7f03d512ec0033f45",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100054.png",
+      "bytes": 2010199,
+      "sha256": "15654d8668e409dd1481485bb8afdda2a5c46c456609504563bab64ff94280bf",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100059.png",
+      "bytes": 102564,
+      "sha256": "66548f297396f8933c85c43124c7bdd4ede7fe7c0f7327e73fdef4e13f903670",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100065.png",
+      "bytes": 1920142,
+      "sha256": "1ef31a9779ff57d1ece1dfa3f4a211789d14c4a5cdf3b8dfb222cc7bf4f48299",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100067.png",
+      "bytes": 114615,
+      "sha256": "40a7747c147018920875fdf32fefb0af85f27fede88387ab62ac7f5af5b1dd8e",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100069.png",
+      "bytes": 122511,
+      "sha256": "a34048c74b7a3d587d8d0be670005a374993588c68da3c1dcbed716b5a492d58",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100147.png",
+      "bytes": 107803,
+      "sha256": "ade8fb20db8841cfc2e66109eab92604fa8f2d0e4ccc44ba5cc5bc2488ded4ba",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100190.png",
+      "bytes": 78466,
+      "sha256": "8710b60446956be33687c96385ff36a8ff251545ba33fb73d2e868f40636fab3",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100191.png",
+      "bytes": 89673,
+      "sha256": "957a87f1a075b3f5dfafccf7d4763faa20fe43b869a7a89f21bdfeeed4c9f2cb",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100192.png",
+      "bytes": 92579,
+      "sha256": "1f003e52f34dcefae23829cab2c6b45881b64dd6da6ee1166622f86db9bb5531",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100193.png",
+      "bytes": 81893,
+      "sha256": "ab90552b38d5543ad2a88682a351ecbbd2fa5fbad3bbbf492414d411313b8fb9",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100217.png",
+      "bytes": 84860,
+      "sha256": "fc95aa58fe2e4607f791dda7ab7ac77f4da4dc5e19d37b0d352844db0611db63",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100220.png",
+      "bytes": 76965,
+      "sha256": "c039f1387c5ca199172bf69d2d25d01688f5d9010a63cfe53a6213f6f57d802b",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100223.png",
+      "bytes": 76173,
+      "sha256": "f093613081b30768e35e4a947f2a981d56082f9fee13b9c0d6e1e7a40250c387",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100224.png",
+      "bytes": 81524,
+      "sha256": "1c0ce28005682bb8dd5b254626fdca22bd52de7fa0c97f60e4c12a3cd7341d74",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100225.png",
+      "bytes": 77529,
+      "sha256": "7c157329ea3749836f30a6305d0c374354487e15ee1241d24ef2ec9e04e4ffae",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100256.png",
+      "bytes": 82816,
+      "sha256": "9b7f1c5c61255dd788ac3c3cab3669581327aa3342ab969ad0c5cf7bdcf8783e",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100270.png",
+      "bytes": 89077,
+      "sha256": "3093ee96a45dfa84cf4632295130fb8982e4b428ec1c8be7cc796fe2c72ca086",
+      "included": true
+    },
+    {
+      "path": "releases/8d6a1176-bfe1-462d-a889-b72babb12758/publication.json",
+      "bytes": 343456,
+      "sha256": "a9b4b40591ccc244a07c5c973d2bb5f8e3282764fa930a6c5336563607adfb07",
+      "included": true
+    },
+    {
+      "path": "src/app/bootstrap-state.js",
+      "bytes": 2269,
+      "sha256": "857c80e7b196e6334e5fb7663b41a882010a4557fa190f26de2e9ba657703172",
+      "included": true
+    },
+    {
+      "path": "src/app/concept-section-availability.js",
+      "bytes": 1467,
+      "sha256": "019c8f653cd0833d2c04500502cefac74c120ff5d1fcdac88ee4781219d59222",
+      "included": true
+    },
+    {
+      "path": "src/app/concept-view-model.js",
+      "bytes": 2829,
+      "sha256": "e5d0de47734947f63c7f46dc029e5a57d60decda24b5f5da918c232ec1d5c15d",
+      "included": true
+    },
+    {
+      "path": "src/app/csv-export.js",
+      "bytes": 864,
+      "sha256": "0c066807896e1a9a777f75c1a8581a28e520f02a7e884c02d04c1ad203e02677",
+      "included": true
+    },
+    {
+      "path": "src/app/image-caption.js",
+      "bytes": 660,
+      "sha256": "dfa88d393f78e81d20d831d00eb9fa092d92683a6102cf8a638c6924a27050e3",
+      "included": true
+    },
+    {
+      "path": "src/app/image-path.js",
+      "bytes": 427,
+      "sha256": "93356f4749ee29cff62f4ef234956cf26ba9d0dd693e26f98d2f7587ff99a105",
+      "included": true
+    },
+    {
+      "path": "src/app/inspector-export.js",
+      "bytes": 2323,
+      "sha256": "a034159ffee98bbf2646d2f409e8557c37adde4d7eb06edce57d94dda249861f",
+      "included": true
+    },
+    {
+      "path": "src/app/international-preferred-terms.js",
+      "bytes": 770,
+      "sha256": "452d80dcd69c354d59edbff96aa2f543e3ea71889d42306cfe1ae3fd7902c9eb",
+      "included": true
+    },
+    {
+      "path": "src/app/language-cache.js",
+      "bytes": 738,
+      "sha256": "34c8e120684509af2c00f6400f275cda37c7c7d79c2191371e1d0342092ac80a",
+      "included": true
+    },
+    {
+      "path": "src/app/sanitize-html.js",
+      "bytes": 620,
+      "sha256": "66de4de5d2c80c24b67bb64b3f527ac55d2d2ef98384f530faac1483c0532719",
+      "included": true
+    },
+    {
+      "path": "src/app/search-ranking.js",
+      "bytes": 2003,
+      "sha256": "cfcba3f033b0b837cf9bf2714024353d0c53e0799c9dfba1b8272e8f5947a809",
+      "included": true
+    },
+    {
+      "path": "src/app/source-language.js",
+      "bytes": 270,
+      "sha256": "1e7babe2e2f16bc2dbca1f2afa5d8349713f415ed5b6120118866ce2d43a3881",
+      "included": true
+    },
+    {
+      "path": "src/app/term-mining.js",
+      "bytes": 10763,
+      "sha256": "7919f611a2f7b58dd5c9d94f492f2ac0e92043f52982973e7b46d300fffc4568",
+      "included": true
+    },
+    {
+      "path": "src/app/terminology-repository.js",
+      "bytes": 2704,
+      "sha256": "ce98cfdee3034bdcae65b8020e9a4782d260689f9ea993ab12132cafd7639dfe",
+      "included": true
+    },
+    {
+      "path": "src/app/terminology-source.js",
+      "bytes": 3066,
+      "sha256": "59300e1fa8495e6ab79eef6f9259132be986a617d5b9f11021fec73a4cf7d698",
+      "included": true
+    },
+    {
+      "path": "src/domain/terminology-publication.js",
+      "bytes": 8199,
+      "sha256": "03a9c76b6de18623d6d6bb3e7efc5d6442796db9324a646bf4d11f570e9abcb1",
+      "included": true
+    },
+    {
+      "path": "src/domain/terminology.js",
+      "bytes": 3088,
+      "sha256": "d8c73e98cc818989cb27992a04c8a22ef62a29cd538f095fa373101922986a99",
+      "included": true
+    },
+    {
+      "path": "src/repositories/filemaker-terminology-repository.js",
+      "bytes": 762,
+      "sha256": "afefebfd3c47c0dc3e4f5f01ad8ca84261371ea3784687bfe9a2793e8e1bb217",
+      "included": true
+    },
+    {
+      "path": "src/repositories/published-terminology-repository.js",
+      "bytes": 1820,
+      "sha256": "f4bdacdb739b79a2223d17d0d39c6a8ff55e317a237d1d2bd231824d72fba468",
+      "included": true
+    },
+    {
+      "path": "src/repositories/stage-terminology-repository.js",
+      "bytes": 1850,
+      "sha256": "31551bd4f53b4440c5edc88ce5818b9d13edc7d2a88bda04468496b4016b089f",
+      "included": true
+    },
+    {
+      "path": "svg/clear-icon.svg",
+      "bytes": 391,
+      "sha256": "157e6732b733e01f478e178698cf696370db7dc693b905495fdff1763c0e5f23",
+      "included": true
+    },
+    {
+      "path": "svg/logo-dark.svg",
+      "bytes": 5468,
+      "sha256": "8027877cbd2743e52bafdd9a7086bafc3a953e3b103a1187f6614373cfd6f898",
+      "included": true
+    },
+    {
+      "path": "svg/logo-grau.svg",
+      "bytes": 5715,
+      "sha256": "26f56a6d9e02517de21c5f01b345ac48b3241606cdf9d1a5a7925cdc601b03ef",
+      "included": true
+    },
+    {
+      "path": "vendor/markdown-it.min.js",
+      "bytes": 100786,
+      "sha256": "391f2aa638e75e6c7859d0a5c5650ef0956722a45998f17e05b83bc655778e1e",
+      "included": true
+    },
+    {
+      "path": "vendor/purify.min.js",
+      "bytes": 29298,
+      "sha256": "8053ee2a6a09f9d50f7fcd6fb7f07072f52c7f3fa9aa12147cab4feaf65ee970",
+      "included": true
+    },
+    {
+      "path": "vendor/xlsx.full.min.js",
+      "bytes": 951904,
+      "sha256": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41",
+      "included": true
+    }
+  ],
+  "repositoryBaseCommit": "ad45804"
+}

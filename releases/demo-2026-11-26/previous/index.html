@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="de">
+<!-- © 2025-04-17 Eisenrieth Digital Solutions. Alle Rechte vorbehalten. -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flashterm stage · Live-Demo</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link id="favicon" rel="icon" href="flashterm-light.ico" type="image/x-icon">
+    
+    <link rel="stylesheet" href="flashterm.css">
+    <link rel="stylesheet" href="demo.css">
+</head>
+
+<body>
+    <header>
+    <div class="demo-header-inner">
+        <div class="demo-top-row">
+            <div class="demo-brand">
+                <div class="brand-lockup">
+                    <div class="logo-wordmark"><img id="logo" src="svg/logo-grau.svg" alt="flashterm" class="logo"></div>
+                    <span class="brand-product-name">stage</span>
+                </div>
+                <span id="demo-title" class="demo-badge">Live-Demo</span>
+            </div>
+            <nav class="demo-tools" aria-label="Demo">
+                <a id="demo-home" href="/de/">Zur Homepage</a>
+                <a id="demo-presentation" class="demo-presentation-link" href="/de/kontaktformular.html?anfrage=demo">Präsentation vereinbaren</a>
+                <div class="demo-interface">
+                    <label id="demo-ui-label" for="demo-ui">Oberfläche</label>
+                    <select id="demo-ui"><option value="de">Deutsch</option><option value="en">English</option></select>
+                </div>
+            </nav>
+        </div>
+        <div class="demo-search-row">
+                        <div class="search-wrapper">
+                <div class="search-container">
+                    <input id="search-field" type="text" placeholder="Suche..." class="search-field" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="suggestions" aria-expanded="false">
+                    
+                    <button id="clear-icon" class="icon-button clear-icon" type="button" aria-label="Suchfeld leeren" style="display: none;">
+                        <img src="svg/clear-icon.svg" alt="" class="icon">
+                    </button>
+                </div>
+                <div class="suggestions-wrapper">
+                    <div id="window-header" class="window-header">
+                        <div class="left-icons">
+                            <button id="close-icon" class="close-icon" type="button" aria-label="Vorschläge schließen">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <path d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div id="suggestion-legend" class="suggestion-legend"></div>
+                    <div id="suggestions" class="suggestions" role="listbox" aria-label="Suchvorschläge"></div>
+                </div>
+            </div>
+
+            <button id="profile-icon" class="demo-language-button" type="button" aria-label="Inhaltssprachen ändern">
+                <span id="demo-content-label" class="demo-content-label">Inhaltssprachen</span>
+                <span id="demo-language-pair">Deutsch · Englisch</span>
+                <svg viewBox="0 0 16 10" aria-hidden="true"><path d="m2 2 6 6 6-6"/></svg>
+            </button>
+        </div>
+    </div>
+</header>
+<nav id="demo-mode-nav" class="demo-mode-nav" aria-label="Moduswahl"><div class="mode-switch">
+                <button id="wiki" class="mode-option" type="button" aria-pressed="true">
+                    <span class="label-small">Wiki</span>
+                    
+                </button>
+                <button id="inspector" class="mode-option" type="button" aria-pressed="false">
+                    <span class="label-small">Inspector</span>
+                    
+                </button>
+                <button id="translator" class="mode-option" type="button" aria-pressed="false">
+                    <span class="label-small">Translator</span>
+                    
+                </button>
+                <button id="demo-ai" class="mode-option demo-ai-button" type="button" aria-haspopup="dialog" aria-controls="demo-ai-dialog">
+                    <span id="demo-assistant-label" class="label-small">Assistent</span>
+                </button>
+            </div></nav>
+    <div class="page-wrapper">
+        <div class="container">
+
+            
+
+            <div class="content">
+                <div id="loading" class="loading" role="alert">Laden...</div>
+                <div id="startup-status" class="startup-state hidden" role="status" aria-live="polite">
+                    <p id="startup-status-message"></p>
+                    <button id="startup-retry" class="startup-retry hidden" type="button">Erneut versuchen</button>
+                </div>
+                <div id="wiki-container" class="hidden">
+                    <div id="start-screen" class="start-screen hidden">
+                        <h1 id="start-heading">Terminologie finden und verstehen</h1>
+                        <p id="start-intro">Gib oben einen Fachbegriff ein oder wähle einen Arbeitsmodus.</p>
+                    </div>
+                    <div id="concept-header" class="concept-header hidden">
+                        <h1 id="term-title" lang="de" class="line-primary hidden">Vorzugsbenennung</h1>
+                        <figure id="image-container" class="hidden">
+                            <img id="term-image" src="" alt="">
+                            <figcaption id="image-caption" hidden></figcaption>
+                        </figure>
+                    </div>
+
+                    <div id="synonyms-section" class="hidden">
+                        <h2 class="section-header line-secondary">
+                            Synonyme
+                            <div id="language-toggle-synonyms" class="language-toggle"></div>
+                        </h2>
+                        <div id="synonyms-container" class="content-source">[Inhalt der Ausgangssprache]</div>
+                        <div id="synonyms-container-target" class="content-target hidden">[Inhalt der Zielsprache]</div>
+                    </div>
+                    
+                    <div id="definition-section" class="hidden">
+                        <h2 class="section-header line-secondary">
+                            Definition
+                            <div id="language-toggle-definition" class="language-toggle"></div>
+                        </h2>
+                        <div id="definition-container" class="content-source">[Inhalt der Ausgangssprache]</div>
+                        <div id="definition-container-target" class="content-target hidden">[Inhalt der Zielsprache]</div>
+                    </div>
+                    
+                    <div id="context-section" class="hidden">
+                        <h2 class="section-header line-secondary">
+                            Kontext
+                            <div id="language-toggle-context" class="language-toggle"></div>
+                        </h2>
+                        <div id="context-container" class="content-source">[Inhalt der Ausgangssprache]</div>
+                        <div id="context-container-target" class="content-target hidden">[Inhalt der Zielsprache]</div>
+                    </div>
+                    
+                    <div id="info-section" class="hidden">
+                        <h2 class="section-header line-secondary">
+                            Info
+                            <div id="language-toggle-info" class="language-toggle"></div>
+                        </h2>
+                        <div id="info-container" class="content-source">[Inhalt der Ausgangssprache]</div>
+                        <div id="info-container-target" class="content-target hidden">[Inhalt der Zielsprache]</div>
+                    </div>
+                    
+                    <div id="infobox-section" class="hidden">
+                        <h2 class="section-header line-secondary">
+                            Infobox
+                            <div id="language-toggle-infobox" class="language-toggle"></div>
+                        </h2>
+                        <div id="infobox-container" class="info-box content-source">[Inhalt der Ausgangssprache]</div>
+                        <div id="infobox-container-target" class="info-box content-target hidden">[Inhalt der Zielsprache]</div>
+                    </div>
+
+                    <div id="footnotes-section" class="hidden">
+                        <h2 class="section-header line-secondary">Fußnoten</h2>
+                        <div id="footnotes-container"></div>
+                    </div>
+
+                    <div id="links-section" class="hidden">
+                        <h2 class="section-header line-secondary">
+                            Links
+                            <div id="language-toggle-links" class="language-toggle"></div>
+                        </h2>
+                        <div id="links-container" class="content-source">[Inhalt der Ausgangssprache]</div>
+                        <div id="links-container-target" class="content-target hidden">[Inhalt der Zielsprache]</div>
+                    </div>
+
+                    <section id="international-section" class="international-section hidden" aria-labelledby="international-title">
+                        <h2 id="international-title" class="section-header line-secondary">International</h2>
+                        <p id="international-description" class="international-description">Vorzugsbenennungen in den ausgewählten Sprachen</p>
+                        <table class="international-table">
+                            <thead>
+                                <tr>
+                                    <th id="international-language-heading" scope="col">Sprache</th>
+                                    <th id="international-preferred-heading" scope="col">Vorzugsbenennung</th>
+                                </tr>
+                            </thead>
+                            <tbody id="international-table-body"></tbody>
+                        </table>
+                    </section>
+
+                </div>
+                <div id="inspector-start-screen" class="start-screen hidden">
+                    <h1 id="inspector-start-heading">Terminologie im Text erkennen</h1>
+                    <p id="inspector-start-intro">Gib einen Text ein oder füge ihn ein, um enthaltene Fachbegriffe zu finden und zu bewerten.</p>
+                    <p id="inspector-start-hint" class="start-screen-hint">Gib Text ein oder füge ihn ein und wähle anschließend „Analysieren“.</p>
+                </div>
+                <div id="translator-start-screen" class="start-screen hidden">
+                    <h1 id="translator-start-heading">Terminologiegestützt übersetzen</h1>
+                    <p id="translator-start-intro">Gib einen Text ein oder füge ihn ein, um erkannte Fachbegriffe mit ihren bevorzugten Benennungen in der Zielsprache gegenüberzustellen.</p>
+                    <p id="translator-start-hint" class="start-screen-hint">Gib Text ein oder füge ihn ein und wähle anschließend „Analysieren“.</p>
+                </div>
+                <section id="mining-input-panel" class="mining-input-panel hidden" aria-labelledby="mining-input-label">
+                    <label id="mining-input-label" for="mining-text-input">Zu analysierender Text</label>
+                    <textarea id="mining-text-input" rows="8" placeholder="Text hier eingeben oder einfügen"></textarea>
+                    <div class="mining-input-actions">
+                        <button id="mining-clear-button" class="mining-action-button mining-action-secondary" type="button" disabled>Text löschen</button>
+                        <button id="mining-analyze-button" class="mining-action-button mining-action-primary" type="button" disabled>Analysieren</button>
+                    </div>
+                </section>
+                <div id="inspection-language-control" class="hidden">
+                    <span id="inspection-language-summary"></span>
+                    <button id="edit-inspection-languages" type="button" class="mining-action-button mining-action-secondary">Sprachen ändern</button>
+                </div>
+                <div id="mining-status" class="visually-hidden" role="status" aria-live="polite"></div>
+                <div id="mining-container" class="hidden"></div>
+            </div>
+        </div>
+
+        <!-- Modal Struktur -->
+        <div id="language-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="language-modal-title">
+            <div class="modal-content">
+                <button class="close" type="button" aria-label="Sprachwahl schließen">&times;</button>
+                <h2 id="language-modal-title">Zielsprache</h2>
+                <div id="language-pair-options" class="hidden">
+                    <label for="first-language-selector" id="first-language-label">Erste Sprache</label>
+                    <select id="first-language-selector"></select>
+                    <label for="language-selector" id="second-language-label">Zweite Sprache</label>
+                </div>
+                <select id="language-selector" aria-label="Zielsprache"></select>
+                <p id="language-pair-status" role="status"></p>
+                <button id="saveLanguageBtn">Speichern</button>
+            </div>
+        </div>
+
+        <footer><p id="demo-footer"></p><p id="demo-notice" class="demo-notice"></p><p><a id="demo-privacy" href="/de/datenschutz.html">Datenschutz</a></p></footer>
+        <!-- Export -->
+        <script src="./vendor/xlsx.full.min.js"></script>
+        <!-- Polyfill -->
+        
+        <!-- Markdown -->
+        <script src="./vendor/markdown-it.min.js"></script>
+        <script>
+            // Dynamisches Wechseln des Favicons und Logos basierend auf dem Farbmodus
+            function updateAppearance() {
+                const favicon = document.getElementById('favicon');
+                const logo = document.getElementById('logo');
+                const darkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+                if (darkMode) {
+                    favicon.href = 'flashterm-dark.ico';
+                    logo.src = 'svg/logo-dark.svg';
+                } else {
+                    favicon.href = 'flashterm-light.ico';
+                    logo.src = 'svg/logo-grau.svg';
+                }
+            }
+
+            // Initialer Aufruf und Überwachung auf Änderungen des Farbmodus
+            updateAppearance();
+            window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', updateAppearance);
+        </script>
+        <script src="./vendor/purify.min.js"></script>
+        <script type="module" src="./demo.js"></script>
+        <script type="module" src="./flashterm.js"></script>
+
+
+
+<dialog id="demo-ai-dialog" class="demo-ai-dialog" aria-labelledby="demo-ai-heading" aria-describedby="demo-ai-description demo-ai-availability">
+        <p id="demo-ai-kicker" class="demo-ai-kicker">Optionale Erweiterung</p>
+        <h2 id="demo-ai-heading">AI persönlich kennenlernen</h2>
+        <p id="demo-ai-description"></p>
+        <p id="demo-ai-availability" class="demo-ai-availability"></p>
+        <div class="demo-ai-actions">
+            <a id="demo-ai-presentation" class="demo-ai-presentation" href="/de/kontaktformular.html?anfrage=demo">Präsentation anfragen</a>
+            <button id="demo-ai-close" type="button" autofocus>Zurück zur Demo</button>
+        </div>
+    </dialog>
+<script type="application/json" id="demo-examples-data">[{"id":"100301","kind":"term","terms":{"de-DE":"Myzel","en-US":"mycelium","es-ES":"micelio","fr-FR":"mycélium","it-IT":"micelio","la":"mycelium","zh-CN":"菌丝体"},"image":"","caption":""},{"id":"100303","kind":"term","terms":{"de-DE":"Fruchtkörper","en-US":"fruiting body","es-ES":"cuerpo fructífero","fr-FR":"sporophore","it-IT":"corpo fruttifero","la":"corpus fructiferum","zh-CN":"子实体"},"image":"","caption":""},{"id":"100305","kind":"term","terms":{"de-DE":"Pilzspore","en-US":"fungal spore","es-ES":"espora fúngica","fr-FR":"spore fongique","it-IT":"spora fungina","la":"spora fungi","zh-CN":"真菌孢子"},"image":"","caption":""},{"id":"100001","kind":"article","terms":{"de-DE":"Kräuterseitling","en-US":"king oyster mushroom","es-ES":"Seta de Ostra Marrón","fr-FR":"Pleurote du Panicaut Brun","it-IT":"Pleuroto Marrone","la":"Pleurotus eryngii","zh-CN":"杏鲍菇"},"image":"/demo/releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100001.png","caption":"AI-generiert · 19.11.2026"},{"id":"100336","kind":"article","terms":{"de-DE":"Beimpfung","en-US":"inoculation","es-ES":"inoculación","fr-FR":"inoculation","it-IT":"inoculazione","la":"inoculatio","zh-CN":"接种"},"image":"","caption":""},{"id":"100256","kind":"article","terms":{"de-DE":"pH-Wert","en-US":"pH","es-ES":"pH","fr-FR":"pH","it-IT":"pH","la":"pH","zh-CN":"pH值"},"image":"/demo/releases/8d6a1176-bfe1-462d-a889-b72babb12758/assets/concept-100256.png","caption":"AI-generiert · 19.11.2026"}]</script>
+</body>
+
+</html>

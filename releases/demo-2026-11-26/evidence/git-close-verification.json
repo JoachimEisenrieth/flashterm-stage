@@ -1,0 +1,53 @@
+{
+  "verifiedAt": "2026-11-26T17:30:04.632695+00:00",
+  "outcome": "PASS",
+  "scope": "Local Git closure; no upload or deployment performed.",
+  "nodeVersion": "v24.22.3",
+  "stageTests": {
+    "command": "node --test tests/unit/*.test.js",
+    "startedAt": "2026-11-26T17:28:57.880924+00:00",
+    "completedAt": "2026-11-26T17:28:59.114710+00:00",
+    "testFiles": 40,
+    "tests": 248,
+    "suites": 0,
+    "pass": 248,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "duration_ms": 1111.434233,
+    "logSha256": "a2e066fd7ccb50874f4dcaae221f388c7aaac26769202af67a659ed99eacb2e2"
+  },
+  "syntax": {
+    "javascriptFiles": 33,
+    "validJsonFiles": 8,
+    "outcome": "PASS"
+  },
+  "releaseIntegrity": {
+    "historicalChecksumsVerified": 73,
+    "completeDemoFilesIdenticalToCandidate": 61,
+    "previousRuntimeReproducibleFiles": 60,
+    "outcome": "PASS"
+  },
+  "sourceSha256": {
+    "flashterm.html": "1ad50a887f74b391dee9e7f404fddf76c9b6abe86ca20683188ccb9b25939a21",
+    "flashterm.js": "0e4da97b95f574153714ef7863348ea00cc217967d4fb66f508f0deb737ecd30",
+    "json/translations.json": "a8417d7754a8f75b8d57584e597d0ed386f090e556aef0892cd94623d8cc8746",
+    "manual-de.html": "acf494731a0b8a2269ad2d427f3b25f580a087e30a3ee42c061180823baaecd8",
+    "src/app/term-mining.js": "d8ea41da8054af5b11c173a05d8cc483959acef9308c2ec2a8d8bd8de155b664",
+    "src/app/search-ranking.js": "cfcba3f033b0b837cf9bf2714024353d0c53e0799c9dfba1b8272e8f5947a809",
+    "tests/unit/term-mining.test.js": "ae6c51d2f2204fb346505c4adccb9c8944f09d39dc135aca824545258c71f776",
+    "tests/unit/search-ranking.test.js": "5406cad06d58198a812a082242f414cc7aa8023d18d3566f8d58a3ea24239639",
+    "tests/unit/view-navigation.test.js": "8761e152d7d4bdf25db51f55a22ec4b966aa6c546e369f1b80c790e9b47f9abb"
+  },
+  "limits": [
+    "Historical integration and public post-publication reports were preserved without rewriting.",
+    "No fresh live-website interaction or deployment was performed during this closure.",
+    "Full browser download acceptance remains outside the recorded verification."
+  ],
+  "diffReview": {
+    "activeSourcesAndDocumentation": "PASS",
+    "archivedOriginalWhitespaceDiagnostics": 119,
+    "note": "Only byte-exact archived demo and predecessor files have pre-existing whitespace diagnostics; preserved to keep published hashes unchanged."
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "path": "demo.css",
+    "change": "modified",
+    "before_sha256": "47af578e9b48ae59123c470c72f63e830ad17219fc209fc7a8ceb0871d525b2c",
+    "after_sha256": "5b512efd25ee38a5a79856aeadd5073ce28a90d299e4cc6e888767c56401f021"
+  },
+  {
+    "path": "demo.js",
+    "change": "modified",
+    "before_sha256": "ff3ab456d1cc2a3bb314172e14dcfdca88afdc374d9f8c9916c3d24e81ada2ed",
+    "after_sha256": "6c96ada400635c049a29c97fa58b634da682c29ac2b8a303fc38f8a91b2bc58b"
+  },
+  {
+    "path": "flashterm.js",
+    "change": "modified",
+    "before_sha256": "5ff4a1155112277fc3d9b72bd2b1c93f308ef151faabf10aa289a52954734851",
+    "after_sha256": "053d1a7cb49141d41829de190cd8c8b654b7961966dfcc11649449cbf943dd71"
+  },
+  {
+    "path": "index.html",
+    "change": "modified",
+    "before_sha256": "5ead22b90e2fd9ec77e0f268a76b4b653a4335eb3de730f4211e913ab549c465",
+    "after_sha256": "c12850ecfc3b156e899414188829f5d985e80c091affeb48c3cc2bbc548c68d1"
+  },
+  {
+    "path": "json/translations.json",
+    "change": "modified",
+    "before_sha256": "32e3114b8e2f7c06e339cc64e1803ca1a9d1fdaf0b39d221d944f8718e75e09f",
+    "after_sha256": "ea51a57063dc3c4cbd6621b8b487b89722c806215ca832aed7f8f2df3d62f7bd"
+  },
+  {
+    "path": "src/app/search-ranking.js",
+    "change": "added",
+    "before_sha256": null,
+    "after_sha256": "cfcba3f033b0b837cf9bf2714024353d0c53e0799c9dfba1b8272e8f5947a809"
+  },
+  {
+    "path": "src/app/term-mining.js",
+    "change": "modified",
+    "before_sha256": "86d66d1ed5d91cc41d9ddc204aa84f4d520a0a9c6076b14d53fdba081324a041",
+    "after_sha256": "7919f611a2f7b58dd5c9d94f492f2ac0e92043f52982973e7b46d300fffc4568"
+  }
+]
