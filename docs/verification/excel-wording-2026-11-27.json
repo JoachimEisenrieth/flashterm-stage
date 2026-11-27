@@ -1,0 +1,1162 @@
+{
+  "schemaVersion": 1,
+  "overall": "PASS_WITH_STATED_LIMITS",
+  "recorded_at_utc": "2026-11-26T23:59:46.717Z",
+  "baseline_commit": "e3dcfd50c343fafccfafe274ac5df44aeb12f27b",
+  "baseline_controller_sha256": "957da93628e43382d73ee60f7844cc4ab4b98a42965fd20944df5dbc28b34aab",
+  "candidate_controller_sha256": "4610e7e99cecd426aceeb27307ec28a9b7bab75896833bed7eb69e113bcd4153",
+  "vendored_xlsx_sha256": "cc015130aa8521e7f088f88898eba949ccdcbfb38df0bd129b44b7273c3a6f41",
+  "fixed_clock_for_comparison": "2026-11-27T00:00:00.000Z",
+  "purpose": "Bounded actual Excel-controller verification of singular/plural entry wording, preserving existing export counts and all other workbook data.",
+  "method": [
+    "Extracted and executed complete functions from baseline Git controller and current active-demo controller.",
+    "Used unchanged actual term-mining/export modules and public demo publication for eight cases.",
+    "Used one isolated synthetic two-concept Bank fixture to verify retained per-row occurrence summation.",
+    "Used the actual vendored XLSX library; intercepted writeFile only to inspect generated workbooks in memory.",
+    "Compared all workbook content and structure with B5 summary value normalized; a fixed clock eliminated timestamp noise."
+  ],
+  "case_count": 9,
+  "passed": 9,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "inspector-de-DE-singular",
+      "status": "PASS",
+      "mode": "inspector",
+      "ui_language": "de-DE",
+      "input": "Myzel",
+      "synthetic_fixture": false,
+      "entries": 1,
+      "export_row_occurrence_total": 1,
+      "ui_helper_summary": {
+        "entryCount": 1,
+        "occurrenceCount": 1,
+        "text": "1 Eintrag · 1 Fundstelle",
+        "note": ""
+      },
+      "previous_B5": "1 unterschiedliche Termini · 1 Fundstellen",
+      "current_B5": "1 Eintrag · 1 Fundstelle",
+      "worksheet": "Terminologieprüfung",
+      "range": "A1:F8",
+      "autofilter": {
+        "ref": "A7:F8"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 5
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminologieprüfung",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Modus",
+          "Inspector",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Sprachpaar",
+          "Deutsch (de-DE) / Englisch (en-US)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Erstellt am",
+          "27.11.2026, 01:00",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Ergebnis",
+          "1 Eintrag · 1 Fundstelle",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Gefundener Terminus",
+          "Bewertung",
+          "Anzahl",
+          "Treffersprachen",
+          "Vorzugsbenennung (Deutsch)",
+          "Vorzugsbenennung (Englisch)"
+        ],
+        [
+          "Myzel",
+          "Bevorzugt",
+          1,
+          "Deutsch",
+          "Myzel",
+          ""
+        ]
+      ],
+      "exported_rows": [
+        {
+          "conceptID": "100301",
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ]
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    },
+    {
+      "id": "inspector-de-DE-plural",
+      "status": "PASS",
+      "mode": "inspector",
+      "ui_language": "de-DE",
+      "input": "Myzel Myzel Myzel. Fruchtkörper Fruchtkörper Fruchtkörper.",
+      "synthetic_fixture": false,
+      "entries": 2,
+      "export_row_occurrence_total": 6,
+      "ui_helper_summary": {
+        "entryCount": 2,
+        "occurrenceCount": 6,
+        "text": "2 Einträge · 6 Fundstellen",
+        "note": ""
+      },
+      "previous_B5": "2 unterschiedliche Termini · 6 Fundstellen",
+      "current_B5": "2 Einträge · 6 Fundstellen",
+      "worksheet": "Terminologieprüfung",
+      "range": "A1:F9",
+      "autofilter": {
+        "ref": "A7:F9"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 5
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminologieprüfung",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Modus",
+          "Inspector",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Sprachpaar",
+          "Deutsch (de-DE) / Englisch (en-US)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Erstellt am",
+          "27.11.2026, 01:00",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Ergebnis",
+          "2 Einträge · 6 Fundstellen",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Gefundener Terminus",
+          "Bewertung",
+          "Anzahl",
+          "Treffersprachen",
+          "Vorzugsbenennung (Deutsch)",
+          "Vorzugsbenennung (Englisch)"
+        ],
+        [
+          "Fruchtkörper",
+          "Bevorzugt",
+          3,
+          "Deutsch",
+          "Fruchtkörper",
+          ""
+        ],
+        [
+          "Myzel",
+          "Bevorzugt",
+          3,
+          "Deutsch",
+          "Myzel",
+          ""
+        ]
+      ],
+      "exported_rows": [
+        {
+          "conceptID": "100303",
+          "term": "Fruchtkörper",
+          "category": "preferred",
+          "count": 3,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Fruchtkörper"
+            }
+          ]
+        },
+        {
+          "conceptID": "100301",
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 3,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ]
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    },
+    {
+      "id": "inspector-en-GB-singular",
+      "status": "PASS",
+      "mode": "inspector",
+      "ui_language": "en-GB",
+      "input": "Myzel",
+      "synthetic_fixture": false,
+      "entries": 1,
+      "export_row_occurrence_total": 1,
+      "ui_helper_summary": {
+        "entryCount": 1,
+        "occurrenceCount": 1,
+        "text": "1 entry · 1 occurrence",
+        "note": ""
+      },
+      "previous_B5": "1 distinct terms · 1 occurrences",
+      "current_B5": "1 entry · 1 occurrence",
+      "worksheet": "Terminology review",
+      "range": "A1:F8",
+      "autofilter": {
+        "ref": "A7:F8"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 5
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminology review",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mode",
+          "Inspector",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Language pair",
+          "German (de-DE) / English (en-US)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Created",
+          "27 Nov 2026, 01:00",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Result",
+          "1 entry · 1 occurrence",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Found term",
+          "Rating",
+          "Count",
+          "Match languages",
+          "Preferred designation (German)",
+          "Preferred designation (English)"
+        ],
+        [
+          "Myzel",
+          "Preferred",
+          1,
+          "German",
+          "Myzel",
+          ""
+        ]
+      ],
+      "exported_rows": [
+        {
+          "conceptID": "100301",
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ]
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    },
+    {
+      "id": "inspector-en-GB-plural",
+      "status": "PASS",
+      "mode": "inspector",
+      "ui_language": "en-GB",
+      "input": "Myzel Myzel Myzel. Fruchtkörper Fruchtkörper Fruchtkörper.",
+      "synthetic_fixture": false,
+      "entries": 2,
+      "export_row_occurrence_total": 6,
+      "ui_helper_summary": {
+        "entryCount": 2,
+        "occurrenceCount": 6,
+        "text": "2 entries · 6 occurrences",
+        "note": ""
+      },
+      "previous_B5": "2 distinct terms · 6 occurrences",
+      "current_B5": "2 entries · 6 occurrences",
+      "worksheet": "Terminology review",
+      "range": "A1:F9",
+      "autofilter": {
+        "ref": "A7:F9"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 5
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminology review",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mode",
+          "Inspector",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Language pair",
+          "German (de-DE) / English (en-US)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Created",
+          "27 Nov 2026, 01:00",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Result",
+          "2 entries · 6 occurrences",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Found term",
+          "Rating",
+          "Count",
+          "Match languages",
+          "Preferred designation (German)",
+          "Preferred designation (English)"
+        ],
+        [
+          "Fruchtkörper",
+          "Preferred",
+          3,
+          "German",
+          "Fruchtkörper",
+          ""
+        ],
+        [
+          "Myzel",
+          "Preferred",
+          3,
+          "German",
+          "Myzel",
+          ""
+        ]
+      ],
+      "exported_rows": [
+        {
+          "conceptID": "100303",
+          "term": "Fruchtkörper",
+          "category": "preferred",
+          "count": 3,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Fruchtkörper"
+            }
+          ]
+        },
+        {
+          "conceptID": "100301",
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 3,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Myzel"
+            }
+          ]
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    },
+    {
+      "id": "translator-de-DE-singular",
+      "status": "PASS",
+      "mode": "translator",
+      "ui_language": "de-DE",
+      "input": "Myzel",
+      "synthetic_fixture": false,
+      "entries": 1,
+      "export_row_occurrence_total": 1,
+      "ui_helper_summary": {
+        "entryCount": 1,
+        "occurrenceCount": 1,
+        "text": "1 Eintrag · 1 Fundstelle",
+        "note": ""
+      },
+      "previous_B5": "1 unterschiedliche Termini · 1 Fundstellen",
+      "current_B5": "1 Eintrag · 1 Fundstelle",
+      "worksheet": "Terminologieprüfung",
+      "range": "A1:D8",
+      "autofilter": {
+        "ref": "A7:D8"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 3
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminologieprüfung",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Modus",
+          "Übersetzungshilfe",
+          "",
+          ""
+        ],
+        [
+          "Sprachpaar",
+          "Deutsch (de-DE) → Englisch (en-US)",
+          "",
+          ""
+        ],
+        [
+          "Erstellt am",
+          "27.11.2026, 01:00",
+          "",
+          ""
+        ],
+        [
+          "Ergebnis",
+          "1 Eintrag · 1 Fundstelle",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Gefundener Terminus",
+          "Bewertung",
+          "Anzahl",
+          "Vorzugsbenennung"
+        ],
+        [
+          "Myzel",
+          "Bevorzugt",
+          1,
+          "mycelium"
+        ]
+      ],
+      "exported_rows": [
+        {
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 1,
+          "preferredDesignation": "mycelium",
+          "termLanguage": "de-DE",
+          "preferredDesignationLanguage": "en-US",
+          "preferredTranslation": "mycelium",
+          "translationLanguage": "en-US"
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    },
+    {
+      "id": "translator-de-DE-plural",
+      "status": "PASS",
+      "mode": "translator",
+      "ui_language": "de-DE",
+      "input": "Myzel Myzel Myzel. Fruchtkörper Fruchtkörper Fruchtkörper.",
+      "synthetic_fixture": false,
+      "entries": 2,
+      "export_row_occurrence_total": 6,
+      "ui_helper_summary": {
+        "entryCount": 2,
+        "occurrenceCount": 6,
+        "text": "2 Einträge · 6 Fundstellen",
+        "note": ""
+      },
+      "previous_B5": "2 unterschiedliche Termini · 6 Fundstellen",
+      "current_B5": "2 Einträge · 6 Fundstellen",
+      "worksheet": "Terminologieprüfung",
+      "range": "A1:D9",
+      "autofilter": {
+        "ref": "A7:D9"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 3
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminologieprüfung",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Modus",
+          "Übersetzungshilfe",
+          "",
+          ""
+        ],
+        [
+          "Sprachpaar",
+          "Deutsch (de-DE) → Englisch (en-US)",
+          "",
+          ""
+        ],
+        [
+          "Erstellt am",
+          "27.11.2026, 01:00",
+          "",
+          ""
+        ],
+        [
+          "Ergebnis",
+          "2 Einträge · 6 Fundstellen",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Gefundener Terminus",
+          "Bewertung",
+          "Anzahl",
+          "Vorzugsbenennung"
+        ],
+        [
+          "Fruchtkörper",
+          "Bevorzugt",
+          3,
+          "fruiting body"
+        ],
+        [
+          "Myzel",
+          "Bevorzugt",
+          3,
+          "mycelium"
+        ]
+      ],
+      "exported_rows": [
+        {
+          "term": "Fruchtkörper",
+          "category": "preferred",
+          "count": 3,
+          "preferredDesignation": "fruiting body",
+          "termLanguage": "de-DE",
+          "preferredDesignationLanguage": "en-US",
+          "preferredTranslation": "fruiting body",
+          "translationLanguage": "en-US"
+        },
+        {
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 3,
+          "preferredDesignation": "mycelium",
+          "termLanguage": "de-DE",
+          "preferredDesignationLanguage": "en-US",
+          "preferredTranslation": "mycelium",
+          "translationLanguage": "en-US"
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    },
+    {
+      "id": "translator-en-GB-singular",
+      "status": "PASS",
+      "mode": "translator",
+      "ui_language": "en-GB",
+      "input": "Myzel",
+      "synthetic_fixture": false,
+      "entries": 1,
+      "export_row_occurrence_total": 1,
+      "ui_helper_summary": {
+        "entryCount": 1,
+        "occurrenceCount": 1,
+        "text": "1 entry · 1 occurrence",
+        "note": ""
+      },
+      "previous_B5": "1 distinct terms · 1 occurrences",
+      "current_B5": "1 entry · 1 occurrence",
+      "worksheet": "Terminology review",
+      "range": "A1:D8",
+      "autofilter": {
+        "ref": "A7:D8"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 3
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminology review",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mode",
+          "Translation aid",
+          "",
+          ""
+        ],
+        [
+          "Language pair",
+          "German (de-DE) → English (en-US)",
+          "",
+          ""
+        ],
+        [
+          "Created",
+          "27 Nov 2026, 01:00",
+          "",
+          ""
+        ],
+        [
+          "Result",
+          "1 entry · 1 occurrence",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Found term",
+          "Rating",
+          "Count",
+          "Preferred designation"
+        ],
+        [
+          "Myzel",
+          "Preferred",
+          1,
+          "mycelium"
+        ]
+      ],
+      "exported_rows": [
+        {
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 1,
+          "preferredDesignation": "mycelium",
+          "termLanguage": "de-DE",
+          "preferredDesignationLanguage": "en-US",
+          "preferredTranslation": "mycelium",
+          "translationLanguage": "en-US"
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    },
+    {
+      "id": "translator-en-GB-plural",
+      "status": "PASS",
+      "mode": "translator",
+      "ui_language": "en-GB",
+      "input": "Myzel Myzel Myzel. Fruchtkörper Fruchtkörper Fruchtkörper.",
+      "synthetic_fixture": false,
+      "entries": 2,
+      "export_row_occurrence_total": 6,
+      "ui_helper_summary": {
+        "entryCount": 2,
+        "occurrenceCount": 6,
+        "text": "2 entries · 6 occurrences",
+        "note": ""
+      },
+      "previous_B5": "2 distinct terms · 6 occurrences",
+      "current_B5": "2 entries · 6 occurrences",
+      "worksheet": "Terminology review",
+      "range": "A1:D9",
+      "autofilter": {
+        "ref": "A7:D9"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 3
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminology review",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Mode",
+          "Translation aid",
+          "",
+          ""
+        ],
+        [
+          "Language pair",
+          "German (de-DE) → English (en-US)",
+          "",
+          ""
+        ],
+        [
+          "Created",
+          "27 Nov 2026, 01:00",
+          "",
+          ""
+        ],
+        [
+          "Result",
+          "2 entries · 6 occurrences",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Found term",
+          "Rating",
+          "Count",
+          "Preferred designation"
+        ],
+        [
+          "Fruchtkörper",
+          "Preferred",
+          3,
+          "fruiting body"
+        ],
+        [
+          "Myzel",
+          "Preferred",
+          3,
+          "mycelium"
+        ]
+      ],
+      "exported_rows": [
+        {
+          "term": "Fruchtkörper",
+          "category": "preferred",
+          "count": 3,
+          "preferredDesignation": "fruiting body",
+          "termLanguage": "de-DE",
+          "preferredDesignationLanguage": "en-US",
+          "preferredTranslation": "fruiting body",
+          "translationLanguage": "en-US"
+        },
+        {
+          "term": "Myzel",
+          "category": "preferred",
+          "count": 3,
+          "preferredDesignation": "mycelium",
+          "termLanguage": "de-DE",
+          "preferredDesignationLanguage": "en-US",
+          "preferredTranslation": "mycelium",
+          "translationLanguage": "en-US"
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    },
+    {
+      "id": "inspector-de-DE-shared-position",
+      "status": "PASS",
+      "mode": "inspector",
+      "ui_language": "de-DE",
+      "input": "Bank",
+      "synthetic_fixture": true,
+      "entries": 2,
+      "export_row_occurrence_total": 2,
+      "ui_helper_summary": {
+        "entryCount": 2,
+        "occurrenceCount": 1,
+        "text": "2 Einträge · 1 Fundstelle",
+        "note": "Mehrere Einträge können sich auf dieselbe Textstelle beziehen."
+      },
+      "previous_B5": "2 unterschiedliche Termini · 2 Fundstellen",
+      "current_B5": "2 Einträge · 2 Fundstellen",
+      "worksheet": "Terminologieprüfung",
+      "range": "A1:F9",
+      "autofilter": {
+        "ref": "A7:F9"
+      },
+      "merges": [
+        {
+          "s": {
+            "r": 0,
+            "c": 0
+          },
+          "e": {
+            "r": 0,
+            "c": 5
+          }
+        }
+      ],
+      "current_cells": [
+        [
+          "Terminologieprüfung",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Modus",
+          "Inspector",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Sprachpaar",
+          "Deutsch (de-DE) / Englisch (en-US)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Erstellt am",
+          "27.11.2026, 01:00",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Ergebnis",
+          "2 Einträge · 2 Fundstellen",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Gefundener Terminus",
+          "Bewertung",
+          "Anzahl",
+          "Treffersprachen",
+          "Vorzugsbenennung (Deutsch)",
+          "Vorzugsbenennung (Englisch)"
+        ],
+        [
+          "Bank",
+          "Bevorzugt",
+          1,
+          "Deutsch",
+          "Bank",
+          ""
+        ],
+        [
+          "Bank",
+          "Bevorzugt",
+          1,
+          "Deutsch",
+          "Bank",
+          ""
+        ]
+      ],
+      "exported_rows": [
+        {
+          "conceptID": "TEST-FINANCE",
+          "term": "Bank",
+          "category": "preferred",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Bank"
+            }
+          ]
+        },
+        {
+          "conceptID": "TEST-SEAT",
+          "term": "Bank",
+          "category": "preferred",
+          "count": 1,
+          "languages": [
+            "de-DE"
+          ],
+          "preferredDesignations": [
+            {
+              "language": "de-DE",
+              "term": "Bank"
+            }
+          ]
+        }
+      ],
+      "workbook_comparison": "PASS: all cells, properties and structure identical except B5, with clock fixed",
+      "unchanged_filename": "flashterm_report_de_DE-en_US.xlsx",
+      "unchanged_write_options": {
+        "cellStyles": true,
+        "compression": true
+      }
+    }
+  ],
+  "scope_limits": [
+    "No real browser download, native Microsoft Excel, visual rendering or deployment was performed.",
+    "UI summary is the actual pure helper evaluated in memory, not an observed browser display.",
+    "Only eight named language/mode/number cases and one synthetic shared-position case are covered.",
+    "No full application test suite and no new permanent tests were added."
+  ]
+}

@@ -2325,7 +2325,6 @@ function exportTermsToExcel() {
         languages: translations?.[guiLanguage]?.export_report_languages || 'Languages',
         created: translations?.[guiLanguage]?.export_report_created || 'Created',
         result: translations?.[guiLanguage]?.export_report_result || 'Result',
-        summary: translations?.[guiLanguage]?.export_report_summary || '{terms} distinct terms · {occurrences} occurrences',
         term: translations?.[guiLanguage]?.found_term || 'Found term',
         category: translations?.[guiLanguage]?.export_report_rating || 'Rating',
         count: translations?.[guiLanguage]?.export_report_count || 'Count',
@@ -2339,9 +2338,12 @@ function exportTermsToExcel() {
         : isTranslatorMode || showTranslation
         ? `${sourceLanguageName} (${resultLanguage}) → ${showTranslation ? languageName(translationLanguage) : preferredLanguageName} (${translationLanguage || preferredDesignationLanguage})`
         : multilingual ? [resultLanguage, targetLanguage].map(languageName).join(' / ') : `${sourceLanguageName} (${resultLanguage})`;
-    const summary = labels.summary
-        .replace('{terms}', termCount)
-        .replace('{occurrences}', occurrenceCount);
+    const summaryLabels = translations?.[guiLanguage] ?? {};
+    const entrySummary = (summaryLabels[termCount === 1 ? 'result_entry_count_one' : 'result_entry_count_other']
+        || (termCount === 1 ? '{count} entry' : '{count} entries')).replace('{count}', termCount);
+    const occurrenceSummary = (summaryLabels[occurrenceCount === 1 ? 'occurrence_count_one' : 'occurrence_count_other']
+        || (occurrenceCount === 1 ? '{count} occurrence' : '{count} occurrences')).replace('{count}', occurrenceCount);
+    const summary = `${entrySummary} · ${occurrenceSummary}`;
     const sheetRows = [
         [reportTitle],
         [labels.mode, modeLabel],
